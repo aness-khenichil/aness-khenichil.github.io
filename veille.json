@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:12+00:00",
+ "updated": "2026-12-06T14:21+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,14 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "LeMagIT",
+   "title": "Serveurs : HPE mise sur AMD pour contrer Dell associé à Nvidia",
+   "link": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia",
+   "date": "2026-12-06T07:26:00+00:00",
+   "summary": "HPE assemble et commercialise les clusters de calcul Helios et Helion qu’AMD a imaginés pour exécuter les tâches d’inférence et d’IA agentique. Ces solutions se posent en alternatives aux baies que Dell implémente à…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Mixpanel discloses new security breach impacting customers",
@@ -279,14 +287,6 @@
    "link": "https://www.lemagit.fr/actualites/366655673/Chiffrement-vs-IA-lannonce-dAnthropic-qui-fait-pschitt",
    "date": "2026-12-02T12:31:00+00:00",
    "summary": "Pendant plusieurs jours, la rumeur a couru au sujet d’une annonce fracassante à venir pour la cryptographie. Que nenni, un modèle d’Anthropic a trouvé une faiblesse essentiellement théorique concernant la PQC…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Amazon Ergo : le géant du e-commerce revient dans la course au LLM",
-   "link": "https://www.lemagit.fr/actualites/366655369/Amazon-Ergo-le-geant-du-e-commerce-revient-dans-la-course-au-LLM",
-   "date": "2026-12-02T11:49:00+00:00",
-   "summary": "Si Amazon ne fait pas mieux qu’OpenAI et Anthropic, à la manière de Microsoft, il entend proposer des modèles de son cru, suffisamment performants et ouverts pour ses besoins et ceux de ses clients. Reste qu’au vu de sa…",
    "theme": false
   },
   {
