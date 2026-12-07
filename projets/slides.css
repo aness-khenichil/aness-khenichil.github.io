@@ -45,6 +45,17 @@ html, body { background: var(--bg); }
 .shots.three { grid-template-columns: repeat(3, 1fr); }
 .shots.two { grid-template-columns: repeat(2, 1fr); }
 .shots figure { margin: 0; }
+.fig { margin: 0; }
+.fig figcaption { font-size: .45em; color: var(--muted); text-align: center; margin-top: 8px; }
+.reveal .shots[style*="1fr"] img.shot { max-height: 200px; }
+table.data td.todo { color: var(--accent); font-weight: 700; }
+table.data.compact { font-size: .5em; }
+table.data.compact th, table.data.compact td { padding: 5px 10px; }
+table.data tbody th { text-transform: none; letter-spacing: 0; color: var(--text); font-size: 1em; width: 24%; }
+.big-stat { text-align: center; }
+.big-stat strong { display: block; font-size: 3.6em; line-height: 1; color: var(--accent); font-weight: 800; }
+.big-stat strong span { font-size: .45em; color: var(--muted); }
+.big-stat p { margin-top: .6em; }
 .shots figcaption { font-size: .45em; color: var(--muted); text-align: center; margin-top: 6px; }
 .reveal .shots img.shot { max-height: 230px; width: 100%; }
 
@@ -55,6 +66,8 @@ table.data td.ok { color: var(--ok); font-weight: 700; }
 
 .cover { text-align: center !important; }
 .cover h1 span { color: var(--accent); }
+.cover h1 > span[data-l] { color: #fff; }
+.cover h1 > span[data-l] > span { color: var(--accent); }
 .cover .meta { font-size: .6em; color: var(--muted); margin-top: 1.2em; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 1em; }
 .chips span { font-size: .5em; border: 1px solid var(--border); border-radius: 999px; padding: 4px 14px; color: var(--text); }

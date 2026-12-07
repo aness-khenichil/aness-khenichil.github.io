@@ -62,14 +62,16 @@
 
         <section>
             <h2>IT skills</h2>
-            <div class="group">Microsoft 365</div>
-            <div class="tags"><span>Accounts &amp; licenses</span><span>Intune</span><span>Teams Rooms</span><span>SharePoint / OneDrive</span></div>
             <div class="group">Systems</div>
-            <div class="tags"><span>Windows Server 2019</span><span>AD DS / GPO</span><span>DNS / DHCP</span><span>PowerShell</span><span>Ubuntu / Kali Linux</span></div>
-            <div class="group">Networking</div>
-            <div class="tags"><span>TCP/IP</span><span>Cisco: VLAN, inter-VLAN</span><span>Packet Tracer</span></div>
+            <div class="tags"><span>Windows Server 2019 / 2022</span><span>AD DS / GPO</span><span>DNS / DHCP</span><span>Debian / Apache</span><span>PowerShell</span></div>
+            <div class="group">Networking &amp; security</div>
+            <div class="tags"><span>pfSense · DMZ</span><span>HTTPS</span><span>Fail2Ban / UFW</span><span>Cisco: VLAN</span></div>
+            <div class="group">Virtualization &amp; monitoring</div>
+            <div class="tags"><span>Proxmox VE</span><span>Zabbix</span><span>vzdump backups</span></div>
+            <div class="group">Microsoft 365</div>
+            <div class="tags"><span>Accounts &amp; licenses</span><span>Intune</span><span>Teams Rooms</span><span>SharePoint</span></div>
             <div class="group">Tools</div>
-            <div class="tags"><span>GLPI</span><span>Kanboard</span><span>VirtualBox</span><span>Python (basics)</span><span>Microsoft Office</span></div>
+            <div class="tags"><span>GLPI</span><span>Nextcloud</span><span>Packet Tracer</span><span>Python (basics)</span></div>
         </section>
 
         <section>
@@ -89,14 +91,6 @@
             <div><strong style="color:inherit">Arabic:</strong> native</div>
         </section>
 
-        <section>
-            <h2>Strengths</h2>
-            <ul>
-                <li>Analytical rigor</li>
-                <li>User-focused service</li>
-                <li>Autonomy and reliability</li>
-            </ul>
-        </section>
     </aside>
 
     <main>
@@ -106,10 +100,9 @@
         <h2>Profile</h2>
         <p class="profil">
             Second-year <strong>BTS SIO</strong> student (French two-year higher national diploma in IT services, infrastructure, systems
-            and networks option) at ESUP Paris, working as an IT apprentice at <strong>QSRP</strong> since August 2026. I manage devices and
-            <strong>Microsoft 365</strong> accounts, enroll workstations in <strong>Intune</strong>, handle telephony and user support, and
-            deployed three <strong>Teams Rooms</strong> meeting rooms. I am especially interested in Windows Server administration and
-            Active Directory security.
+            and networks option) at ESUP Paris, IT apprentice at <strong>QSRP</strong> since August 2026: devices and <strong>Microsoft 365</strong>
+            accounts, <strong>Intune</strong>, telephony, support and three <strong>Teams Rooms</strong>. In training, I deployed and secured a
+            full infrastructure on <strong>Proxmox</strong> (pfSense, Active Directory, Zabbix, DMZ, backups), graded <strong>15/20</strong> at the mock oral exam.
         </p>
 
         <h2>Experience</h2>
@@ -132,29 +125,31 @@
         <h2>Technical projects</h2>
         <div class="two small">
             <div class="entry">
-                <div class="head"><span>Active Directory infrastructure</span></div>
+                <div class="head"><span>Virtualized training room</span></div>
                 <ul>
-                    <li>Windows Server 2019 domain controller (AD DS, DNS)</li>
-                    <li>Accounts imported with a PowerShell script (CSV)</li>
-                    <li>GPOs: passwords, lockout, auditing</li>
+                    <li>Proxmox VE 9: pfSense, AD DS, DNS, DHCP, NTFS shares, HTTPS intranet</li>
+                    <li>Zabbix monitoring of 5 hosts, Telegram alerts</li>
+                    <li>Tested nightly backups, 8-test acceptance plan</li>
                 </ul>
             </div>
             <div class="entry">
-                <div class="head"><span>StratAdvise network</span></div>
+                <div class="head"><span>Security compliance (13/15)</span></div>
                 <ul>
-                    <li>VLAN segmentation (Reception, Management)</li>
-                    <li>Inter-VLAN routing on a Cisco router</li>
-                    <li>DHCP and connectivity testing</li>
+                    <li>pfSense DMZ for Nextcloud, HTTPS everywhere</li>
+                    <li>Fail2Ban, UFW, tcpdump traffic analysis</li>
+                    <li>Reduced attack surface, documented incidents</li>
                 </ul>
             </div>
         </div>
+        <p class="small" style="color:#707b7c">Also: Active Directory infrastructure (Windows Server 2019, GPO) and StratAdvise network (VLANs, inter-VLAN routing).</p>
 
         <h2>Education</h2>
         <div class="line"><span><strong>BTS SIO, SISR option (work-study)</strong> · <em>ESUP Paris</em></span><span>2025 – 2027</span></div>
         <div class="line"><span><strong>Bachelor's program, Physical Sciences</strong> · <em>Sorbonne University</em></span><span>2023 – 2025</span></div>
         <div class="line"><span><strong>French Baccalaureate</strong> · <em>Lycée Voltaire, Math &amp; Engineering</em></span><span>2023</span></div>
 
-        <h2>Interests</h2>
+        <h2>Strengths &amp; interests</h2>
+        <p class="small"><strong>Strengths:</strong> Analytical rigor · user-focused service · autonomy and reliability</p>
         <p class="small"><strong>Tech:</strong> cybersecurity and hardware news · <strong>Sport:</strong> weight training · <strong>Mechanics:</strong> vehicle maintenance</p>
     </main>
 </div>

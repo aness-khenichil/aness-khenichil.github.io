@@ -18,6 +18,8 @@ ws = wb.active
 # Colonnes compétences : C=patrimoine D=incidents E=présence en ligne F=projet G=mise à disposition H=dév. pro
 COL = {'C1': 'C', 'C2': 'D', 'C3': 'E', 'C4': 'F', 'C5': 'G', 'C6': 'H'}
 FORMATION = [
+    ("Déploiement d'une salle de formation virtualisée : Proxmox, pfSense, Active Directory, supervision Zabbix\nDocuments : dossier de réalisation et présentation (portfolio)", "11/26", ['C1', 'C2', 'C4', 'C5']),
+    ("Mise en conformité sécurité de la plateforme d'examen (Annexe II.E) : DMZ, HTTPS, Fail2Ban, Nextcloud\nDocuments : dossier de conformité et présentation (portfolio)", "11/26 au 12/26", ['C1', 'C2', 'C4', 'C5']),
     ("Création et mise à jour de ce portfolio (https://aness-khenichil.github.io)", "Depuis 09/25", ['C3', 'C6']),
     ("Mise en production d'un contrôleur de domaine sous Windows Server 2019 (AD DS, DNS, DHCP)\nDocument : diaporama « Infrastructure Active Directory » (portfolio)", "03/26 au 04/26", ['C1', 'C5']),
     ("Mise en place d'une politique de sécurité des mots de passe via AD DS (GPO, verrouillage, audit)\nDocument : diaporama « Infrastructure Active Directory » (portfolio)", "30/03/26", ['C1', 'C5']),

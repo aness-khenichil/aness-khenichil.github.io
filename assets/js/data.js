@@ -72,6 +72,48 @@ window.COMPETENCES = [
     }
 ];
 
+// Les 3 compétences du Bloc 2 option SISR « Administration des systèmes et des réseaux »
+window.COMPETENCES_B2 = [
+    {
+        id: 'B2.1',
+        short: { fr: 'Concevoir', en: 'Design' },
+        title: { fr: "Concevoir une solution d'infrastructure réseau", en: 'Design a network infrastructure solution' },
+        items: [
+            { fr: 'Analyser un besoin exprimé et son contexte juridique', en: 'Analyze a stated need and its legal context' },
+            { fr: "Étudier l'impact d'une évolution d'un élément d'infrastructure sur le système informatique", en: 'Study the impact of changing an infrastructure component on the IT system' },
+            { fr: "Élaborer un dossier de choix d'une solution d'infrastructure et rédiger les spécifications techniques", en: 'Produce a solution selection file and write the technical specifications' },
+            { fr: "Choisir les éléments nécessaires pour assurer la qualité et la disponibilité d'un service", en: 'Choose the components needed for service quality and availability' },
+            { fr: "Maquetter et prototyper une solution d'infrastructure permettant d'atteindre la qualité de service attendue", en: 'Mock up and prototype an infrastructure solution that meets the expected quality of service' },
+            { fr: "Déterminer et préparer les tests nécessaires à la validation de la solution d'infrastructure retenue", en: 'Define and prepare the tests needed to validate the chosen solution' }
+        ]
+    },
+    {
+        id: 'B2.2',
+        short: { fr: 'Installer et déployer', en: 'Install & deploy' },
+        title: { fr: "Installer, tester et déployer une solution d'infrastructure réseau", en: 'Install, test and deploy a network infrastructure solution' },
+        items: [
+            { fr: "Installer et configurer des éléments d'infrastructure", en: 'Install and configure infrastructure components' },
+            { fr: 'Installer et configurer des éléments nécessaires pour assurer la continuité des services', en: 'Install and configure the components needed for service continuity' },
+            { fr: 'Installer et configurer des éléments nécessaires pour assurer la qualité de service', en: 'Install and configure the components needed for quality of service' },
+            { fr: "Rédiger ou mettre à jour la documentation technique et utilisateur d'une solution d'infrastructure", en: 'Write or update the technical and user documentation of a solution' },
+            { fr: "Tester l'intégration et l'acceptation d'une solution d'infrastructure", en: 'Test the integration and acceptance of an infrastructure solution' },
+            { fr: "Déployer une solution d'infrastructure", en: 'Deploy an infrastructure solution' }
+        ]
+    },
+    {
+        id: 'B2.3',
+        short: { fr: 'Exploiter et superviser', en: 'Operate & monitor' },
+        title: { fr: "Exploiter, dépanner et superviser une solution d'infrastructure réseau", en: 'Operate, troubleshoot and monitor a network infrastructure solution' },
+        items: [
+            { fr: "Administrer sur site et à distance des éléments d'un réseau, de serveurs, de services et d'équipements terminaux", en: 'Administer network components, servers, services and end devices on site and remotely' },
+            { fr: "Automatiser des tâches d'administration", en: 'Automate administration tasks' },
+            { fr: "Gérer des indicateurs et des fichiers d'activité des éléments d'une solution d'infrastructure", en: 'Manage indicators and activity logs of infrastructure components' },
+            { fr: 'Identifier, qualifier, évaluer et réagir face à un incident ou à un problème', en: 'Identify, qualify, assess and respond to an incident or problem' },
+            { fr: "Évaluer, maintenir et améliorer la qualité d'un service", en: 'Assess, maintain and improve service quality' }
+        ]
+    }
+];
+
 // Groupes de réalisations (mêmes sections que le tableau officiel)
 window.GROUPS = {
     formation: { fr: 'Réalisations en cours de formation', en: 'Work during training' },
@@ -82,12 +124,101 @@ window.GROUPS = {
 window.REALISATIONS = [
     // ---- En formation ----
     {
+        slug: 'salle-de-formation',
+        group: 'formation',
+        icon: 'fa-chalkboard-user',
+        badge: { fr: 'Projet E6', en: 'E6 project' },
+        title: { fr: "Déploiement d'une salle de formation virtualisée : Proxmox, pfSense, Active Directory, supervision Zabbix", en: 'Deploying a virtualized training room: Proxmox, pfSense, Active Directory, Zabbix monitoring' },
+        period: { fr: '11/26', en: 'Nov 2026' },
+        comps: ['C1', 'C2', 'C4', 'C5'],
+        comps2: ['B2.1', 'B2.2', 'B2.3'],
+        techs: ['Proxmox VE 9', 'pfSense', 'Windows Server 2022', 'AD DS · DNS · DHCP', 'Debian 12', 'Apache', 'GLPI', 'Zabbix 7.0', 'UFW', 'Tailscale'],
+        summary: { fr: "Infrastructure complète d'un établissement virtualisée sous Proxmox : pare-feu pfSense, domaine Active Directory, partages avec droits, intranet HTTPS, supervision Zabbix avec alertes Telegram et sauvegardes testées.", en: 'A full school infrastructure virtualized on Proxmox: pfSense firewall, Active Directory domain, shares with permissions, HTTPS intranet, Zabbix monitoring with Telegram alerts and tested backups.' },
+        context: { fr: "Projet de l'épreuve E6 : simuler l'infrastructure d'un établissement où chaque poste étudiant rejoint un domaine, reçoit son adresse automatiquement et accède aux ressources selon son profil, le tout supervisé et sauvegardé. L'hyperviseur Proxmox VE 9 tourne sur un portable Dell Latitude 5520 (32 Go), administré à distance par Tailscale.", en: "E6 exam project: simulate a school's infrastructure where every student workstation joins a domain, gets its address automatically and accesses resources according to its profile, all monitored and backed up. The Proxmox VE 9 hypervisor runs on a Dell Latitude 5520 laptop (32 GB), managed remotely through Tailscale." },
+        goals: { fr: "Réaliser les trois niveaux du sujet : serveurs, réseau, DHCP, DNS et poste client ; annuaire, partages avec droits et intranet ; supervision avec alertes, pannes simulées et automatisation par script.", en: 'Deliver the three levels of the brief: servers, network, DHCP, DNS and client workstation; directory, shares with permissions and intranet; monitoring with alerts, simulated failures and script automation.' },
+        done: {
+            fr: [
+                'pfSense isole le LAN 192.168.10.0/24 et assure le routage, le NAT et le NTP',
+                'Domaine exam.local : OU Salle-Formation (Élèves, Professeurs), groupes GG_Eleves et GG_Professeurs, zone DNS inversée',
+                "DHCP de 192.168.10.92 à .103, serveur autorisé dans l'Active Directory, poste Windows 10 joint au domaine",
+                'Partages Cours et Professeurs avec droits NTFS par groupe : lecture seule pour les élèves, modification pour les professeurs',
+                'Intranet Apache en HTTPS (intranet.exam.local) et GLPI sur Debian 12, pare-feu UFW appliqué par script (parfeu.sh)',
+                "Zabbix 7.0 supervise 5 hôtes, vérifie l'intranet chaque minute et envoie les alertes par Telegram",
+                "Sauvegarde nocturne de toutes les machines (vzdump, 7 copies) sur un SSD dédié, copie sur le Proxmox Backup Server de l'école, restauration testée",
+                "Recette de 8 tests conformes et guide d'utilisation pour les élèves, les professeurs et l'administrateur",
+                'Panne DHCP simulée, détectée et résolue en 4 minutes ; incidents réels documentés : disque plein à 88 %, DHCP non autorisé, horloge décalée',
+                "Projet présenté à l'oral blanc du 9 novembre 2026, noté 15/20"
+            ],
+            en: [
+                'pfSense isolates the 192.168.10.0/24 LAN and handles routing, NAT and NTP',
+                'exam.local domain: Salle-Formation OU (Students, Teachers), GG_Eleves and GG_Professeurs groups, reverse DNS zone',
+                'DHCP from 192.168.10.92 to .103, server authorized in Active Directory, Windows 10 workstation joined to the domain',
+                'Cours and Professeurs shares with NTFS permissions per group: read-only for students, modify for teachers',
+                'Apache intranet over HTTPS (intranet.exam.local) and GLPI on Debian 12, UFW firewall applied by script (parfeu.sh)',
+                'Zabbix 7.0 monitors 5 hosts, checks the intranet every minute and sends alerts through Telegram',
+                "Nightly backup of every machine (vzdump, 7 copies) to a dedicated SSD, copy to the school's Proxmox Backup Server, restore tested",
+                'Acceptance test plan of 8 passed tests and a user guide for students, teachers and the administrator',
+                'Simulated DHCP outage detected and fixed in 4 minutes; real incidents documented: disk 88% full, unauthorized DHCP, clock drift',
+                'Presented at the mock oral exam on November 9, 2026, graded 15/20'
+            ]
+        },
+        links: [
+            { kind: 'doc', label: { fr: 'Présentation du projet', en: 'Project presentation' }, href: 'projets/salle-de-formation.html' },
+            { kind: 'doc', label: { fr: 'Dossier de réalisation (PDF)', en: 'Project report (PDF, French)' }, href: 'documents/projets/dossier-salle-de-formation.pdf' }
+        ]
+    },
+    {
+        slug: 'plateforme-examen',
+        group: 'formation',
+        icon: 'fa-lock',
+        badge: { fr: 'Projet E6', en: 'E6 project' },
+        title: { fr: "Mise en conformité sécurité de la plateforme d'examen : DMZ, HTTPS, Fail2Ban, Nextcloud (Annexe II.E)", en: 'Security compliance of the exam platform: DMZ, HTTPS, Fail2Ban, Nextcloud (Annex II.E)' },
+        period: { fr: '11/26 au 12/26', en: 'Nov – Dec 2026' },
+        comps: ['C1', 'C2', 'C4', 'C5'],
+        comps2: ['B2.1', 'B2.2', 'B2.3'],
+        techs: ['pfSense · DMZ', 'Nextcloud (LXC)', 'HTTPS', 'Fail2Ban', 'UFW', 'tcpdump', 'GLPI · LDAP', 'MariaDB', 'Zabbix 7.0', 'Proxmox Backup Server'],
+        summary: { fr: "Évolution de la salle de formation pour respecter l'Annexe II.E du référentiel : 13 exigences sur 15 réalisées et prouvées, avec une DMZ, le chiffrement HTTPS, la détection d'intrusions et une surface d'attaque réduite.", en: 'Upgrading the training room to meet Annex II.E of the curriculum: 13 of 15 requirements met and proven, with a DMZ, HTTPS encryption, intrusion detection and a reduced attack surface.' },
+        context: { fr: "Projet de l'épreuve E6 : faire évoluer l'infrastructure de la salle de formation pour qu'elle respecte l'Annexe II.E du référentiel BTS SIO : plusieurs périmètres de sécurité, chiffrement des échanges, gestion des incidents, détection d'intrusions, sauvegarde et supervision.", en: 'E6 exam project: upgrade the training room infrastructure so it meets Annex II.E of the BTS SIO curriculum: several security perimeters, encrypted traffic, incident management, intrusion detection, backup and monitoring.' },
+        goals: { fr: 'Mettre en place chaque exigence, la tester, en conserver la preuve et documenter les limites restantes.', en: 'Implement each requirement, test it, keep the evidence and document the remaining limits.' },
+        done: {
+            fr: [
+                'Réseau découpé en trois zones (WAN, LAN, DMZ) séparées par pfSense, une par pont virtuel Proxmox',
+                'Nextcloud isolé en DMZ par 4 règles pfSense : la DMZ ne peut jamais joindre le LAN (ping du contrôleur de domaine refusé)',
+                "HTTPS sur l'intranet, GLPI, Nextcloud et l'administration de pfSense, avec redirection automatique depuis le HTTP",
+                "GLPI 10.0.16 authentifié par l'Active Directory (LDAP) ; l'ancien accès qui exposait les fichiers internes est bloqué",
+                'Pare-feu UFW : tout refuser en entrée, chaque port limité à sa source (80, 443 et 22 pour le LAN, 10050 pour Zabbix seul)',
+                "Fail2Ban sur l'hyperviseur : 3 échecs en 10 minutes entraînent un bannissement d'une heure, testé",
+                "Surface d'attaque réduite : Webmin et Adminer désactivés, MariaDB limitée à la machine locale, version d'Apache masquée, cookie GLPI protégé",
+                'Analyse de trafic avec tcpdump : requête HTTP lisible en clair, ce qui a justifié le passage au HTTPS',
+                "Deux sauvegardes chaque nuit : SSD dédié (7 copies) et Proxmox Backup Server de l'école",
+                'Snapshot Proxmox avant chaque modification risquée ; 5 incidents analysés et résolus'
+            ],
+            en: [
+                'Network split into three zones (WAN, LAN, DMZ) separated by pfSense, one per Proxmox virtual bridge',
+                'Nextcloud isolated in a DMZ by 4 pfSense rules: the DMZ can never reach the LAN (ping to the domain controller refused)',
+                'HTTPS on the intranet, GLPI, Nextcloud and the pfSense admin page, with automatic redirection from HTTP',
+                'GLPI 10.0.16 authenticated against Active Directory (LDAP); the old access that exposed internal files is blocked',
+                'UFW firewall: deny all inbound, each port limited to its source (80, 443 and 22 for the LAN, 10050 for Zabbix only)',
+                'Fail2Ban on the hypervisor: 3 failures in 10 minutes trigger a one-hour ban, tested',
+                'Reduced attack surface: Webmin and Adminer disabled, MariaDB bound to localhost, Apache version hidden, GLPI cookie protected',
+                'Traffic analysis with tcpdump: an HTTP request readable in clear text, which justified switching to HTTPS',
+                "Two backups every night: dedicated SSD (7 copies) and the school's Proxmox Backup Server",
+                'Proxmox snapshot before every risky change; 5 incidents analyzed and solved'
+            ]
+        },
+        links: [
+            { kind: 'doc', label: { fr: 'Présentation du projet', en: 'Project presentation' }, href: 'projets/plateforme-examen.html' },
+            { kind: 'doc', label: { fr: 'Dossier de conformité (PDF)', en: 'Compliance report (PDF, French)' }, href: 'documents/projets/dossier-plateforme-examen.pdf' }
+        ]
+    },
+    {
         slug: 'controleur-de-domaine',
         group: 'formation',
         icon: 'fa-server',
         title: { fr: "Mise en production d'un contrôleur de domaine sous Windows Server 2019 (AD DS, DNS, DHCP)", en: 'Deploying a Windows Server 2019 domain controller (AD DS, DNS, DHCP)' },
         period: { fr: '03/26 au 04/26', en: 'Mar 2026 – Apr 2026' },
         comps: ['C1', 'C5'],
+        comps2: ['B2.2'],
         techs: ['Windows Server 2019', 'AD DS', 'DNS', 'PowerShell', 'VirtualBox'],
         summary: { fr: 'Déploiement du domaine esup.local sur le serveur SRV-AD01 et création des comptes utilisateurs par script.', en: 'Set up the esup.local domain on the SRV-AD01 server and created user accounts with a script.' },
         context: { fr: "Projet du Bloc 1 en formation : mettre en place l'annuaire centralisé d'une ESN fictive.", en: 'Block 1 training project: build the centralized directory of a fictional IT services company.' },
@@ -117,6 +248,7 @@ window.REALISATIONS = [
         title: { fr: "Mise en place d'une politique de sécurité des mots de passe via AD DS", en: 'Implementing a password security policy with AD DS' },
         period: { fr: '30/03/26', en: 'Mar 30, 2026' },
         comps: ['C1', 'C5'],
+        comps2: ['B2.2'],
         techs: ['GPO', 'AD DS', { fr: 'Observateur d’événements', en: 'Event Viewer' }, { fr: 'Pare-feu Windows', en: 'Windows Firewall' }],
         summary: { fr: 'Durcissement du domaine par GPO : complexité des mots de passe, verrouillage des comptes, carte à puce, audit des connexions.', en: 'Domain hardening with GPOs: password complexity, account lockout, smart card and logon auditing.' },
         context: { fr: 'Suite du projet Active Directory : sécuriser les comptes du domaine esup.local.', en: 'Follow-up to the Active Directory project: secure the accounts of the esup.local domain.' },
@@ -146,6 +278,7 @@ window.REALISATIONS = [
         title: { fr: 'StratAdvise : infrastructure réseau segmentée (VLAN, DHCP, routage inter-VLAN)', en: 'StratAdvise: segmented network infrastructure (VLANs, DHCP, inter-VLAN routing)' },
         period: { fr: '11/25', en: 'Nov 2025' },
         comps: ['C5'],
+        comps2: ['B2.1', 'B2.2'],
         techs: ['Cisco Packet Tracer', 'VLAN', '802.1Q', { fr: 'Routage inter-VLAN', en: 'Inter-VLAN routing' }, 'DHCP', 'Wi-Fi'],
         summary: { fr: "Conception et test du réseau d'un cabinet de conseil : VLAN Accueil et Gestion, routage entre VLAN, postes filaires et Wi-Fi.", en: 'Designed and tested the network of a consulting firm: Reception and Management VLANs, inter-VLAN routing, wired and Wi-Fi workstations.' },
         context: { fr: 'Projet de formation pour le cabinet fictif StratAdvise : séparer les flux des visiteurs et du personnel.', en: 'Training project for the fictional firm StratAdvise: separate visitor traffic from staff traffic.' },
@@ -331,7 +464,7 @@ window.UI = {
     fr: {
         title: 'Aness Khenichil · Portfolio BTS SIO SISR',
         description: "Portfolio BTS SIO option SISR d'Aness Khenichil, alternant IT chez QSRP : compétences du Bloc 1, réalisations professionnelles, tableau de synthèse E5 et veille technologique.",
-        roles: ['Administration systèmes et réseaux', 'Microsoft 365 · Intune · Teams Rooms', 'Sécurité Active Directory', 'Réseaux Cisco', 'Support utilisateurs'],
+        roles: ['Administration systèmes et réseaux', 'Proxmox · pfSense · Zabbix', 'Microsoft 365 · Intune · Teams Rooms', 'Sécurité Active Directory', 'Réseaux Cisco', 'Support utilisateurs'],
         themeToDark: 'Passer en thème sombre', themeToLight: 'Passer en thème clair',
         menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu',
         langSwitch: 'Switch to English',
@@ -340,7 +473,7 @@ window.UI = {
         compCount: n => n > 1 ? `${n} réalisations` : `${n} réalisation`,
         compShow: n => n > 1 ? `Voir les ${n} réalisations` : 'Voir la réalisation',
         meterLabel: (n, total) => `${n} réalisation${n > 1 ? 's' : ''} sur ${total} mobilise${n > 1 ? 'nt' : ''} cette compétence`,
-        meterShort: 'Réalisations concernées',
+        meterShort: 'Réalisations concernées', bloc1: 'Bloc 1', bloc2: 'Bloc 2 SISR',
         openSheet: 'Voir la fiche', sheet: 'Fiche',
         context: 'Contexte', goals: 'Objectifs', done: "Ce que j'ai réalisé", skills: 'Compétences mobilisées', tech: 'Technologies', docs: 'Documents',
         noDocs: 'Documents et captures présentés à l’oral.',
@@ -357,7 +490,7 @@ window.UI = {
     en: {
         title: 'Aness Khenichil · BTS SIO SISR Portfolio',
         description: 'Portfolio of Aness Khenichil, IT apprentice at QSRP and BTS SIO student (infrastructure, systems and networks): skills, professional achievements, summary table and technology watch.',
-        roles: ['Systems & network administration', 'Microsoft 365 · Intune · Teams Rooms', 'Active Directory security', 'Cisco networking', 'User support'],
+        roles: ['Systems & network administration', 'Proxmox · pfSense · Zabbix', 'Microsoft 365 · Intune · Teams Rooms', 'Active Directory security', 'Cisco networking', 'User support'],
         themeToDark: 'Switch to dark theme', themeToLight: 'Switch to light theme',
         menuOpen: 'Open menu', menuClose: 'Close menu',
         langSwitch: 'Passer en français',
@@ -366,7 +499,7 @@ window.UI = {
         compCount: n => `${n} achievement${n > 1 ? 's' : ''}`,
         compShow: n => n > 1 ? `See the ${n} achievements` : 'See the achievement',
         meterLabel: (n, total) => `${n} of ${total} achievements use this skill`,
-        meterShort: 'Achievements using it',
+        meterShort: 'Achievements using it', bloc1: 'Block 1', bloc2: 'Block 2 SISR',
         openSheet: 'View details', sheet: 'Details',
         context: 'Context', goals: 'Goals', done: 'What I did', skills: 'Skills used', tech: 'Technologies', docs: 'Documents',
         noDocs: 'Documents and screenshots shown during the oral exam.',

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salle de formation virtualisée | Aness Khenichil</title>
+    <meta name="description" content="Projet E6 BTS SIO SISR : infrastructure d'établissement virtualisée sous Proxmox VE 9 avec pfSense, Active Directory, intranet, supervision Zabbix et sauvegardes.">
+    <script>
+        // Langue choisie sur le portfolio (même site) ou dans l'adresse
+        (function () {
+            var l = null;
+            try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); } catch (e) {}
+            if (l !== 'en') l = 'fr';
+            document.documentElement.lang = l;
+            document.documentElement.dataset.lang = l;
+        })();
+    </script>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="slides.css">
+</head>
+<body>
+<nav aria-label="Portfolio">
+<a class="back-link" href="../index.html#realisations">&larr; <span data-l="fr">Retour au portfolio</span><span data-l="en">Back to portfolio</span></a>
+<button class="lang-toggle" type="button"><span class="sr-only lang-sr">Switch to English: </span><span data-v="fr">FR</span><span data-v="en">EN</span></button>
+</nav>
+<footer class="footer-bar">Aness Khenichil · BTS SIO SISR · <span data-l="fr">Salle de formation</span><span data-l="en">Training room</span></footer>
+
+<div class="reveal">
+<div class="slides">
+
+    <section class="cover">
+        <span class="kicker"><span data-l="fr">Projet E6 · novembre 2026</span><span data-l="en">E6 project · November 2026</span></span>
+        <h1><span data-l="fr">Salle de <span>formation</span></span><span data-l="en">Training <span>room</span></span></h1>
+        <p class="muted" style="font-size:.75em"><span data-l="fr">Infrastructure d'établissement virtualisée sous Proxmox VE 9</span><span data-l="en">A school infrastructure virtualized on Proxmox VE 9</span></p>
+        <div class="chips"><span>Proxmox VE 9</span><span>pfSense</span><span>Windows Server 2022</span><span>Debian 12</span><span>Zabbix 7.0</span><span>GLPI</span></div>
+        <p class="meta">Aness Khenichil · <span data-l="fr">BTS SIO option SISR</span><span data-l="en">BTS SIO, SISR option</span> · ESUP Paris</p>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Contexte</span><span data-l="en">Context</span></span>
+        <h2><span data-l="fr">Besoin et niveaux du sujet</span><span data-l="en">Needs and brief levels</span></h2>
+        <div class="cols even">
+            <div class="panel">
+                <span class="tag"><span data-l="fr">Besoin</span><span data-l="en">Need</span></span>
+                <p data-l="fr">Simuler l'infrastructure d'un établissement : chaque poste étudiant <strong>rejoint un domaine</strong>, reçoit son adresse automatiquement et accède aux ressources partagées <strong>selon son profil</strong>. L'ensemble est <strong>supervisé et sauvegardé</strong>.</p>
+                <p data-l="en">Simulate a school's infrastructure: every student workstation <strong>joins a domain</strong>, gets its address automatically and accesses shared resources <strong>according to its profile</strong>. Everything is <strong>monitored and backed up</strong>.</p>
+                <p class="muted" data-l="fr">Hyperviseur Proxmox VE 9 sur un portable Dell Latitude 5520 (32 Go), administré à distance par Tailscale.</p>
+                <p class="muted" data-l="en">Proxmox VE 9 hypervisor on a Dell Latitude 5520 laptop (32 GB), managed remotely through Tailscale.</p>
+            </div>
+            <table class="data">
+                <thead><tr><th><span data-l="fr">Niveau</span><span data-l="en">Level</span></th><th><span data-l="fr">Attendu</span><span data-l="en">Expected</span></th><th><span data-l="fr">État</span><span data-l="en">Status</span></th></tr></thead>
+                <tbody>
+                    <tr><td>1</td><td><span data-l="fr">Serveurs, réseau, DHCP, DNS, poste client</span><span data-l="en">Servers, network, DHCP, DNS, client</span></td><td class="ok"><span data-l="fr">Réalisé</span><span data-l="en">Done</span></td></tr>
+                    <tr><td>2</td><td><span data-l="fr">Annuaire, utilisateurs et groupes, partages avec droits, intranet</span><span data-l="en">Directory, users and groups, shares with permissions, intranet</span></td><td class="ok"><span data-l="fr">Réalisé</span><span data-l="en">Done</span></td></tr>
+                    <tr><td>3</td><td><span data-l="fr">Supervision avec alertes, pannes simulées, automatisation par script</span><span data-l="en">Monitoring with alerts, simulated failures, script automation</span></td><td class="ok"><span data-l="fr">Réalisé*</span><span data-l="en">Done*</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="muted" style="font-size:.5em; margin-top:.8em" data-l="fr">* Sauf le script de création des comptes, en cours.</p>
+        <p class="muted" style="font-size:.5em; margin-top:.8em" data-l="en">* Except the account creation script, in progress.</p>
+    </section>
+
+    <section>
+        <span class="kicker">Architecture</span>
+        <h2><span data-l="fr">Machines et plan d'adressage</span><span data-l="en">Machines and addressing plan</span></h2>
+        <table class="data">
+            <thead><tr><th><span data-l="fr">Machine</span><span data-l="en">Machine</span></th><th><span data-l="fr">Adresse</span><span data-l="en">Address</span></th><th><span data-l="fr">Rôle</span><span data-l="en">Role</span></th></tr></thead>
+            <tbody>
+                <tr><td><strong>pfSense</strong> (VM 100)</td><td>LAN <code>192.168.10.254</code> · WAN <code>192.168.1.16</code></td><td><span data-l="fr">Pare-feu, routeur, NAT, NTP</span><span data-l="en">Firewall, router, NAT, NTP</span></td></tr>
+                <tr><td><strong>Windows Server 2022</strong> (VM 101)</td><td><code>192.168.10.10</code></td><td><span data-l="fr">AD DS, DNS, DHCP, partages (domaine <code>exam.local</code>)</span><span data-l="en">AD DS, DNS, DHCP, shares (<code>exam.local</code> domain)</span></td></tr>
+                <tr><td><strong>Debian 12</strong> (VM 102)</td><td><code>192.168.10.20</code></td><td><span data-l="fr">Intranet, GLPI, pare-feu UFW</span><span data-l="en">Intranet, GLPI, UFW firewall</span></td></tr>
+                <tr><td><strong>Zabbix 7.0</strong> (VM 103)</td><td><code>192.168.10.30</code></td><td><span data-l="fr">Supervision, alertes Telegram</span><span data-l="en">Monitoring, Telegram alerts</span></td></tr>
+                <tr><td><strong>PC-ELEVE01</strong> (VM 104)</td><td>DHCP <code>.92</code> → <code>.103</code></td><td><span data-l="fr">Poste client Windows 10 Pro</span><span data-l="en">Windows 10 Pro client</span></td></tr>
+                <tr><td><strong>Proxmox VE 9</strong></td><td><code>192.168.1.78</code></td><td><span data-l="fr">Hyperviseur, sauvegardes</span><span data-l="en">Hypervisor, backups</span></td></tr>
+            </tbody>
+        </table>
+        <p class="muted" style="font-size:.55em; margin-top:1em" data-l="fr">pfSense isole le LAN <code>192.168.10.0/24</code> et en est la seule porte de sortie. Les adresses fixes des serveurs sont hors de la plage DHCP : aucun conflit possible.</p>
+        <p class="muted" style="font-size:.55em; margin-top:1em" data-l="en">pfSense isolates the <code>192.168.10.0/24</code> LAN and is its only way out. Server static addresses sit outside the DHCP range: no conflict is possible.</p>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Niveau 1 et 2</span><span data-l="en">Levels 1 and 2</span></span>
+        <h2><span data-l="fr">Annuaire et DHCP</span><span data-l="en">Directory and DHCP</span></h2>
+        <div class="cols reverse">
+            <div class="panel">
+                <ul data-l="fr">
+                    <li>Domaine <code>exam.local</code> : OU <code>Salle-Formation</code> avec une sous-OU <strong>Élèves</strong> et une sous-OU <strong>Professeurs</strong></li>
+                    <li>Droits attribués aux groupes <code>GG_Eleves</code> et <code>GG_Professeurs</code>, jamais aux personnes</li>
+                    <li>Zone DNS inversée et horloge synchronisée sur pfSense (NTP)</li>
+                    <li>Étendue DHCP <code>Reseau_Exam</code> : <code>.92</code> à <code>.103</code>, passerelle <code>.254</code>, DNS <code>.10</code>, bail de 8 jours, serveur autorisé dans l'AD</li>
+                </ul>
+                <ul data-l="en">
+                    <li><code>exam.local</code> domain: <code>Salle-Formation</code> OU with a <strong>Students</strong> sub-OU and a <strong>Teachers</strong> sub-OU</li>
+                    <li>Permissions given to the <code>GG_Eleves</code> and <code>GG_Professeurs</code> groups, never to individuals</li>
+                    <li>Reverse DNS zone and clock synchronized with pfSense (NTP)</li>
+                    <li><code>Reseau_Exam</code> DHCP scope: <code>.92</code> to <code>.103</code>, gateway <code>.254</code>, DNS <code>.10</code>, 8-day lease, server authorized in AD</li>
+                </ul>
+            </div>
+            <figure class="fig"><img class="shot" src="../images/salle-formation/01-ipconfig-pc-eleve01.png" alt="ipconfig /all PC-ELEVE01"><figcaption><span data-l="fr">PC-ELEVE01 reçoit sa configuration par DHCP et appartient au domaine.</span><span data-l="en">PC-ELEVE01 gets its settings from DHCP and belongs to the domain.</span></figcaption></figure>
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Niveau 2</span><span data-l="en">Level 2</span></span>
+        <h2><span data-l="fr">Partages avec droits</span><span data-l="en">Shares with permissions</span></h2>
+        <div class="cols" style="grid-template-columns:1.35fr 1fr">
+            <div class="shots two">
+                <figure><img class="shot" src="../images/salle-formation/02-acces-refuse-eleve01.png" alt="eleve01 : accès refusé / access denied"><figcaption><span data-l="fr"><code>eleve01</code> : création refusée dans Cours</span><span data-l="en"><code>eleve01</code>: file creation denied in Cours</span></figcaption></figure>
+                <figure><img class="shot" src="../images/salle-formation/03-fichier-cree-prof01.png" alt="prof01 : fichier créé / file created"><figcaption><span data-l="fr"><code>prof01</code> : fichier créé dans Cours</span><span data-l="en"><code>prof01</code>: file created in Cours</span></figcaption></figure>
+            </div>
+            <div>
+                <table class="data">
+                    <thead><tr><th><span data-l="fr">Partage</span><span data-l="en">Share</span></th><th><span data-l="fr">Professeurs</span><span data-l="en">Teachers</span></th><th><span data-l="fr">Élèves</span><span data-l="en">Students</span></th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Cours</strong></td><td><span data-l="fr">Modification</span><span data-l="en">Modify</span></td><td><span data-l="fr">Lecture seule</span><span data-l="en">Read only</span></td></tr>
+                        <tr><td><strong>Professeurs</strong></td><td><span data-l="fr">Modification</span><span data-l="en">Modify</span></td><td><span data-l="fr">Aucun accès</span><span data-l="en">No access</span></td></tr>
+                    </tbody>
+                </table>
+                <p class="muted" style="font-size:.55em; margin-top:1em" data-l="fr">Héritage NTFS coupé. Droits de partage larges, droits NTFS restrictifs : c'est le plus restrictif des deux qui s'applique.</p>
+                <p class="muted" style="font-size:.55em; margin-top:1em" data-l="en">NTFS inheritance disabled. Broad share permissions, strict NTFS permissions: the most restrictive of the two applies.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Niveau 2 et 3</span><span data-l="en">Levels 2 and 3</span></span>
+        <h2><span data-l="fr">Intranet et pare-feu Linux</span><span data-l="en">Intranet and Linux firewall</span></h2>
+        <div class="cols even">
+            <div class="panel">
+                <span class="tag">Apache · Debian 12</span>
+                <ul data-l="fr">
+                    <li>Page d'accueil de la salle publiée sous <code>intranet.exam.local</code></li>
+                    <li>HTTPS avec <strong>redirection automatique</strong> depuis le HTTP</li>
+                    <li>GLPI hébergé sur la même Debian pour la gestion des incidents</li>
+                </ul>
+                <ul data-l="en">
+                    <li>Room home page published as <code>intranet.exam.local</code></li>
+                    <li>HTTPS with <strong>automatic redirection</strong> from HTTP</li>
+                    <li>GLPI hosted on the same Debian for incident management</li>
+                </ul>
+            </div>
+            <div class="panel">
+                <span class="tag orange"><span data-l="fr">Script parfeu.sh</span><span data-l="en">parfeu.sh script</span></span>
+                <p data-l="fr"><code>/usr/local/bin/parfeu.sh</code> applique avec UFW une politique <strong>« tout refuser »</strong> en entrée, puis n'ouvre que :</p>
+                <p data-l="en"><code>/usr/local/bin/parfeu.sh</code> applies a <strong>“deny all”</strong> inbound policy with UFW, then only opens:</p>
+                <ul data-l="fr">
+                    <li>le web (80, 443) et SSH pour le LAN</li>
+                    <li>l'agent Zabbix (10050) pour le seul serveur de supervision</li>
+                </ul>
+                <ul data-l="en">
+                    <li>web (80, 443) and SSH for the LAN</li>
+                    <li>the Zabbix agent (10050) for the monitoring server only</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Exploitation</span><span data-l="en">Operations</span></span>
+        <h2><span data-l="fr">Supervision Zabbix</span><span data-l="en">Zabbix monitoring</span></h2>
+        <div class="cols">
+            <img class="shot" src="../images/salle-formation/04-zabbix-hotes.png" alt="Zabbix : 5 hôtes / 5 hosts">
+            <div class="panel">
+                <ul data-l="fr">
+                    <li><strong>5 hôtes</strong> : pfSense en SNMP ; Windows Server, Debian, serveur Zabbix et Proxmox par l'agent Zabbix</li>
+                    <li>Un <strong>scénario web</strong> vérifie chaque minute que l'intranet répond avec le bon contenu</li>
+                    <li>Chaque problème et chaque résolution sont envoyés sur téléphone par un <strong>bot Telegram</strong></li>
+                </ul>
+                <ul data-l="en">
+                    <li><strong>5 hosts</strong>: pfSense via SNMP; Windows Server, Debian, the Zabbix server and Proxmox via the Zabbix agent</li>
+                    <li>A <strong>web scenario</strong> checks every minute that the intranet answers with the right content</li>
+                    <li>Every problem and every recovery is sent to a phone by a <strong>Telegram bot</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Panne simulée</span><span data-l="en">Simulated failure</span></span>
+        <h2><span data-l="fr">Service DHCP arrêté : détecté et résolu en 4 minutes</span><span data-l="en">DHCP service stopped: detected and fixed in 4 minutes</span></h2>
+        <div class="cols" style="grid-template-columns:1.6fr 1fr">
+            <div>
+                <img class="shot" src="../images/salle-formation/06-panne-dhcp-zabbix.png" alt="Zabbix : panne DHCP résolue / DHCP outage resolved">
+                <p class="muted" style="font-size:.55em; margin-top:1em" data-l="fr">Zabbix détecte l'arrêt du service <code>DHCPServer</code> sur le Windows Server, l'alerte part sur Telegram, le service est relancé : problème résolu en 4 minutes (heures affichées en UTC).</p>
+                <p class="muted" style="font-size:.55em; margin-top:1em" data-l="en">Zabbix detects that the <code>DHCPServer</code> service stopped on the Windows Server, the alert goes to Telegram, the service is restarted: problem fixed in 4 minutes (times shown in UTC).</p>
+            </div>
+            <img class="shot" style="max-height:520px" src="../images/salle-formation/07-alerte-telegram.jpg" alt="Alertes Telegram / Telegram alerts">
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Continuité de service</span><span data-l="en">Service continuity</span></span>
+        <h2><span data-l="fr">Sauvegardes</span><span data-l="en">Backups</span></h2>
+        <table class="data">
+            <tbody>
+                <tr><th><span data-l="fr">Fréquence</span><span data-l="en">Frequency</span></th><td><span data-l="fr">Chaque nuit à 02:00, toutes les VM et le conteneur</span><span data-l="en">Every night at 02:00, every VM and the container</span></td></tr>
+                <tr><th><span data-l="fr">Méthode</span><span data-l="en">Method</span></th><td><span data-l="fr">vzdump en mode snapshot (sans arrêt), compression zstd</span><span data-l="en">vzdump in snapshot mode (no downtime), zstd compression</span></td></tr>
+                <tr><th><span data-l="fr">Stockage</span><span data-l="en">Storage</span></th><td><span data-l="fr">SSD de 512 Go dédié (<code>backup-ssd</code>), séparé du disque système</span><span data-l="en">Dedicated 512 GB SSD (<code>backup-ssd</code>), separate from the system disk</span></td></tr>
+                <tr><th><span data-l="fr">Rétention</span><span data-l="en">Retention</span></th><td><span data-l="fr">7 sauvegardes par machine</span><span data-l="en">7 backups per machine</span></td></tr>
+                <tr><th><span data-l="fr">Restauration</span><span data-l="en">Restore</span></th><td class="ok"><span data-l="fr">Testée : VM 102 restaurée dans une VM de test 902</span><span data-l="en">Tested: VM 102 restored into test VM 902</span></td></tr>
+                <tr><th><span data-l="fr">Copie externe</span><span data-l="en">Off-host copy</span></th><td><span data-l="fr">À 01:30 sur le Proxmox Backup Server de l'école (<code>pbs-ecole</code>)</span><span data-l="en">At 01:30 to the school's Proxmox Backup Server (<code>pbs-ecole</code>)</span></td></tr>
+            </tbody>
+        </table>
+        <img class="shot" style="margin-top:22px; max-height:120px" src="../images/salle-formation/05-taches-sauvegarde.png" alt="Tâches de sauvegarde Proxmox / Proxmox backup jobs">
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Exploitation</span><span data-l="en">Operations</span></span>
+        <h2><span data-l="fr">Incidents d'exploitation</span><span data-l="en">Operational incidents</span></h2>
+        <table class="data" style="font-size:.52em">
+            <thead><tr><th>Incident</th><th>Type</th><th>Cause</th><th><span data-l="fr">Résolution</span><span data-l="en">Fix</span></th></tr></thead>
+            <tbody>
+                <tr><td><span data-l="fr">Service DHCP arrêté</span><span data-l="en">DHCP service stopped</span></td><td><span data-l="fr">Simulé</span><span data-l="en">Simulated</span></td><td><span data-l="fr">Arrêt volontaire</span><span data-l="en">Stopped on purpose</span></td><td><span data-l="fr">Alerte Zabbix et Telegram, service relancé (4 min)</span><span data-l="en">Zabbix and Telegram alert, service restarted (4 min)</span></td></tr>
+                <tr><td><span data-l="fr">Intranet arrêté</span><span data-l="en">Intranet down</span></td><td><span data-l="fr">Simulé</span><span data-l="en">Simulated</span></td><td><span data-l="fr">Arrêt d'Apache</span><span data-l="en">Apache stopped</span></td><td><span data-l="fr">Détecté par le scénario web, service relancé</span><span data-l="en">Detected by the web scenario, service restarted</span></td></tr>
+                <tr><td><span data-l="fr">Disque de l'hyperviseur à 88 %</span><span data-l="en">Hypervisor disk at 88%</span></td><td><span data-l="fr">Réel</span><span data-l="en">Real</span></td><td><span data-l="fr">Sauvegardes et ISO sur le disque système</span><span data-l="en">Backups and ISOs on the system disk</span></td><td><span data-l="fr">Nettoyage puis SSD dédié aux sauvegardes : retour à 36 %</span><span data-l="en">Cleanup, then an SSD dedicated to backups: back to 36%</span></td></tr>
+                <tr><td><span data-l="fr">DHCP non autorisé (erreur 20070)</span><span data-l="en">Unauthorized DHCP (error 20070)</span></td><td><span data-l="fr">Réel</span><span data-l="en">Real</span></td><td><span data-l="fr">Compte sans droit d'administrateur de l'entreprise</span><span data-l="en">Account without Enterprise Admin rights</span></td><td><span data-l="fr">Autorisation avec le compte Administrateur</span><span data-l="en">Authorized with the Administrator account</span></td></tr>
+                <tr><td><span data-l="fr">Horloge du serveur décalée d'une heure</span><span data-l="en">Server clock one hour off</span></td><td><span data-l="fr">Réel</span><span data-l="en">Real</span></td><td><span data-l="fr">Contrôleur de domaine sur son horloge locale</span><span data-l="en">Domain controller on its local clock</span></td><td><span data-l="fr">Synchronisation NTP sur pfSense</span><span data-l="en">NTP sync with pfSense</span></td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Recette</span><span data-l="en">Acceptance testing</span></span>
+        <h2><span data-l="fr">8 tests, 8 conformes</span><span data-l="en">8 tests, 8 passed</span></h2>
+        <table class="data" style="font-size:.55em">
+            <thead><tr><th>Test</th><th><span data-l="fr">Résultat attendu</span><span data-l="en">Expected result</span></th><th><span data-l="fr">Résultat</span><span data-l="en">Result</span></th></tr></thead>
+            <tbody>
+                <tr><td><code>ipconfig /all</code> <span data-l="fr">sur</span><span data-l="en">on</span> PC-ELEVE01</td><td><span data-l="fr">Adresse 192.168.10.93, DNS 192.168.10.10, suffixe exam.local</span><span data-l="en">Address 192.168.10.93, DNS 192.168.10.10, exam.local suffix</span></td><td class="ok">✓</td></tr>
+                <tr><td><code>ping 8.8.8.8</code></td><td><span data-l="fr">Accès Internet par pfSense</span><span data-l="en">Internet access through pfSense</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Connexion avec</span><span data-l="en">Sign-in with</span> <code>EXAM\eleve01</code></td><td><span data-l="fr">Session du domaine ouverte</span><span data-l="en">Domain session opened</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Fichier dans Cours par</span><span data-l="en">File in Cours by</span> <code>eleve01</code></td><td><span data-l="fr">Accès refusé</span><span data-l="en">Access denied</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Fichier dans Cours par</span><span data-l="en">File in Cours by</span> <code>prof01</code></td><td><span data-l="fr">Fichier créé</span><span data-l="en">File created</span></td><td class="ok">✓</td></tr>
+                <tr><td><code>https://intranet.exam.local</code></td><td><span data-l="fr">Page de l'intranet</span><span data-l="en">Intranet page</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Port 10050 de la Debian depuis le client</span><span data-l="en">Debian port 10050 from the client</span></td><td><span data-l="fr">Refusé par le pare-feu</span><span data-l="en">Refused by the firewall</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Arrêt du service DHCP</span><span data-l="en">DHCP service stopped</span></td><td><span data-l="fr">Alerte Zabbix et Telegram, puis résolution</span><span data-l="en">Zabbix and Telegram alert, then recovery</span></td><td class="ok">✓</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Accompagnement des utilisateurs</span><span data-l="en">User support</span></span>
+        <h2><span data-l="fr">Guide d'utilisation</span><span data-l="en">User guide</span></h2>
+        <div class="cols" style="grid-template-columns:1fr 1fr 1fr; align-items:stretch">
+            <div class="panel">
+                <span class="tag"><span data-l="fr">Élève</span><span data-l="en">Student</span></span>
+                <ul data-l="fr"><li>Se connecter avec <code>EXAM\identifiant</code></li><li>Ouvrir les cours : <code>\\192.168.10.10\Cours</code></li><li>Consulter l'intranet</li><li>Signaler une panne dans GLPI</li></ul>
+                <ul data-l="en"><li>Sign in with <code>EXAM\username</code></li><li>Open courses: <code>\\192.168.10.10\Cours</code></li><li>Browse the intranet</li><li>Report an issue in GLPI</li></ul>
+            </div>
+            <div class="panel">
+                <span class="tag"><span data-l="fr">Professeur</span><span data-l="en">Teacher</span></span>
+                <ul data-l="fr"><li>Se connecter avec son compte du domaine</li><li>Déposer les supports dans <code>Cours</code>, les documents internes dans <code>Professeurs</code></li><li>Partager des fichiers avec Nextcloud</li></ul>
+                <ul data-l="en"><li>Sign in with a domain account</li><li>Put course material in <code>Cours</code>, internal documents in <code>Professeurs</code></li><li>Share files with Nextcloud</li></ul>
+            </div>
+            <div class="panel">
+                <span class="tag orange"><span data-l="fr">Administrateur</span><span data-l="en">Administrator</span></span>
+                <ul data-l="fr"><li>Créer un utilisateur : <code>New-ADUser</code> puis ajout au groupe</li><li>État des serveurs : Zabbix</li><li>Tickets : GLPI</li><li>Restaurer : Proxmox, <code>backup-ssd</code></li></ul>
+                <ul data-l="en"><li>Create a user: <code>New-ADUser</code>, then add to a group</li><li>Server status: Zabbix</li><li>Tickets: GLPI</li><li>Restore: Proxmox, <code>backup-ssd</code></li></ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Bilan</span><span data-l="en">Review</span></span>
+        <h2><span data-l="fr">Résultat et perspectives</span><span data-l="en">Results and next steps</span></h2>
+        <div class="cols even">
+            <div class="panel">
+                <span class="tag"><span data-l="fr">Résultat</span><span data-l="en">Results</span></span>
+                <ul data-l="fr">
+                    <li>Niveaux 1 et 2 réalisés et testés, niveau 3 en grande partie</li>
+                    <li>Une panne simulée et trois incidents réels documentés</li>
+                    <li>Support de l'<strong>oral blanc du 9 novembre 2026, noté 15/20</strong></li>
+                </ul>
+                <ul data-l="en">
+                    <li>Levels 1 and 2 done and tested, level 3 mostly done</li>
+                    <li>One simulated failure and three real incidents documented</li>
+                    <li>Used for the <strong>mock oral exam on November 9, 2026, graded 15/20</strong></li>
+                </ul>
+            </div>
+            <div class="panel">
+                <span class="tag orange"><span data-l="fr">Améliorations prévues</span><span data-l="en">Planned improvements</span></span>
+                <ul data-l="fr">
+                    <li>Script PowerShell de création des comptes depuis un CSV (en cours)</li>
+                    <li>GPO de connexion automatique du lecteur réseau <code>Cours</code></li>
+                    <li>Autorité de certification interne</li>
+                    <li>Test de restauration depuis le Proxmox Backup Server de l'école</li>
+                </ul>
+                <ul data-l="en">
+                    <li>PowerShell script to create accounts from a CSV (in progress)</li>
+                    <li>GPO to map the <code>Cours</code> network drive automatically</li>
+                    <li>Internal certificate authority</li>
+                    <li>Restore test from the school's Proxmox Backup Server</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <span class="kicker"><span data-l="fr">Référentiel BTS SIO</span><span data-l="en">BTS SIO curriculum</span></span>
+        <h2><span data-l="fr">Compétences mobilisées</span><span data-l="en">Skills used</span></h2>
+        <div class="cols even" style="align-items:stretch">
+            <div class="panel">
+                <span class="tag"><span data-l="fr">Bloc 1</span><span data-l="en">Block 1</span></span>
+                <ul data-l="fr">
+                    <li><strong>C1</strong> Habilitations par groupes, continuité et sauvegardes</li>
+                    <li><strong>C2</strong> Incidents détectés, qualifiés et résolus ; GLPI</li>
+                    <li><strong>C4</strong> Suivi des niveaux du sujet et des écarts</li>
+                    <li><strong>C5</strong> Recette, déploiement et guide d'utilisation</li>
+                </ul>
+                <ul data-l="en">
+                    <li><strong>C1</strong> Group-based access levels, continuity and backups</li>
+                    <li><strong>C2</strong> Incidents detected, qualified and fixed; GLPI</li>
+                    <li><strong>C4</strong> Tracking the brief's levels and variances</li>
+                    <li><strong>C5</strong> Acceptance tests, deployment and user guide</li>
+                </ul>
+            </div>
+            <div class="panel">
+                <span class="tag orange"><span data-l="fr">Bloc 2 option SISR</span><span data-l="en">Block 2, SISR option</span></span>
+                <ul data-l="fr">
+                    <li><strong>B2.1</strong> Concevoir l'architecture et le plan d'adressage, préparer les tests</li>
+                    <li><strong>B2.2</strong> Installer, tester et documenter l'infrastructure</li>
+                    <li><strong>B2.3</strong> Superviser, automatiser (parfeu.sh) et réagir aux incidents</li>
+                </ul>
+                <ul data-l="en">
+                    <li><strong>B2.1</strong> Design the architecture and addressing plan, prepare the tests</li>
+                    <li><strong>B2.2</strong> Install, test and document the infrastructure</li>
+                    <li><strong>B2.3</strong> Monitor, automate (parfeu.sh) and respond to incidents</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
+<script src="slides.js"></script>
+</body>
+</html>

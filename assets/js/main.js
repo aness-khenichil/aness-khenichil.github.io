@@ -16,9 +16,13 @@
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
 
-    const C = window.COMPETENCES, R = window.REALISATIONS, G = window.GROUPS;
-    const byId = Object.fromEntries(C.map(c => [c.id, c]));
-    const countFor = id => R.filter(r => r.comps.includes(id)).length;
+    const C = window.COMPETENCES, C2 = window.COMPETENCES_B2 || [], R = window.REALISATIONS, G = window.GROUPS;
+    const byId = Object.fromEntries([...C, ...C2].map(c => [c.id, c]));
+    const allComps = r => [...r.comps, ...(r.comps2 || [])];
+    const countFor = id => R.filter(r => allComps(r).includes(id)).length;
+    // Nombre de réalisations affiché dans les chiffres clés
+    const factReal = document.querySelector('.facts [data-count]');
+    if (factReal) factReal.dataset.count = R.length;
     const state = { comp: 'all', ctx: 'all', sheet: -1 };
 
     /* ================= Apparition au défilement ================= */
@@ -210,11 +214,17 @@
 
     /* ================= Compétences ================= */
     function renderCompetences() {
+        renderCompGrid(C, '#comp-grid');
+        renderCompGrid(C2, '#comp-grid-b2');
+    }
+    function renderCompGrid(list, sel) {
+        const grid = $(sel);
+        if (!grid) return;
         const total = R.length;
-        $('#comp-grid').innerHTML = C.map((c, i) => {
+        grid.innerHTML = list.map((c, i) => {
             const n = countFor(c.id);
             return `<article class="card comp-card reveal${state.comp === c.id ? ' active' : ''}" data-comp="${c.id}" style="--d:${i % 3}">
-                <div class="comp-top"><span class="comp-badge">${c.id}</span><span class="muted tiny">${esc(tr(c.short))}</span></div>
+                <div class="comp-top"><span class="comp-badge${c.id.startsWith('B2') ? ' b2' : ''}">${c.id}</span><span class="muted tiny">${esc(tr(c.short))}</span></div>
                 <h3>${esc(tr(c.title))}</h3>
                 <ul>${c.items.map(it => `<li>${esc(tr(it))}</li>`).join('')}</ul>
                 <div class="meter" role="img" aria-label="${esc(ui('meterLabel')(n, total))}">
@@ -224,15 +234,15 @@
                 <button class="count" type="button">${esc(ui('compShow')(n))} <i class="fas fa-arrow-down" aria-hidden="true"></i></button>
             </article>`;
         }).join('');
-        observeReveal($('#comp-grid'));
+        observeReveal(grid);
     }
-    $('#comp-grid').addEventListener('click', e => {
+    $$('#comp-grid, #comp-grid-b2').forEach(grid => grid.addEventListener('click', e => {
         const card = e.target.closest('.comp-card');
         if (!card) return;
         state.ctx = 'all';
         setFilter(card.dataset.comp);
         goTo('realisations');
-    });
+    }));
 
     /* ================= Réalisations ================= */
     function renderFilters() {
@@ -242,7 +252,7 @@
             return `<button type="button" data-ctx="${v}" aria-pressed="${state.ctx === v}">${esc(label)} <span class="muted">${n}</span></button>`;
         }).join('');
         $('#filters').innerHTML = `<button class="chip" type="button" data-f="all" aria-pressed="${state.comp === 'all'}">${esc(ui('all'))}</button>` +
-            C.map(c => `<button class="chip" type="button" data-f="${c.id}" aria-pressed="${state.comp === c.id}" title="${esc(tr(c.title))}">${c.id} · ${esc(tr(c.short))}<span class="n">${countFor(c.id)}</span></button>`).join('');
+            [...C, ...C2].map(c => `<button class="chip${c.id.startsWith('B2') ? ' b2' : ''}" type="button" data-f="${c.id}" aria-pressed="${state.comp === c.id}" title="${esc(tr(c.title))}">${c.id} · ${esc(tr(c.short))}<span class="n">${countFor(c.id)}</span></button>`).join('');
     }
     $('#ctx-filters').addEventListener('click', e => {
         const b = e.target.closest('button');
@@ -262,12 +272,12 @@
             ? `<i class="fas fa-graduation-cap" aria-hidden="true"></i> ${esc(ui('formation'))}`
             : `<i class="fas fa-building" aria-hidden="true"></i> ${esc(ui('alternanceTag'))}`;
         const docs = r.links.filter(l => l.kind === 'doc').length;
-        return `<article class="card real reveal" id="real-${r.slug}" data-i="${idx}" data-comps="${r.comps.join(' ')}" data-group="${r.group}" style="--d:${idx % 2}">
-            <div class="real-top"><span class="real-icon"><i class="fas ${r.icon}" aria-hidden="true"></i></span><span class="tag">${tag}</span></div>
+        return `<article class="card real reveal" id="real-${r.slug}" data-i="${idx}" data-comps="${allComps(r).join(' ')}" data-group="${r.group}" style="--d:${idx % 2}">
+            <div class="real-top"><span class="real-icon"><i class="fas ${r.icon}" aria-hidden="true"></i></span><span class="tag">${tag}</span>${r.badge ? `<span class="tag badge-e6">${esc(tr(r.badge))}</span>` : ''}</div>
             <span class="period"><i class="far fa-calendar" aria-hidden="true"></i>${esc(tr(r.period))}</span>
             <h3>${esc(tr(r.title))}</h3>
             <p>${esc(tr(r.summary))}</p>
-            <div class="comps">${r.comps.map(c => `<span class="comp-badge" title="${esc(tr(byId[c].title))}">${c}<span class="sr-only"> : ${esc(tr(byId[c].title))}</span></span>`).join('')}</div>
+            <div class="comps">${allComps(r).map(c => `<span class="comp-badge${c.startsWith('B2') ? ' b2' : ''}" title="${esc(tr(byId[c].title))}">${c}<span class="sr-only"> : ${esc(tr(byId[c].title))}</span></span>`).join('')}</div>
             <div class="techs">${shown}</div>
             <div class="real-foot">
                 <button class="btn ghost sm open-sheet" type="button">${esc(ui('openSheet'))} <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
@@ -325,7 +335,7 @@
             <h2 id="drawer-title">${esc(tr(r.title))}</h2>
             <p class="d-summary">${esc(tr(r.summary))}</p>
             <h3>${esc(ui('skills'))}</h3>
-            <ul class="d-comps">${r.comps.map(c => `<li><span class="comp-badge">${c}</span>${esc(tr(byId[c].title))}</li>`).join('')}</ul>
+            <ul class="d-comps">${r.comps.map(c => `<li><span class="comp-badge">${c}</span><span><span class="d-bloc">${esc(ui('bloc1'))}</span>${esc(tr(byId[c].title))}</span></li>`).join('')}${(r.comps2 || []).map(c => `<li><span class="comp-badge b2">${c}</span><span><span class="d-bloc">${esc(ui('bloc2'))}</span>${esc(tr(byId[c].title))}</span></li>`).join('')}</ul>
             <h3>${esc(ui('context'))}</h3><p class="d-text">${esc(tr(r.context))}</p>
             <h3>${esc(ui('goals'))}</h3><p class="d-text">${esc(tr(r.goals))}</p>
             <h3>${esc(ui('done'))}</h3>

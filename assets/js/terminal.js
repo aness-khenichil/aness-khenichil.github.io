@@ -17,7 +17,7 @@ window.Terminal = (function () {
     const T = {
         fr: {
             whoami: '<span class="hl">Aness Khenichil</span> · alternant IT chez QSRP',
-            skills: ['▸ Windows Server · Active Directory · GPO', '▸ Microsoft 365 · Intune · Teams Rooms', '▸ Cisco IOS · VLAN · routage inter-VLAN', '▸ GLPI · support utilisateurs'],
+            skills: ['▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ Microsoft 365 · Intune · Teams Rooms', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · support utilisateurs'],
             tip: '<span class="dim"># Tapez</span> <span class="cy">help</span> <span class="dim">pour explorer le portfolio depuis ce terminal.</span>',
             helpTitle: 'Commandes disponibles :',
             help: [
@@ -36,7 +36,7 @@ window.Terminal = (function () {
             tableau: 'Ouverture du tableau de synthèse…',
             veille: ['Thème : la sécurité Active Directory face aux rançongiciels.', '4 fiches de veille + un fil RSS mis à jour 3 fois par jour.'],
             certifs: ['Premiers pas avec Cisco Packet Tracer · 08/10/2025', 'Exploring Internet of Things with Cisco Packet Tracer · 22/10/2025', 'Exploring Networking with Cisco Packet Tracer · 05/11/2025'],
-            parcours: ['2026 → … Alternant IT · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', '2023 → 2025 Licence Sciences de la Matière · Sorbonne Université', '2023 Baccalauréat général · Lycée Voltaire'],
+            parcours: ['09/11/2026 Oral blanc E6 : 15/20', '2026 → … Alternant IT · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', '2023 → 2025 Licence Sciences de la Matière · Sorbonne Université', '2023 Baccalauréat général · Lycée Voltaire'],
             contact: ['E-mail : <a href="mailto:anesskhenichilone@gmail.com">anesskhenichilone@gmail.com</a>', 'Téléphone : 06 10 05 79 60', 'LinkedIn : <a href="https://www.linkedin.com/in/aness-khenichil-630a10224" target="_blank" rel="noopener">aness-khenichil</a>'],
             cv: 'Ouverture du CV…',
             langDone: 'Langue : français.',
@@ -49,11 +49,11 @@ window.Terminal = (function () {
             exit: 'Merci de votre visite ! Le terminal reste ouvert si besoin.',
             unknown: c => `commande introuvable : ${c}`,
             unknownHint: 'Tapez <span class="cy">help</span> pour la liste des commandes.',
-            neofetch: ['OS : Portfolio 2026 (FR / EN)', 'Formation : BTS SIO option SISR', 'Alternance : IT · QSRP', 'Réalisations : 12', 'Compétences : 6/6 du Bloc 1', 'Certificats : 3 × Cisco NetAcad', 'Shell : portfolio-sh']
+            neofetch: ['OS : Portfolio 2026 (FR / EN)', 'Formation : BTS SIO option SISR', 'Alternance : IT · QSRP', 'Réalisations : %n', 'Compétences : Bloc 1 (6/6) et Bloc 2 SISR (3/3)', 'Projets E6 : salle de formation, plateforme d\'examen', 'Certificats : 3 × Cisco NetAcad', 'Shell : portfolio-sh']
         },
         en: {
             whoami: '<span class="hl">Aness Khenichil</span> · IT apprentice at QSRP',
-            skills: ['▸ Windows Server · Active Directory · GPO', '▸ Microsoft 365 · Intune · Teams Rooms', '▸ Cisco IOS · VLAN · inter-VLAN routing', '▸ GLPI · user support'],
+            skills: ['▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ Microsoft 365 · Intune · Teams Rooms', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · user support'],
             tip: '<span class="dim"># Type</span> <span class="cy">help</span> <span class="dim">to explore the portfolio from this terminal.</span>',
             helpTitle: 'Available commands:',
             help: [
@@ -72,7 +72,7 @@ window.Terminal = (function () {
             tableau: 'Opening the summary table…',
             veille: ['Topic: securing Active Directory against ransomware.', '4 watch notes + an RSS feed refreshed 3 times a day.'],
             certifs: ['Getting Started with Cisco Packet Tracer · Oct 8, 2025', 'Exploring Internet of Things with Cisco Packet Tracer · Oct 22, 2025', 'Exploring Networking with Cisco Packet Tracer · Nov 5, 2025'],
-            parcours: ['2026 → … IT apprentice · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', "2023 → 2025 Bachelor's in Physical Sciences · Sorbonne University", '2023 French baccalaureate · Lycée Voltaire'],
+            parcours: ['11/09/2026 Mock E6 oral exam: 15/20', '2026 → … IT apprentice · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', "2023 → 2025 Bachelor's in Physical Sciences · Sorbonne University", '2023 French baccalaureate · Lycée Voltaire'],
             contact: ['Email: <a href="mailto:anesskhenichilone@gmail.com">anesskhenichilone@gmail.com</a>', 'Phone: +33 6 10 05 79 60', 'LinkedIn: <a href="https://www.linkedin.com/in/aness-khenichil-630a10224" target="_blank" rel="noopener">aness-khenichil</a>'],
             cv: 'Opening resume…',
             langDone: 'Language: English.',
@@ -85,7 +85,7 @@ window.Terminal = (function () {
             exit: 'Thanks for visiting! The terminal stays open if you need it.',
             unknown: c => `command not found: ${c}`,
             unknownHint: 'Type <span class="cy">help</span> to list commands.',
-            neofetch: ['OS: Portfolio 2026 (FR / EN)', 'Education: BTS SIO, SISR option', 'Work-study: IT · QSRP', 'Achievements: 12', 'Skills: 6/6 of Block 1', 'Certificates: 3 × Cisco NetAcad', 'Shell: portfolio-sh']
+            neofetch: ['OS: Portfolio 2026 (FR / EN)', 'Education: BTS SIO, SISR option', 'Work-study: IT · QSRP', 'Achievements: %n', 'Skills: Block 1 (6/6) and Block 2 SISR (3/3)', 'E6 projects: training room, exam platform', 'Certificates: 3 × Cisco NetAcad', 'Shell: portfolio-sh']
         }
     };
     const t = k => T[L()][k];
@@ -188,6 +188,10 @@ window.Terminal = (function () {
                     const k = window.REALISATIONS.filter(r => r.comps.includes(c.id)).length;
                     print(`<span class="hl">${c.id}</span> ${esc(tr(c.title))} <span class="dim">· ${k}/${n}</span>`);
                 });
+                (window.COMPETENCES_B2 || []).forEach(c => {
+                    const k = window.REALISATIONS.filter(r => (r.comps2 || []).includes(c.id)).length;
+                    print(`<span class="cy">${c.id}</span> ${esc(tr(c.title))} <span class="dim">· ${k}/${n}</span>`);
+                });
                 print(sectionLink('competences'));
                 break;
             case 'realisations':
@@ -242,7 +246,7 @@ window.Terminal = (function () {
                 const art = [' █████  ██   ██', '██   ██ ██  ██ ', '███████ █████  ', '██   ██ ██  ██ ', '██   ██ ██   ██'];
                 print(`<span class="hl">${art.join('\n')}</span>`);
                 print('<span class="ok">aness</span>@<span class="ok">portfolio</span>');
-                t('neofetch').forEach(s => {
+                t('neofetch').map(x => x.replace('%n', window.REALISATIONS.length)).forEach(s => {
                     const i = s.indexOf(':');
                     print(`<span class="cy">${esc(s.slice(0, i).trim())}</span>${L() === 'fr' ? ' : ' : ': '}${esc(s.slice(i + 1).trim())}`);
                 });
