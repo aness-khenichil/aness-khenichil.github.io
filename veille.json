@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:54+00:00",
+ "updated": "2026-12-08T05:40+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,70 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+   "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
+   "date": "2026-12-08T05:20:00+00:00",
+   "summary": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "date": "2026-12-08T01:25:53+00:00",
+   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "date": "2026-12-07T22:32:02+00:00",
+   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "date": "2026-12-07T22:15:18+00:00",
+   "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+   "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+   "date": "2026-12-07T20:45:00+00:00",
+   "summary": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "date": "2026-12-07T20:30:40+00:00",
+   "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "date": "2026-12-07T18:25:28+00:00",
+   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
+   "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
+   "date": "2026-12-07T17:00:00+00:00",
+   "summary": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer un…",
+   "theme": true
+  },
   {
    "source": "IT-Connect",
    "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
@@ -42,11 +106,27 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "SEVA : Démantèlement d'un service de blanchiment de crypto-actifs",
+   "link": "https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs",
+   "date": "2026-12-07T14:02:00+00:00",
+   "summary": "Les autorités allemandes ont mis un terme aux activité de Seva, une plateforme de blanchiment de crypto-actifs. Elle a notamment été utilisée pour couper la trace d'activités liées aux enseignes Conti et Rhysida.",
+   "theme": false
+  },
+  {
    "source": "IT-Connect",
    "title": "Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet",
    "link": "https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/",
    "date": "2026-12-07T13:44:08+00:00",
    "summary": "Wireshark 5.0 est disponible et c'est la première version majeure depuis 2022. Nouveauté phare : associer chaque paquet au processus qui l'a envoyé ou reçu. Le post Wireshark 5.0 affiche enfin quel processus a envoyé ou…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "L'avènement de la station de travail IA",
+   "link": "https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA",
+   "date": "2026-12-07T13:29:00+00:00",
+   "summary": "Faut-il transformer le poste de travail de chaque collaborateur en plateforme d'inférence IA, ou les services cloud resteront-ils privilégiés pour certains usages ?",
    "theme": false
   },
   {
@@ -63,6 +143,14 @@
    "link": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
    "date": "2026-12-07T12:58:24+00:00",
    "summary": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Adopt AI : L'industrialisation de l'IA agentique pousse les entreprises à revoir leurs processus",
+   "link": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus",
+   "date": "2026-12-07T12:54:00+00:00",
+   "summary": "Pour tirer réellement parti des agents IA, les grands groupes qui s’exprimaient lors d’Adopt AI, les 3 et 4 décembre 2026 au Grand Palais, se concentrent désormais sur la refonte de leurs processus.",
    "theme": false
   },
   {
@@ -98,14 +186,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "date": "2026-12-07T11:18:27+00:00",
-   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
    "link": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/",
@@ -138,14 +218,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "date": "2026-12-07T09:34:17+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
    "link": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
@@ -154,35 +226,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
-   "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
-   "date": "2026-12-07T09:01:11+00:00",
-   "summary": "Fortnite est jouable sous Linux en bêta grâce à Easy Anti-Cheat v2 : Secure Boot, TPM 2.0 et eBPF exigés, mais pas de compatibilité Steam Deck. Le post Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Un pirate revendique 29 publications de données « made in France » !",
    "link": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
    "date": "2026-12-07T08:57:04+00:00",
    "summary": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
-   "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
-   "date": "2026-12-07T08:37:44+00:00",
-   "summary": "OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir. Le post OpenSSH abandonne Ed25519 par défaut : ssh-keygen va…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "date": "2026-12-07T08:30:41+00:00",
-   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
    "theme": false
   },
   {
@@ -218,22 +266,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "date": "2026-12-06T21:27:55+00:00",
-   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "date": "2026-12-06T21:01:30+00:00",
-   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Opération Lotus, anatomie d’une fausse fuite de données",
    "link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
@@ -256,30 +288,6 @@
    "date": "2026-12-04T12:08:00+00:00",
    "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
    "theme": true
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 4 décembre 2026 : de mal en pis",
-   "link": "https://www.lemagit.fr/actualites/366655735/Cyberhebdo-du-4-decembre-2026-de-mal-en-pis",
-   "date": "2026-12-04T11:16:00+00:00",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Le stockage objet évolue au service de l’IA",
-   "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
-   "date": "2026-12-04T05:30:00+00:00",
-   "summary": "Dans cet article, l’analyste Scott Sinclair du cabinet Omdia constate un besoin généralisé dans le secteur de moderniser le stockage des données face à la demande croissante en matière d’IA, comme le prouvent les…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Chiffrement vs IA : l’annonce d’Anthropic qui fait pschitt",
-   "link": "https://www.lemagit.fr/dessin/Chiffrement-vs-IA-lannonce-dAnthropic-qui-fait-pschitt",
-   "date": "2026-12-04T04:42:00+00:00",
-   "summary": "Pendant plusieurs jours, la rumeur a couru au sujet d’une annonce fracassante à venir pour la cryptographie. Que nenni, un modèle d’Anthropic a trouvé une faiblesse essentiellement théorique concernant la PQC…",
-   "theme": false
   },
   {
    "source": "CERT-FR",
