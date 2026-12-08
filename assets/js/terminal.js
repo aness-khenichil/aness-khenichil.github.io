@@ -1,7 +1,7 @@
 /*
  * Terminal interactif de l'accueil.
  * Commandes : help, whoami, profil, competences, realisations, fiche <n>, tableau,
- * veille, certifs, parcours, contact, cv, lang fr|en, theme, clear, ls, cat, date,
+ * veille, certifs, parcours, contact, cv, lang fr|en, theme, animations, clear, ls, cat, date,
  * history, echo, neofetch, sudo, exit.
  */
 window.Terminal = (function () {
@@ -21,11 +21,11 @@ window.Terminal = (function () {
             tip: '<span class="dim"># Tapez</span> <span class="cy">help</span> <span class="dim">pour explorer le portfolio depuis ce terminal.</span>',
             helpTitle: 'Commandes disponibles :',
             help: [
-                ['whoami', 'qui suis-je'], ['profil', 'à propos de moi'], ['competences', 'les 6 compétences du Bloc 1'],
+                ['whoami', 'qui suis-je'], ['profil', 'à propos de moi'], ['competences', 'les compétences des Blocs 1 et 2'],
                 ['realisations', 'la liste de mes réalisations'], ['fiche <n>', "ouvrir la fiche d'une réalisation"],
                 ['tableau', 'le tableau de synthèse E5'], ['veille', 'ma veille technologique'], ['certifs', 'mes certificats Cisco'],
                 ['parcours', 'formation et expériences'], ['contact', 'me contacter'], ['cv', 'ouvrir mon CV'],
-                ['lang en', 'switch to English'], ['theme', 'thème clair ou sombre'], ['clear', 'effacer le terminal']
+                ['lang en', 'switch to English'], ['theme', 'thème clair ou sombre'], ['animations', 'mettre en pause ou relancer'], ['clear', 'effacer le terminal']
             ],
             helpMore: 'Et quelques autres à découvrir : ls, cat, date, history, neofetch…',
             profil: ["Étudiant en BTS SIO option SISR à l'ESUP Paris (2025 – 2027).", 'Alternant IT chez QSRP depuis août 2026.', 'Objectif : administrateur systèmes et réseaux.'],
@@ -41,6 +41,7 @@ window.Terminal = (function () {
             cv: 'Ouverture du CV…',
             langDone: 'Langue : français.',
             themeDone: t => `Thème ${t === 'light' ? 'clair' : 'sombre'} activé.`,
+            motionDone: on => (on ? 'Animations relancées.' : 'Animations en pause.'),
             ls: 'profil.txt  competences.txt  <span class="cy">realisations/</span>  <span class="cy">veille/</span>  <span class="cy">certifications/</span>  cv.pdf',
             catUsage: 'Usage : cat profil.txt ou cat competences.txt',
             catMissing: f => `cat: ${f}: fichier introuvable`,
@@ -57,11 +58,11 @@ window.Terminal = (function () {
             tip: '<span class="dim"># Type</span> <span class="cy">help</span> <span class="dim">to explore the portfolio from this terminal.</span>',
             helpTitle: 'Available commands:',
             help: [
-                ['whoami', 'who I am'], ['about', 'about me'], ['skills', 'the 6 Block 1 skills'],
+                ['whoami', 'who I am'], ['about', 'about me'], ['skills', 'Block 1 and 2 skills'],
                 ['projects', 'list of my achievements'], ['sheet <n>', 'open an achievement'],
                 ['table', 'the E5 summary table'], ['watch', 'my technology watch'], ['certs', 'my Cisco certificates'],
                 ['timeline', 'education and experience'], ['contact', 'get in touch'], ['resume', 'open my resume'],
-                ['lang fr', 'passer en français'], ['theme', 'light or dark theme'], ['clear', 'clear the terminal']
+                ['lang fr', 'passer en français'], ['theme', 'light or dark theme'], ['animations', 'pause or play animations'], ['clear', 'clear the terminal']
             ],
             helpMore: 'And a few more to discover: ls, cat, date, history, neofetch…',
             profil: ['BTS SIO student (infrastructure, systems & networks) at ESUP Paris (2025 – 2027).', 'IT apprentice at QSRP since August 2026.', 'Goal: systems and network administrator.'],
@@ -77,6 +78,7 @@ window.Terminal = (function () {
             cv: 'Opening resume…',
             langDone: 'Language: English.',
             themeDone: t => `${t === 'light' ? 'Light' : 'Dark'} theme enabled.`,
+            motionDone: on => (on ? 'Animations on.' : 'Animations paused.'),
             ls: 'about.txt  skills.txt  <span class="cy">projects/</span>  <span class="cy">watch/</span>  <span class="cy">certificates/</span>  resume.pdf',
             catUsage: 'Usage: cat about.txt or cat skills.txt',
             catMissing: f => `cat: ${f}: no such file`,
@@ -106,6 +108,7 @@ window.Terminal = (function () {
         cv: 'cv', resume: 'cv',
         lang: 'lang', langue: 'lang', language: 'lang',
         theme: 'theme', 'thème': 'theme',
+        animations: 'animations', animation: 'animations', anim: 'animations', motion: 'animations',
         clear: 'clear', cls: 'clear',
         ls: 'ls', dir: 'ls', cat: 'cat', date: 'date', history: 'history', echo: 'echo',
         neofetch: 'neofetch', sudo: 'sudo', exit: 'exit', quit: 'exit'
@@ -225,6 +228,12 @@ window.Terminal = (function () {
                 print(t('themeDone')(th), 'ok');
                 break;
             }
+            case 'animations': {
+                const want = { on: true, play: true, start: true, marche: true, off: false, pause: false, stop: false, arret: false, 'arrêt': false }[(args[0] || '').toLowerCase()];
+                const on = S ? S.setMotion(want) : true;
+                print(t('motionDone')(on), 'ok');
+                break;
+            }
             case 'clear': out.innerHTML = ''; break;
             case 'ls': print(t('ls')); break;
             case 'cat': {
@@ -309,7 +318,6 @@ window.Terminal = (function () {
             input.focus({ preventScroll: true });
         });
 
-        // La frappe de l'introduction ne déplace rien : elle reste active même en mouvement réduit
         intro(true);
     }
 

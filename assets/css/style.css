@@ -242,6 +242,8 @@ section.alt { background: var(--bg-alt); border-top: 1px solid var(--border); bo
 .fact > span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 .scroll-cue { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); color: var(--faint); font-size: 18px; animation: bob 2s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translate(-50%, 6px); } }
+.motion-btn { position: absolute; right: 20px; bottom: 18px; z-index: 2; display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border); background: var(--nav-bg); color: var(--muted); font-size: 11px; cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: border-color .2s, color .2s; }
+.motion-btn:hover { border-color: var(--accent); color: var(--accent); }
 
 /* Bandeau des technologies */
 .marquee { position: relative; overflow: hidden; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--bg-alt); padding: 18px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
@@ -480,24 +482,18 @@ body.no-scroll { overflow: hidden; }
     .card { padding: 20px; }
 }
 
-/* ---------- Mouvement réduit ----------
-   « Réduire » ne veut pas dire « supprimer » : les fondus, la frappe, les compteurs, les jauges et les
-   effets de lumière restent ; les déplacements (glissements, bandeau qui défile, rebonds) sont coupés. */
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .js .reveal { transform: none; transition: opacity .9s var(--ease); transition-delay: calc(var(--d, 0) * 90ms); }
-    .marquee-track { animation: none; flex-wrap: wrap; width: auto; }
-    .marquee-list[aria-hidden="true"] { display: none; }
-    .marquee-list { flex-wrap: wrap; justify-content: center; row-gap: 14px; }
-    .marquee { -webkit-mask-image: none; mask-image: none; }
-    .scroll-cue { animation: none; }
-    .drawer-panel, .viewer-box { animation: fade .3s; }
-    .btn.primary:hover, .btn.ghost:hover, .socials a:hover, .real:hover, .contact-grid .card:hover { transform: none; }
-}
+/* ---------- Animations en pause ----------
+   Les animations sont actives sur tous les appareils, même quand le système demande de les réduire.
+   Le bouton pause en bas de l'accueil (ou la commande « animations » du terminal) ajoute la classe
+   motion-off : plus rien ne bouge en continu et les blocs apparaissent en simple fondu. */
+html.motion-off { scroll-behavior: auto; }
+.motion-off .marquee-track, .motion-off .hero h1 .accent { animation-play-state: paused; }
+.motion-off .caret, .motion-off .scroll-cue, .motion-off .pulse::after, .motion-off .live-dot { animation: none; }
+html.js.motion-off .reveal { transform: none; transition: opacity .6s var(--ease); }
 
 /* ---------- Impression ---------- */
 @media print {
-    .nav, .scroll-progress, .hero-net, .hero-glow, .terminal, .scroll-cue, .marquee, .toolbar, .results-count, .feed-block, .viewer, .drawer, .toast, .to-top, .skip-link, .table-hint, .cta, .socials, .about-cta, #tl-filters, .doc-buttons, .real-foot, .noscript { display: none !important; }
+    .nav, .scroll-progress, .hero-net, .hero-glow, .terminal, .scroll-cue, .motion-btn, .marquee, .toolbar, .results-count, .feed-block, .viewer, .drawer, .toast, .to-top, .skip-link, .table-hint, .cta, .socials, .about-cta, #tl-filters, .doc-buttons, .real-foot, .noscript { display: none !important; }
     :root, [data-theme="light"], [data-theme="dark"] { --bg: #fff; --bg-alt: #fff; --solid: #fff; --surface: #fff; --surface-2: #f3f3f3; --text: #000; --muted: #333; --border: #ccc; --border-2: #bbb; --accent: #c2410c; --accent-2: #0369a1; --accent-soft: #fff3ec; --accent-2-soft: #e6f2f9; }
     body { background: #fff; color: #000; }
     .js .reveal { opacity: 1 !important; transform: none !important; }
