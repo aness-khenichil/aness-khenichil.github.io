@@ -309,8 +309,8 @@ window.Terminal = (function () {
             input.focus({ preventScroll: true });
         });
 
-        const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        intro(!reduced);
+        // La frappe de l'introduction ne déplace rien : elle reste active même en mouvement réduit
+        intro(true);
     }
 
     // Après un changement de langue : réaffiche l'introduction sans animation

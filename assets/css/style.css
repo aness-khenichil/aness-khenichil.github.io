@@ -480,16 +480,19 @@ body.no-scroll { overflow: hidden; }
     .card { padding: 20px; }
 }
 
-/* ---------- Mouvement réduit ---------- */
+/* ---------- Mouvement réduit ----------
+   « Réduire » ne veut pas dire « supprimer » : les fondus, la frappe, les compteurs, les jauges et les
+   effets de lumière restent ; les déplacements (glissements, bandeau qui défile, rebonds) sont coupés. */
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
-    .js .reveal { opacity: 1; transform: none; }
+    .js .reveal { transform: none; transition: opacity .9s var(--ease); transition-delay: calc(var(--d, 0) * 90ms); }
     .marquee-track { animation: none; flex-wrap: wrap; width: auto; }
     .marquee-list[aria-hidden="true"] { display: none; }
     .marquee-list { flex-wrap: wrap; justify-content: center; row-gap: 14px; }
     .marquee { -webkit-mask-image: none; mask-image: none; }
-    .caret { animation: none; }
+    .scroll-cue { animation: none; }
+    .drawer-panel, .viewer-box { animation: fade .3s; }
+    .btn.primary:hover, .btn.ghost:hover, .socials a:hover, .real:hover, .contact-grid .card:hover { transform: none; }
 }
 
 /* ---------- Impression ---------- */

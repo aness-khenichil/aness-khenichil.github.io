@@ -9,6 +9,8 @@
     const $ = (s, r = document) => r.querySelector(s);
     const $$ = (s, r = document) => [...r.querySelectorAll(s)];
     const root = document.documentElement;
+    // « Réduire les animations » (réglage du système) : on garde les fondus, la frappe, les compteurs et
+    // le scintillement du réseau, mais on coupe les déplacements (glissements, défilements, dérive des nœuds).
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const L = () => (root.dataset.lang === 'en' ? 'en' : 'fr');
     const tr = v => (v && typeof v === 'object' && !Array.isArray(v)) ? (v[L()] ?? v.fr) : v;
@@ -26,7 +28,7 @@
     const state = { comp: 'all', ctx: 'all', sheet: -1 };
 
     /* ================= Apparition au défilement ================= */
-    const revealIO = 'IntersectionObserver' in window && !reduced ? new IntersectionObserver(entries => {
+    const revealIO = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
         entries.forEach(e => {
             if (!e.isIntersecting) return;
             e.target.classList.add('in');
@@ -165,7 +167,6 @@
             clearTimeout(timer);
             const roles = ui('roles');
             sr.textContent = roles.join(', ');
-            if (reduced) { el.textContent = roles[0]; return; }
             const g = ++gen;
             let i = 0, j = 0, deleting = false;
             el.textContent = '';
@@ -189,7 +190,6 @@
     /* ================= Compteurs ================= */
     function animateCount(el) {
         const end = +el.dataset.count, suffix = el.dataset.suffix || '';
-        if (reduced) { el.textContent = end + suffix; return; }
         const start = performance.now(), dur = 1300;
         (function frame(now) {
             const p = Math.min(1, (now - start) / dur), eased = 1 - Math.pow(1 - p, 4);
@@ -197,7 +197,7 @@
             if (p < 1) requestAnimationFrame(frame);
         })(start);
     }
-    if ('IntersectionObserver' in window && !reduced) {
+    if ('IntersectionObserver' in window) {
         const countIO = new IntersectionObserver(entries => entries.forEach(e => {
             if (e.isIntersecting) { animateCount(e.target); countIO.unobserve(e.target); }
         }), { threshold: 0.6 });
@@ -591,15 +591,17 @@
             nodes = Array.from({ length: n }, () => ({
                 x: Math.random() * w, y: Math.random() * h,
                 vx: (Math.random() - 0.5) * 0.32, vy: (Math.random() - 0.5) * 0.32,
-                r: Math.random() * 1.4 + 1.1, hub: Math.random() < 0.14
+                r: Math.random() * 1.4 + 1.1, hub: Math.random() < 0.14,
+                ph: Math.random() * Math.PI * 2 // phase du scintillement
             }));
             packets = [];
         }
         function draw(animate) {
-            const p = palette();
+            const p = palette(), now = performance.now() / 1000;
+            const calm = animate && reduced; // nœuds fixes : seule la lumière bouge
             ctx.clearRect(0, 0, w, h);
             for (const n of nodes) {
-                if (animate) {
+                if (animate && !reduced) {
                     n.x += n.vx; n.y += n.vy;
                     if (n.x < 0 || n.x > w) n.vx *= -1;
                     if (n.y < 0 || n.y > h) n.vy *= -1;
@@ -618,15 +620,30 @@
                     }
                 }
                 const near = Math.hypot(mouse.x - a.x, mouse.y - a.y) < 160;
-                ctx.fillStyle = `rgba(${a.hub ? p.hub : p.node},${near ? 0.95 : 0.6})`;
+                const glow = calm ? 0.3 + 0.5 * (0.5 + 0.5 * Math.sin(now * 1.5 + a.ph)) : 0.6;
+                ctx.fillStyle = `rgba(${a.hub ? p.hub : p.node},${near ? 0.95 : glow.toFixed(3)})`;
                 ctx.beginPath(); ctx.arc(a.x, a.y, a.hub ? a.r + 1.3 : a.r, 0, Math.PI * 2); ctx.fill();
             }
             if (!animate) return;
             // Paquets qui circulent entre deux nœuds voisins
-            if (packets.length < 7 && Math.random() < 0.06) {
+            if (packets.length < 7 && Math.random() < (calm ? 0.1 : 0.06)) {
                 const a = nodes[Math.floor(Math.random() * nodes.length)];
                 const b = nodes.filter(n => n !== a && Math.hypot(n.x - a.x, n.y - a.y) < LINK)[0];
                 if (b) packets.push({ a, b, t: 0 });
+            }
+            if (calm) {
+                // Mouvement réduit : la liaison s'allume puis s'éteint, sans rien déplacer
+                packets = packets.filter(k => (k.t += 0.028) < 1);
+                for (const k of packets) {
+                    const s = Math.sin(Math.PI * k.t);
+                    ctx.shadowColor = `rgba(${p.hub},${(0.8 * s).toFixed(3)})`; ctx.shadowBlur = 8;
+                    ctx.strokeStyle = `rgba(${p.hub},${(0.75 * s).toFixed(3)})`; ctx.lineWidth = 1.6;
+                    ctx.beginPath(); ctx.moveTo(k.a.x, k.a.y); ctx.lineTo(k.b.x, k.b.y); ctx.stroke();
+                    ctx.fillStyle = `rgba(${p.hub},${(0.95 * s).toFixed(3)})`;
+                    for (const n of [k.a, k.b]) { ctx.beginPath(); ctx.arc(n.x, n.y, 2.6, 0, Math.PI * 2); ctx.fill(); }
+                    ctx.shadowBlur = 0;
+                }
+                return;
             }
             packets = packets.filter(k => (k.t += 0.018) < 1 && Math.hypot(k.a.x - k.b.x, k.a.y - k.b.y) < LINK * 1.2);
             for (const k of packets) {
@@ -637,12 +654,16 @@
                 ctx.shadowBlur = 0;
             }
         }
-        function loop() { draw(true); raf = requestAnimationFrame(loop); }
-        function start() { if (!raf && visible && !document.hidden && !reduced) loop(); }
+        // Mouvement réduit : 30 images par seconde suffisent au scintillement
+        let last = 0;
+        function loop(t = performance.now()) {
+            if (!reduced || t - last > 30) { draw(true); last = t; }
+            raf = requestAnimationFrame(loop);
+        }
+        function start() { if (!raf && visible && !document.hidden) loop(); }
         function stop() { cancelAnimationFrame(raf); raf = 0; }
         resize();
         draw(false);
-        if (reduced) return;
         let rt = null;
         addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { resize(); draw(false); }, 150); });
         hero.addEventListener('pointermove', e => { const r = canvas.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; }, { passive: true });
@@ -675,7 +696,6 @@
     Typed.restart();
     Feed.load();
     observeReveal();
-    if (reduced) $$('.reveal').forEach(el => el.classList.add('in'));
 
     // API utilisée par le terminal
     window.Site = { setLang, setTheme, goTo, openSheet, openCv, lang: L };
