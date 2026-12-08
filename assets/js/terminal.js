@@ -1,8 +1,9 @@
 /*
  * Terminal interactif de l'accueil.
- * Commandes : help, whoami, profil, competences, realisations, fiche <n>, tableau,
- * veille, certifs, parcours, contact, cv, lang fr|en, theme, animations, clear, ls, cat, date,
- * history, echo, neofetch, sudo, exit.
+ * Commandes : help, whoami, profil, competences, realisations, fiche <n>, lab, ipconfig,
+ * ping <ip>, scenario <n>, tableau, veille, certifs, parcours, contact, cv, lang fr|en, theme,
+ * animations, status, matrix, clear, ls, cat, date, history, echo, neofetch, ssh, sudo, exit.
+ * Les résultats de ping et les scénarios sont ceux relevés pendant les tests des projets E6.
  */
 window.Terminal = (function () {
     'use strict';
@@ -23,11 +24,13 @@ window.Terminal = (function () {
             help: [
                 ['whoami', 'qui suis-je'], ['profil', 'à propos de moi'], ['competences', 'les compétences des Blocs 1 et 2'],
                 ['realisations', 'la liste de mes réalisations'], ['fiche <n>', "ouvrir la fiche d'une réalisation"],
+                ['lab', 'la carte de mon infrastructure E6'], ['ipconfig', "le plan d'adressage du lab"],
+                ['ping <ip>', 'les pings relevés pendant les tests'], ['scenario <n>', 'rejouer un test sur la carte'],
                 ['tableau', 'le tableau de synthèse E5'], ['veille', 'ma veille technologique'], ['certifs', 'mes certificats Cisco'],
                 ['parcours', 'formation et expériences'], ['contact', 'me contacter'], ['cv', 'ouvrir mon CV'],
                 ['lang en', 'switch to English'], ['theme', 'thème clair ou sombre'], ['animations', 'mettre en pause ou relancer'], ['clear', 'effacer le terminal']
             ],
-            helpMore: 'Et quelques autres à découvrir : ls, cat, date, history, neofetch…',
+            helpMore: 'Et quelques autres à découvrir : status, ls, cat, history, neofetch, matrix… (Ctrl+K pour tout rechercher)',
             profil: ["Étudiant en BTS SIO option SISR à l'ESUP Paris (2025 – 2027).", 'Alternant IT chez QSRP depuis août 2026.', 'Objectif : administrateur systèmes et réseaux.'],
             seeSection: 'voir la section',
             realHint: 'Tapez <span class="cy">fiche 1</span> à <span class="cy">fiche %n</span> pour ouvrir une fiche.',
@@ -42,7 +45,7 @@ window.Terminal = (function () {
             langDone: 'Langue : français.',
             themeDone: t => `Thème ${t === 'light' ? 'clair' : 'sombre'} activé.`,
             motionDone: on => (on ? 'Animations relancées.' : 'Animations en pause.'),
-            ls: 'profil.txt  competences.txt  <span class="cy">realisations/</span>  <span class="cy">veille/</span>  <span class="cy">certifications/</span>  cv.pdf',
+            ls: 'profil.txt  competences.txt  <span class="cy">realisations/</span>  <span class="cy">lab/</span>  <span class="cy">veille/</span>  <span class="cy">certifications/</span>  cv.pdf',
             catUsage: 'Usage : cat profil.txt ou cat competences.txt',
             catMissing: f => `cat: ${f}: fichier introuvable`,
             historyEmpty: 'Historique vide.',
@@ -50,7 +53,23 @@ window.Terminal = (function () {
             exit: 'Merci de votre visite ! Le terminal reste ouvert si besoin.',
             unknown: c => `commande introuvable : ${c}`,
             unknownHint: 'Tapez <span class="cy">help</span> pour la liste des commandes.',
-            neofetch: ['OS : Portfolio 2026 (FR / EN)', 'Formation : BTS SIO option SISR', 'Alternance : IT · QSRP', 'Réalisations : %n', 'Compétences : Bloc 1 (6/6) et Bloc 2 SISR (3/3)', 'Projets E6 : salle de formation, plateforme d\'examen', 'Certificats : 3 × Cisco NetAcad', 'Shell : portfolio-sh']
+            neofetch: ['OS : Portfolio 2026 (FR / EN)', 'Formation : BTS SIO option SISR', 'Alternance : IT · QSRP', 'Réalisations : %n', 'Compétences : Bloc 1 (6/6) et Bloc 2 SISR (3/3)', 'Projets E6 : salle de formation, plateforme d\'examen', 'Lab : Proxmox VE 9 · 6 machines · 3 zones', 'Certificats : 3 × Cisco NetAcad', 'Shell : portfolio-sh'],
+            lab: ['Lab E6 : hyperviseur Proxmox VE 9 sur un Dell Latitude 5520 (32 Go).', 'pfSense sépare 3 zones : WAN, LAN 192.168.10.0/24 et DMZ 192.168.20.0/24.', 'AD DS, DNS, DHCP · Debian (intranet, GLPI) · Zabbix · Nextcloud en DMZ.'],
+            labHint: 'Tapez <span class="cy">ipconfig</span>, <span class="cy">ping 192.168.10.10</span> ou <span class="cy">scenario</span>.',
+            ipTitle: "Plan d'adressage du lab E6 (dossiers de réalisation) :",
+            ipDhcp: 'DHCP .92 → .103',
+            pingUsage: 'Usage : ping <adresse>. Tests documentés : 8.8.8.8, 192.168.10.10, nextcloud.exam.local, intranet.exam.local',
+            pingNote: '# Résultat relevé pendant les tests du projet, pas un ping en direct',
+            pingNone: a => `Aucun test documenté vers ${a}. Essayez : 8.8.8.8, 192.168.10.10, nextcloud.exam.local, intranet.exam.local`,
+            pingScen: n => `Tapez <span class="cy">scenario ${n}</span> pour voir ce test rejoué sur la carte du lab.`,
+            scenTitle: 'Scénarios du lab (tests réellement menés) :',
+            scenHint: 'Tapez <span class="cy">scenario 2</span> pour rejouer le test n° 2 sur la carte.',
+            scenUsage: n => `Usage : scenario <numéro> (de 1 à ${n}). Tapez scenario pour la liste.`,
+            scenPlay: 'Lecture du scénario',
+            ssh: n => `ssh: connexion refusée. L'hyperviseur est protégé par Fail2Ban (3 échecs = 1 h de bannissement) 😉${n ? ` Tapez scenario ${n}.` : ''}`,
+            statusTitle: 'État du site :',
+            statusWait: 'Interrogation de GitHub…',
+            matrix: 'Réveille-toi… (Échap pour sortir)'
         },
         en: {
             whoami: '<span class="hl">Aness Khenichil</span> · IT apprentice at QSRP',
@@ -60,11 +79,13 @@ window.Terminal = (function () {
             help: [
                 ['whoami', 'who I am'], ['about', 'about me'], ['skills', 'Block 1 and 2 skills'],
                 ['projects', 'list of my achievements'], ['sheet <n>', 'open an achievement'],
+                ['lab', 'the map of my E6 infrastructure'], ['ipconfig', 'the lab addressing plan'],
+                ['ping <ip>', 'pings recorded during testing'], ['scenario <n>', 'replay a test on the map'],
                 ['table', 'the E5 summary table'], ['watch', 'my technology watch'], ['certs', 'my Cisco certificates'],
                 ['timeline', 'education and experience'], ['contact', 'get in touch'], ['resume', 'open my resume'],
                 ['lang fr', 'passer en français'], ['theme', 'light or dark theme'], ['animations', 'pause or play animations'], ['clear', 'clear the terminal']
             ],
-            helpMore: 'And a few more to discover: ls, cat, date, history, neofetch…',
+            helpMore: 'And a few more to discover: status, ls, cat, history, neofetch, matrix… (Ctrl+K to search everything)',
             profil: ['BTS SIO student (infrastructure, systems & networks) at ESUP Paris (2025 – 2027).', 'IT apprentice at QSRP since August 2026.', 'Goal: systems and network administrator.'],
             seeSection: 'go to section',
             realHint: 'Type <span class="cy">sheet 1</span> to <span class="cy">sheet %n</span> to open one.',
@@ -79,7 +100,7 @@ window.Terminal = (function () {
             langDone: 'Language: English.',
             themeDone: t => `${t === 'light' ? 'Light' : 'Dark'} theme enabled.`,
             motionDone: on => (on ? 'Animations on.' : 'Animations paused.'),
-            ls: 'about.txt  skills.txt  <span class="cy">projects/</span>  <span class="cy">watch/</span>  <span class="cy">certificates/</span>  resume.pdf',
+            ls: 'about.txt  skills.txt  <span class="cy">projects/</span>  <span class="cy">lab/</span>  <span class="cy">watch/</span>  <span class="cy">certificates/</span>  resume.pdf',
             catUsage: 'Usage: cat about.txt or cat skills.txt',
             catMissing: f => `cat: ${f}: no such file`,
             historyEmpty: 'History is empty.',
@@ -87,7 +108,23 @@ window.Terminal = (function () {
             exit: 'Thanks for visiting! The terminal stays open if you need it.',
             unknown: c => `command not found: ${c}`,
             unknownHint: 'Type <span class="cy">help</span> to list commands.',
-            neofetch: ['OS: Portfolio 2026 (FR / EN)', 'Education: BTS SIO, SISR option', 'Work-study: IT · QSRP', 'Achievements: %n', 'Skills: Block 1 (6/6) and Block 2 SISR (3/3)', 'E6 projects: training room, exam platform', 'Certificates: 3 × Cisco NetAcad', 'Shell: portfolio-sh']
+            neofetch: ['OS: Portfolio 2026 (FR / EN)', 'Education: BTS SIO, SISR option', 'Work-study: IT · QSRP', 'Achievements: %n', 'Skills: Block 1 (6/6) and Block 2 SISR (3/3)', 'E6 projects: training room, exam platform', 'Lab: Proxmox VE 9 · 6 machines · 3 zones', 'Certificates: 3 × Cisco NetAcad', 'Shell: portfolio-sh'],
+            lab: ['E6 lab: Proxmox VE 9 hypervisor on a Dell Latitude 5520 (32 GB).', 'pfSense separates 3 zones: WAN, LAN 192.168.10.0/24 and DMZ 192.168.20.0/24.', 'AD DS, DNS, DHCP · Debian (intranet, GLPI) · Zabbix · Nextcloud in the DMZ.'],
+            labHint: 'Type <span class="cy">ipconfig</span>, <span class="cy">ping 192.168.10.10</span> or <span class="cy">scenario</span>.',
+            ipTitle: 'E6 lab addressing plan (from my project reports):',
+            ipDhcp: 'DHCP .92 → .103',
+            pingUsage: 'Usage: ping <address>. Documented tests: 8.8.8.8, 192.168.10.10, nextcloud.exam.local, intranet.exam.local',
+            pingNote: '# Result recorded during project testing, not a live ping',
+            pingNone: a => `No documented test to ${a}. Try: 8.8.8.8, 192.168.10.10, nextcloud.exam.local, intranet.exam.local`,
+            pingScen: n => `Type <span class="cy">scenario ${n}</span> to see this test replayed on the lab map.`,
+            scenTitle: 'Lab scenarios (tests I actually ran):',
+            scenHint: 'Type <span class="cy">scenario 2</span> to replay test #2 on the map.',
+            scenUsage: n => `Usage: scenario <number> (1 to ${n}). Type scenario for the list.`,
+            scenPlay: 'Playing scenario',
+            ssh: n => `ssh: connection refused. The hypervisor is protected by Fail2Ban (3 failures = 1 h ban) 😉${n ? ` Type scenario ${n}.` : ''}`,
+            statusTitle: 'Site status:',
+            statusWait: 'Asking GitHub…',
+            matrix: 'Wake up… (Esc to exit)'
         }
     };
     const t = k => T[L()][k];
@@ -109,6 +146,13 @@ window.Terminal = (function () {
         lang: 'lang', langue: 'lang', language: 'lang',
         theme: 'theme', 'thème': 'theme',
         animations: 'animations', animation: 'animations', anim: 'animations', motion: 'animations',
+        lab: 'lab', infra: 'lab', infrastructure: 'lab', e6: 'lab',
+        ipconfig: 'ipconfig', ifconfig: 'ipconfig', ip: 'ipconfig', adressage: 'ipconfig',
+        ping: 'ping',
+        scenario: 'scenario', scenarios: 'scenario', 'scénario': 'scenario', test: 'scenario', tests: 'scenario',
+        status: 'status', statut: 'status', etat: 'status', 'état': 'status',
+        matrix: 'matrix',
+        ssh: 'ssh',
         clear: 'clear', cls: 'clear',
         ls: 'ls', dir: 'ls', cat: 'cat', date: 'date', history: 'history', echo: 'echo',
         neofetch: 'neofetch', sudo: 'sudo', exit: 'exit', quit: 'exit'
@@ -206,6 +250,79 @@ window.Terminal = (function () {
                 if (!k || k < 1 || k > n) { print(esc(t('ficheUsage').replace('%n', n)), 'err'); break; }
                 print(`${t('ficheOpen')} <span class="hl">${k}</span> : ${esc(tr(window.REALISATIONS[k - 1].title))}`, 'ok');
                 S && S.openSheet(k - 1);
+                break;
+            }
+            case 'lab':
+                t('lab').forEach(s => print(s));
+                print(t('labHint'), 'dim');
+                S && S.goTo('lab');
+                break;
+            case 'ipconfig': {
+                print(t('ipTitle'), 'ok');
+                const row = (name, ip) => `  ${esc(name.padEnd(21, ' '))}<span class="cy">${esc(ip)}</span>`;
+                print('<span class="hl">[WAN]</span> 192.168.1.0/24');
+                print(row('Proxmox VE 9', '192.168.1.78'));
+                print(row('pfSense (WAN)', '192.168.1.16'));
+                print('<span class="hl">[LAN]</span> 192.168.10.0/24 <span class="dim">· exam.local</span>');
+                print(row('pfSense (LAN)', '192.168.10.254'));
+                print(row('Windows Server 2022', '192.168.10.10'));
+                print(row('Debian 12', '192.168.10.20'));
+                print(row('Zabbix 7.0', '192.168.10.30'));
+                print(row('PC-ELEVE01', t('ipDhcp')));
+                print('<span class="hl">[DMZ]</span> 192.168.20.0/24');
+                print(row('pfSense (DMZ)', '192.168.20.254'));
+                print(row('Nextcloud (CT 105)', '192.168.20.40'));
+                break;
+            }
+            case 'ping': {
+                const target = (args[0] || '').toLowerCase();
+                const PINGS = {
+                    '8.8.8.8': [['PC-ELEVE01 (LAN)', 'ok', { fr: 'réponses reçues : accès Internet par pfSense', en: 'replies received: Internet access through pfSense' }],
+                        ['Nextcloud (DMZ)', 'ok', { fr: 'réponses reçues : règle 4, Internet autorisé', en: 'replies received: rule 4, Internet allowed' }]],
+                    '192.168.10.10': [['Nextcloud (DMZ)', 'err', { fr: '2 paquets envoyés, 0 reçu : bloqué par la règle 2 (DMZ vers LAN)', en: '2 packets sent, 0 received: blocked by rule 2 (DMZ to LAN)' }]],
+                    'nextcloud.exam.local': [['PC-ELEVE01 (LAN)', 'ok', { fr: 'test HTTPS : https://nextcloud.exam.local s’ouvre depuis le LAN', en: 'HTTPS test: https://nextcloud.exam.local opens from the LAN' }]],
+                    'intranet.exam.local': [['PC-ELEVE01 (LAN)', 'ok', { fr: 'test HTTPS : https://intranet.exam.local affiche la page de l’intranet', en: 'HTTPS test: https://intranet.exam.local shows the intranet page' }]]
+                };
+                PINGS['192.168.20.40'] = PINGS['nextcloud.exam.local'];
+                PINGS['192.168.10.20'] = PINGS['intranet.exam.local'];
+                if (!target) { print(esc(t('pingUsage')), 'dim'); break; }
+                const res = PINGS[target];
+                if (!res) { print(esc(t('pingNone')(target)), 'err'); break; }
+                print(t('pingNote'), 'dim');
+                res.forEach(([from, cls, txt]) => print(`<span class="dim">${esc(from)} →</span> ${esc(target)} : <span class="${cls}">${esc(tr(txt))}</span>`));
+                const dmz = window.Lab ? window.Lab.scenarios().findIndex(sc => sc.id === 'dmz') : -1;
+                if (target === '192.168.10.10' && dmz >= 0) print(t('pingScen')(dmz + 1), 'dim');
+                break;
+            }
+            case 'scenario': {
+                const L2 = window.Lab ? window.Lab.scenarios() : [];
+                const k = parseInt(args[0], 10);
+                if (!args[0]) {
+                    print(t('scenTitle'), 'ok');
+                    L2.forEach((sc, i) => print(`<span class="hl">${String(i + 1).padStart(2, ' ')}.</span> ${esc(sc.title)} <span class="dim">· P${sc.stage}</span>`));
+                    print(t('scenHint'), 'dim');
+                    break;
+                }
+                if (!k || k < 1 || k > L2.length) { print(esc(t('scenUsage')(L2.length)), 'err'); break; }
+                print(`${t('scenPlay')} <span class="hl">${k}</span> : ${esc(L2[k - 1].title)}`, 'ok');
+                window.Lab.playIndex(k - 1);
+                break;
+            }
+            case 'status': {
+                print(t('statusWait'), 'dim');
+                const p = print('…');
+                if (window.FX && window.FX.status) {
+                    window.FX.status().then(lines => { p.innerHTML = lines.map(l => esc(l)).join('\n'); body.scrollTop = body.scrollHeight; });
+                } else p.textContent = '—';
+                break;
+            }
+            case 'matrix':
+                print(t('matrix'), 'ok');
+                if (window.FX && window.FX.matrix) window.FX.matrix();
+                break;
+            case 'ssh': {
+                const f2b = window.Lab ? window.Lab.scenarios().findIndex(sc => sc.id === 'f2b') + 1 : 0;
+                print(esc(t('ssh')(f2b)), 'err');
                 break;
             }
             case 'tableau': print(t('tableau'), 'ok'); S && S.goTo('synthese'); break;

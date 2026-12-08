@@ -115,7 +115,15 @@ def main():
             break
     if not items:
         raise SystemExit("Aucun flux n'a pu être lu : " + "; ".join(errors))
-    items.sort(key=lambda i: i["date"] or "", reverse=True)
+    # Un même article publié deux fois par une source (republication, dessin associé…) :
+    # on ne garde que sa première parution
+    seen, unique = set(), []
+    for i in sorted(items, key=lambda i: i["date"] or ""):
+        key = re.sub(r"\W+", " ", i["title"].lower()).strip()
+        if key not in seen:
+            seen.add(key)
+            unique.append(i)
+    items = sorted(unique, key=lambda i: i["date"] or "", reverse=True)
     data = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "sources": sorted({i["source"] for i in items}),

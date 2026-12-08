@@ -10,7 +10,7 @@ Exemples :
 - met à jour le lien « code source » vers le dépôt GitHub ;
 - avec --github, change aussi le lien vers le profil GitHub ;
 - pour un nom de domaine personnel (pas en .github.io), crée le fichier CNAME ;
-- régénère le tableau E5 (PDF et Excel) et les deux CV en PDF.
+- régénère le tableau E5 (PDF et Excel), le QR code des CV et les deux CV en PDF.
 """
 import argparse
 import os
@@ -57,20 +57,22 @@ def main():
         depot = ANCIEN_DEPOT.removeprefix('github.com/')  # nom de domaine personnel : le dépôt ne change pas
     if domaine == ANCIEN_DOMAINE and not a.github:
         sys.exit(f'Le site utilise déjà https://{domaine}')
-    if depot:
-        remplacements.append((ANCIEN_DEPOT, f'github.com/{depot}'))
     if a.github:
         remplacements.append((ANCIEN_PROFIL + '"', f'github.com/{a.github}"'))
         remplacements.append((ANCIEN_PROFIL + '<', f'github.com/{a.github}<'))
         remplacements.append((f'<strong>GitHub</strong>{ANCIEN_COMPTE}', f'<strong>GitHub</strong>{a.github}'))
     remplacements.append((ANCIEN_DOMAINE, domaine))
 
+    # Le nom du dépôt contient souvent l'adresse (proprietaire.github.io) : on le met de côté
+    # pendant le remplacement de l'adresse, pour ne pas le transformer par erreur
+    jeton = '@@DEPOT@@'
     modifies = 0
     for f in fichiers():
         texte = open(f, encoding='utf-8').read()
-        nouveau = texte
+        nouveau = texte.replace(ANCIEN_DEPOT, jeton)
         for ancien, neuf in remplacements:
             nouveau = nouveau.replace(ancien, neuf)
+        nouveau = nouveau.replace(jeton, f'github.com/{depot}' if depot else ANCIEN_DEPOT)
         if nouveau != texte:
             open(f, 'w', encoding='utf-8').write(nouveau)
             modifies += 1
@@ -81,6 +83,8 @@ def main():
         print('CNAME créé pour le nom de domaine personnel')
 
     subprocess.run([sys.executable, os.path.join(RACINE, 'scripts', 'tableau.py')], check=True)
+    if subprocess.run([sys.executable, os.path.join(RACINE, 'scripts', 'qr.py')]).returncode:
+        print('QR code des CV non mis à jour : lancer « pip install qrcode » puis « python3 scripts/qr.py ».')
     subprocess.run(['node', os.path.join(RACINE, 'scripts', 'build_pdf.js')], check=True)
     print(f'{modifies} fichiers mis à jour. Nouvelle adresse : https://{domaine}')
 

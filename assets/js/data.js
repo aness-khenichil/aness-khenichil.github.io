@@ -463,7 +463,7 @@ window.REALISATIONS = [
 window.UI = {
     fr: {
         title: 'Aness Khenichil · Portfolio BTS SIO SISR',
-        description: "Portfolio BTS SIO option SISR d'Aness Khenichil, alternant IT chez QSRP : compétences du Bloc 1, réalisations professionnelles, tableau de synthèse E5 et veille technologique.",
+        description: "Portfolio BTS SIO option SISR d'Aness Khenichil, alternant IT chez QSRP : réalisations professionnelles, lab E6 interactif (Proxmox, pfSense, DMZ), compétences des Blocs 1 et 2, tableau de synthèse E5 et veille technologique.",
         roles: ['Administration systèmes et réseaux', 'Proxmox · pfSense · Zabbix', 'Microsoft 365 · Intune · Teams Rooms', 'Sécurité Active Directory', 'Réseaux Cisco', 'Support utilisateurs'],
         themeToDark: 'Passer en thème sombre', themeToLight: 'Passer en thème clair',
         motionPause: 'Mettre les animations en pause', motionPlay: 'Relancer les animations',
@@ -485,12 +485,12 @@ window.UI = {
         feedUpdated: d => `Dernière mise à jour : ${d}`, feedEmpty: 'Aucun article ne correspond.', feedLoading: 'Chargement du fil…', feedError: 'Fil indisponible pour le moment.',
         feedMore: 'Afficher plus', feedSearch: 'Rechercher un article…', themeBadge: 'Mon thème',
         copied: 'Adresse copiée dans le presse-papiers', copyFail: 'Copie impossible : sélectionnez l’adresse',
-        viewerTab: 'Nouvel onglet', document: 'Document',
+        viewerTab: 'Nouvel onglet', document: 'Document', prevPic: 'Capture précédente', nextPic: 'Capture suivante',
         termLabel: 'Terminal interactif : tapez une commande puis Entrée'
     },
     en: {
         title: 'Aness Khenichil · BTS SIO SISR Portfolio',
-        description: 'Portfolio of Aness Khenichil, IT apprentice at QSRP and BTS SIO student (infrastructure, systems and networks): skills, professional achievements, summary table and technology watch.',
+        description: 'Portfolio of Aness Khenichil, IT apprentice at QSRP and BTS SIO student (infrastructure, systems and networks): professional achievements, interactive E6 lab (Proxmox, pfSense, DMZ), Block 1 and 2 skills, summary table and technology watch.',
         roles: ['Systems & network administration', 'Proxmox · pfSense · Zabbix', 'Microsoft 365 · Intune · Teams Rooms', 'Active Directory security', 'Cisco networking', 'User support'],
         themeToDark: 'Switch to dark theme', themeToLight: 'Switch to light theme',
         motionPause: 'Pause animations', motionPlay: 'Play animations',
@@ -512,7 +512,7 @@ window.UI = {
         feedUpdated: d => `Last update: ${d}`, feedEmpty: 'No matching article.', feedLoading: 'Loading feed…', feedError: 'Feed unavailable right now.',
         feedMore: 'Show more', feedSearch: 'Search articles…', themeBadge: 'My topic',
         copied: 'Address copied to clipboard', copyFail: 'Copy failed: please select the address',
-        viewerTab: 'New tab', document: 'Document',
+        viewerTab: 'New tab', document: 'Document', prevPic: 'Previous screenshot', nextPic: 'Next screenshot',
         termLabel: 'Interactive terminal: type a command then press Enter'
     }
 };

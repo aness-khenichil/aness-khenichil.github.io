@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aness Khenichil · Portfolio BTS SIO SISR</title>
-    <meta name="description" content="Portfolio BTS SIO option SISR d'Aness Khenichil, alternant IT chez QSRP : compétences du Bloc 1, réalisations professionnelles, tableau de synthèse E5 et veille technologique.">
+    <meta name="description" content="Portfolio BTS SIO option SISR d'Aness Khenichil, alternant IT chez QSRP : réalisations professionnelles, lab E6 interactif (Proxmox, pfSense, DMZ), compétences des Blocs 1 et 2, tableau de synthèse E5 et veille technologique.">
     <meta name="author" content="Aness Khenichil">
     <link rel="canonical" href="https://aness-khenichil.github.io/">
     <link rel="alternate" hreflang="fr" href="https://aness-khenichil.github.io/">
@@ -18,7 +18,7 @@
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:url" content="https://aness-khenichil.github.io/">
     <meta property="og:title" content="Aness Khenichil · Portfolio BTS SIO SISR">
-    <meta property="og:description" content="Alternant IT chez QSRP. Réalisations professionnelles, compétences du Bloc 1 et veille technologique. Version française et anglaise.">
+    <meta property="og:description" content="Alternant IT chez QSRP. Réalisations professionnelles, lab E6 interactif (Proxmox, pfSense, DMZ), compétences des Blocs 1 et 2 et veille technologique. Version française et anglaise.">
     <meta property="og:image" content="https://aness-khenichil.github.io/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -38,6 +38,7 @@
                 t = localStorage.getItem('theme');
                 if (localStorage.getItem('motion') === 'off') d.className += ' motion-off'; // animations mises en pause par le visiteur
             } catch (e) {}
+            try { if (!sessionStorage.getItem('booted') && d.className.indexOf('motion-off') < 0 && !location.hash) d.className += ' is-booting'; } catch (e) {}
             if (l !== 'fr' && l !== 'en') l = 'fr';
             if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
             d.lang = l; d.dataset.lang = l; d.dataset.theme = t;
@@ -65,6 +66,7 @@
     </script>
 </head>
 <body>
+<div class="boot" id="boot" aria-hidden="true"></div>
 <a class="skip-link" href="#contenu"><span data-l="fr">Aller au contenu</span><span data-l="en">Skip to content</span></a>
 <div class="scroll-progress" id="progress" aria-hidden="true"></div>
 
@@ -79,6 +81,7 @@
             <a href="#profil"><span data-l="fr">Profil</span><span data-l="en">About</span></a>
             <a href="#competences"><span data-l="fr">Compétences</span><span data-l="en">Skills</span></a>
             <a href="#realisations"><span data-l="fr">Réalisations</span><span data-l="en">Achievements</span></a>
+            <a href="#lab"><span data-l="fr">Lab E6</span><span data-l="en">E6 lab</span></a>
             <a href="#synthese"><span data-l="fr">Tableau E5</span><span data-l="en">E5 table</span></a>
             <a href="#veille"><span data-l="fr">Veille</span><span data-l="en">Tech watch</span></a>
             <a href="#certifications"><span data-l="fr">Certifications</span><span data-l="en">Certificates</span></a>
@@ -86,6 +89,7 @@
             <a href="#contact" class="nav-cta">Contact</a>
         </div>
         <div class="nav-tools">
+            <button class="icon-btn search-btn" id="search-btn" type="button" aria-label="Rechercher dans le portfolio (Ctrl+K)" aria-keyshortcuts="Control+K Meta+K /" aria-haspopup="dialog"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></button>
             <button class="lang-switch" id="lang-btn" type="button">
                 <span class="sr-only" id="lang-sr">Switch to English: </span><span class="lang-opt" data-v="fr">FR</span><span class="lang-opt" data-v="en">EN</span>
             </button>
@@ -121,6 +125,7 @@
                 </p>
                 <div class="cta reveal" style="--d:4">
                     <a href="#realisations" class="btn primary"><span data-l="fr">Voir mes réalisations</span><span data-l="en">See my work</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                    <a href="#lab" class="btn ghost"><i class="fas fa-diagram-project" aria-hidden="true"></i> <span data-l="fr">Explorer le lab E6</span><span data-l="en">Explore the E6 lab</span></a>
                     <a href="documents/CV-Aness-Khenichil.pdf" class="btn ghost" data-l="fr" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> Mon CV</a>
                     <a href="documents/CV-Aness-Khenichil-EN.pdf" class="btn ghost" data-l="en" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> My resume</a>
                     <a href="#synthese" class="btn ghost"><i class="fas fa-table" aria-hidden="true"></i> <span data-l="fr">Tableau E5</span><span data-l="en">E5 table</span></a>
@@ -151,10 +156,10 @@
 
         <div class="wrap">
             <div class="facts">
-                <div class="fact reveal" style="--d:1"><strong data-count="12">12</strong><span><span data-l="fr">réalisations professionnelles</span><span data-l="en">professional achievements</span></span></div>
-                <div class="fact reveal" style="--d:2"><strong data-count="6" data-suffix="/6">6/6</strong><span><span data-l="fr">compétences du Bloc 1 couvertes</span><span data-l="en">Block 1 skills covered</span></span></div>
-                <div class="fact reveal" style="--d:3"><strong data-count="5">5</strong><span><span data-l="fr">missions en alternance</span><span data-l="en">work-study assignments</span></span></div>
-                <div class="fact reveal" style="--d:4"><strong data-count="3">3</strong><span><span data-l="fr">certificats Cisco</span><span data-l="en">Cisco certificates</span></span></div>
+                <div class="fact reveal" style="--d:1"><strong data-count="14" data-fact="reals">14</strong><span><span data-l="fr">réalisations professionnelles</span><span data-l="en">professional achievements</span></span></div>
+                <div class="fact reveal" style="--d:2"><strong data-count="9" data-suffix="/9" data-fact="comps">9/9</strong><span><span data-l="fr">compétences des Blocs 1 et 2 couvertes</span><span data-l="en">Block 1 and 2 skills covered</span></span></div>
+                <div class="fact reveal" style="--d:3"><strong data-count="5" data-fact="missions">5</strong><span><span data-l="fr">missions en alternance</span><span data-l="en">work-study assignments</span></span></div>
+                <div class="fact reveal" style="--d:4"><strong data-count="3" data-fact="certs">3</strong><span><span data-l="fr">certificats Cisco</span><span data-l="en">Cisco certificates</span></span></div>
             </div>
         </div>
         <a href="#profil" class="scroll-cue" aria-hidden="true" tabindex="-1"><i class="fas fa-chevron-down"></i></a>
@@ -277,8 +282,8 @@
                 <p class="lead" data-l="en">Each achievement has a detailed sheet: context, goals, what I did, skills used and documents.</p>
             </div>
             <div class="toolbar reveal">
-                <div class="seg" id="ctx-filters" role="group" aria-label="Contexte / Context"></div>
-                <div class="chips" id="filters" role="group" aria-label="Compétences / Skills"></div>
+                <div class="seg" id="ctx-filters" role="group" aria-label="Contexte" data-aria-fr="Contexte" data-aria-en="Context"></div>
+                <div class="chips" id="filters" role="group" aria-label="Compétences" data-aria-fr="Compétences" data-aria-en="Skills"></div>
             </div>
             <p class="results-count" id="results-count" aria-live="polite"></p>
             <div id="real-list"></div>
@@ -290,11 +295,64 @@
         </div>
     </section>
 
-    <!-- ============ 04 TABLEAU DE SYNTHÈSE ============ -->
-    <section id="synthese" class="alt">
+    <!-- ============ 04 LAB E6 ============ -->
+    <section id="lab" class="alt">
         <div class="wrap">
             <div class="section-head reveal">
-                <p class="kicker"><span class="num">04</span><span data-l="fr">Annexe VI-1 · Épreuve E5</span><span data-l="en">Annex VI-1 · E5 exam</span></p>
+                <p class="kicker"><span class="num">04</span><span data-l="fr">Épreuve E6 · Laboratoire</span><span data-l="en">E6 exam · Lab</span></p>
+                <h2><span data-l="fr">Infrastructure du lab</span><span data-l="en">Lab infrastructure</span></h2>
+                <p class="lead" data-l="fr">L'infrastructure de mes deux projets E6, virtualisée sur un hyperviseur Proxmox VE 9. Cliquez sur une machine pour voir sa configuration et les captures de preuve, ou lancez un scénario : il rejoue, étape par étape, un test réellement mené.</p>
+                <p class="lead" data-l="en">The infrastructure of my two E6 projects, virtualized on a Proxmox VE 9 hypervisor. Click a machine to see its configuration and the evidence screenshots, or start a scenario: it replays, step by step, a test I actually ran.</p>
+            </div>
+            <div class="lab-toolbar reveal">
+                <div class="seg" id="lab-stage-seg" role="group" aria-label="Étape du lab" data-aria-fr="Étape du lab" data-aria-en="Lab stage">
+                    <button type="button" data-stage="1" aria-pressed="false"><span data-l="fr">Projet 1 <span class="seg-sep">· </span><span class="seg-sub">Salle de formation</span></span><span data-l="en">Project 1 <span class="seg-sep">· </span><span class="seg-sub">Training room</span></span></button>
+                    <button type="button" data-stage="2" aria-pressed="true"><span data-l="fr">Projet 2 <span class="seg-sep">· </span><span class="seg-sub">Plateforme sécurisée</span></span><span data-l="en">Project 2 <span class="seg-sep">· </span><span class="seg-sub">Secured platform</span></span></button>
+                </div>
+                <ul class="lab-legend" role="list" aria-label="Légende" data-aria-fr="Légende" data-aria-en="Legend">
+                    <li class="k-data"><span data-l="fr">Requête</span><span data-l="en">Request</span></li>
+                    <li class="k-ok"><span data-l="fr">Autorisé</span><span data-l="en">Allowed</span></li>
+                    <li class="k-block"><span data-l="fr">Bloqué</span><span data-l="en">Blocked</span></li>
+                    <li class="k-alert"><span data-l="fr">Alerte</span><span data-l="en">Alert</span></li>
+                </ul>
+            </div>
+            <div class="lab reveal">
+                <div class="card lab-map">
+                    <div class="lab-stage" id="lab-stage"></div>
+                    <p class="lab-hud" id="lab-hud" aria-hidden="true"></p>
+                </div>
+                <aside class="card lab-panel" id="lab-panel" aria-live="polite" aria-label="Détails" data-aria-fr="Détails" data-aria-en="Details"></aside>
+            </div>
+            <p class="lab-note"><i class="fas fa-circle-info" aria-hidden="true"></i><span><span data-l="fr">Les scénarios rejouent des tests réellement menés et documentés dans mes dossiers E6 : chaque résultat affiché correspond à une capture de preuve. Rien n'est exécuté en direct sur le réseau.</span><span data-l="en">The scenarios replay tests I actually ran and documented in my E6 reports: every result shown matches an evidence screenshot. Nothing runs live on the network.</span></span></p>
+
+            <details class="card lab-plan reveal">
+                <summary><i class="fas fa-table-list" aria-hidden="true"></i><span data-l="fr">Plan d'adressage complet</span><span data-l="en">Full addressing plan</span></summary>
+                <div class="table-wrap">
+                    <table>
+                        <caption class="sr-only"><span data-l="fr">Plan d'adressage du lab E6</span><span data-l="en">E6 lab addressing plan</span></caption>
+                        <thead><tr><th scope="col">Zone</th><th scope="col"><span data-l="fr">Réseau</span><span data-l="en">Network</span></th><th scope="col"><span data-l="fr">Machine</span><span data-l="en">Machine</span></th><th scope="col"><span data-l="fr">Adresse</span><span data-l="en">Address</span></th><th scope="col"><span data-l="fr">Rôle</span><span data-l="en">Role</span></th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="zone-pill wan">WAN</span></td><td>192.168.1.0/24</td><th scope="row">Proxmox VE 9 <span data-l="fr">(hôte)</span><span data-l="en">(host)</span></th><td>192.168.1.78</td><td><span data-l="fr">Hyperviseur, Fail2Ban</span><span data-l="en">Hypervisor, Fail2Ban</span></td></tr>
+                            <tr><td><span class="zone-pill wan">WAN</span></td><td>192.168.1.0/24</td><th scope="row">pfSense <span data-l="fr">(interface WAN)</span><span data-l="en">(WAN interface)</span></th><td>192.168.1.16</td><td><span data-l="fr">Sortie Internet, NAT</span><span data-l="en">Internet access, NAT</span></td></tr>
+                            <tr><td><span class="zone-pill lan">LAN</span></td><td>192.168.10.0/24</td><th scope="row">pfSense <span data-l="fr">(interface LAN)</span><span data-l="en">(LAN interface)</span></th><td>192.168.10.254</td><td><span data-l="fr">Passerelle, NTP</span><span data-l="en">Gateway, NTP</span></td></tr>
+                            <tr><td><span class="zone-pill lan">LAN</span></td><td>192.168.10.0/24</td><th scope="row">Windows Server 2022</th><td>192.168.10.10</td><td><span data-l="fr">AD DS, DNS, DHCP (domaine exam.local)</span><span data-l="en">AD DS, DNS, DHCP (exam.local domain)</span></td></tr>
+                            <tr><td><span class="zone-pill lan">LAN</span></td><td>192.168.10.0/24</td><th scope="row">Debian 12</th><td>192.168.10.20</td><td><span data-l="fr">Intranet, GLPI, MariaDB, pare-feu UFW</span><span data-l="en">Intranet, GLPI, MariaDB, UFW firewall</span></td></tr>
+                            <tr><td><span class="zone-pill lan">LAN</span></td><td>192.168.10.0/24</td><th scope="row">Zabbix 7.0</th><td>192.168.10.30</td><td><span data-l="fr">Supervision, alertes Telegram</span><span data-l="en">Monitoring, Telegram alerts</span></td></tr>
+                            <tr><td><span class="zone-pill lan">LAN</span></td><td>192.168.10.0/24</td><th scope="row">PC-ELEVE01</th><td>DHCP (.92 – .103)</td><td><span data-l="fr">Poste client Windows 10</span><span data-l="en">Windows 10 client workstation</span></td></tr>
+                            <tr><td><span class="zone-pill dmz">DMZ</span></td><td>192.168.20.0/24</td><th scope="row">pfSense <span data-l="fr">(interface DMZ)</span><span data-l="en">(DMZ interface)</span></th><td>192.168.20.254</td><td><span data-l="fr">Passerelle et DNS de la DMZ</span><span data-l="en">DMZ gateway and DNS</span></td></tr>
+                            <tr><td><span class="zone-pill dmz">DMZ</span></td><td>192.168.20.0/24</td><th scope="row">Nextcloud <span data-l="fr">(conteneur LXC)</span><span data-l="en">(LXC container)</span></th><td>192.168.20.40</td><td><span data-l="fr">Travail collaboratif</span><span data-l="en">Collaboration</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- ============ 05 TABLEAU DE SYNTHÈSE ============ -->
+    <section id="synthese">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <p class="kicker"><span class="num">05</span><span data-l="fr">Annexe VI-1 · Épreuve E5</span><span data-l="en">Annex VI-1 · E5 exam</span></p>
                 <h2><span data-l="fr">Tableau de synthèse</span><span data-l="en">Summary table</span></h2>
                 <p class="lead" data-l="fr">Vue d'ensemble des réalisations et des compétences mises en œuvre. Le document officiel (PDF et Excel) reprend exactement ces réalisations. Cliquez sur une ligne pour ouvrir sa fiche.</p>
                 <p class="lead" data-l="en">Overview of the achievements and the skills they use. The official document (PDF and Excel, in French) lists exactly the same achievements. Click a row to open its details.</p>
@@ -313,11 +371,11 @@
         </div>
     </section>
 
-    <!-- ============ 05 VEILLE ============ -->
-    <section id="veille">
+    <!-- ============ 06 VEILLE ============ -->
+    <section id="veille" class="alt">
         <div class="wrap">
             <div class="section-head reveal">
-                <p class="kicker"><span class="num">05</span><span data-l="fr">Organiser son développement professionnel</span><span data-l="en">Professional development</span></p>
+                <p class="kicker"><span class="num">06</span><span data-l="fr">Organiser son développement professionnel</span><span data-l="en">Professional development</span></p>
                 <h2><span data-l="fr">Veille technologique</span><span data-l="en">Technology watch</span></h2>
                 <p class="lead" data-l="fr">Thème : <strong>la sécurité des annuaires Active Directory face aux attaques par rançongiciel</strong>. L'Active Directory est la cible prioritaire des attaquants : en prendre le contrôle donne accès à tout le système d'information.</p>
                 <p class="lead" data-l="en">Topic: <strong>securing Active Directory against ransomware attacks</strong>. Active Directory is attackers' top target: taking control of it gives access to the entire information system.</p>
@@ -409,7 +467,7 @@
                 <h3 class="group-title"><span data-l="fr">Fil d'actualité en direct</span><span data-l="en">Live news feed</span> <span class="live-dot" aria-hidden="true"></span></h3>
                 <div class="card feed-card">
                     <div class="feed-tools">
-                        <div class="seg" id="feed-mode" role="group" aria-label="Filtre / Filter"></div>
+                        <div class="seg" id="feed-mode" role="group" aria-label="Filtre" data-aria-fr="Filtre" data-aria-en="Filter"></div>
                         <label class="search">
                             <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
                             <input type="search" id="feed-search" placeholder="Rechercher un article…" aria-label="Rechercher un article">
@@ -426,11 +484,11 @@
         </div>
     </section>
 
-    <!-- ============ 06 CERTIFICATIONS ============ -->
-    <section id="certifications" class="alt">
+    <!-- ============ 07 CERTIFICATIONS ============ -->
+    <section id="certifications">
         <div class="wrap">
             <div class="section-head reveal">
-                <p class="kicker"><span class="num">06</span><span data-l="fr">Formation continue</span><span data-l="en">Continuous learning</span></p>
+                <p class="kicker"><span class="num">07</span><span data-l="fr">Formation continue</span><span data-l="en">Continuous learning</span></p>
                 <h2><span data-l="fr">Certifications</span><span data-l="en">Certificates</span></h2>
                 <p class="lead" data-l="fr">Certificats de réussite délivrés par la Cisco Networking Academy. Cliquez sur un certificat pour l'afficher.</p>
                 <p class="lead" data-l="en">Certificates of completion issued by Cisco Networking Academy. Click a certificate to view it.</p>
@@ -472,14 +530,14 @@
         </div>
     </section>
 
-    <!-- ============ 07 PARCOURS ============ -->
-    <section id="parcours">
+    <!-- ============ 08 PARCOURS ============ -->
+    <section id="parcours" class="alt">
         <div class="wrap">
             <div class="section-head reveal">
-                <p class="kicker"><span class="num">07</span><span data-l="fr">Formation et expériences</span><span data-l="en">Education &amp; experience</span></p>
+                <p class="kicker"><span class="num">08</span><span data-l="fr">Formation et expériences</span><span data-l="en">Education &amp; experience</span></p>
                 <h2><span data-l="fr">Parcours</span><span data-l="en">Timeline</span></h2>
             </div>
-            <div class="seg reveal" id="tl-filters" role="group" aria-label="Filtre / Filter">
+            <div class="seg reveal" id="tl-filters" role="group" aria-label="Filtre" data-aria-fr="Filtre" data-aria-en="Filter">
                 <button type="button" data-tl="all" aria-pressed="true"><span data-l="fr">Tout</span><span data-l="en">All</span></button>
                 <button type="button" data-tl="edu" aria-pressed="false"><span data-l="fr">Formation</span><span data-l="en">Education</span></button>
                 <button type="button" data-tl="work" aria-pressed="false"><span data-l="fr">Expériences</span><span data-l="en">Experience</span></button>
@@ -566,11 +624,11 @@
         </div>
     </section>
 
-    <!-- ============ 08 CONTACT ============ -->
-    <section id="contact" class="alt contact">
+    <!-- ============ 09 CONTACT ============ -->
+    <section id="contact" class="contact">
         <div class="wrap">
             <div class="section-head center reveal">
-                <p class="kicker"><span class="num">08</span>Contact</p>
+                <p class="kicker"><span class="num">09</span>Contact</p>
                 <h2><span data-l="fr">Me contacter</span><span data-l="en">Get in touch</span></h2>
                 <p class="lead" data-l="fr">Une question sur mon parcours ou sur une réalisation ? N'hésitez pas à m'écrire.</p>
                 <p class="lead" data-l="en">A question about my background or one of my achievements? Feel free to reach out.</p>
@@ -594,6 +652,7 @@
     <div class="wrap footer-inner">
         <a href="#accueil" class="brand"><span class="monogram" aria-hidden="true">A<span>K</span></span><span class="brand-name">Aness <span class="accent">Khenichil</span></span></a>
         <p>© <span id="year">2026</span> Aness Khenichil · <span data-l="fr">Portfolio BTS SIO SISR · ESUP Paris</span><span data-l="en">BTS SIO SISR portfolio · ESUP Paris</span></p>
+        <p class="live tiny" id="live" hidden><span class="live-dot" aria-hidden="true"></span><span id="live-text"></span></p>
         <p class="muted tiny"><span data-l="fr">Site bilingue fait main (HTML, CSS, JavaScript), hébergé sur GitHub Pages ·</span><span data-l="en">Handmade bilingual website (HTML, CSS, JavaScript), hosted on GitHub Pages ·</span> <a href="https://github.com/aness-khenichil/aness-khenichil.github.io" target="_blank" rel="noopener"><span data-l="fr">code source</span><span data-l="en">source code</span></a></p>
     </div>
 </footer>
@@ -601,7 +660,7 @@
 <!-- Fiche détaillée d'une réalisation -->
 <div class="drawer" id="drawer" hidden>
     <div class="drawer-backdrop" data-close></div>
-    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
         <div class="drawer-head">
             <div class="drawer-meta" id="drawer-meta"></div>
             <button class="icon-btn" type="button" id="drawer-close" data-close aria-label="Fermer"><i class="fas fa-xmark" aria-hidden="true"></i></button>
@@ -612,28 +671,39 @@
             <span class="muted tiny" id="drawer-pos"></span>
             <button class="btn ghost sm" type="button" id="drawer-next"><span class="label"></span> <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
         </div>
-    </aside>
+    </div>
 </div>
 
-<!-- Fenêtre d'aperçu (CV, PDF, présentations) -->
+<!-- Fenêtre d'aperçu (CV, PDF, présentations, captures) -->
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title" hidden>
     <div class="viewer-box">
         <div class="viewer-bar">
             <h2 id="viewer-title">Document</h2>
+            <span class="viewer-nav" id="viewer-nav" hidden>
+                <button class="icon-btn" id="viewer-prev" type="button" aria-label="Précédente"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <span class="viewer-count" id="viewer-count"></span>
+                <button class="icon-btn" id="viewer-next" type="button" aria-label="Suivante"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+            </span>
             <a class="btn ghost sm" id="viewer-newtab" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> <span class="label"></span></a>
             <button class="icon-btn" id="viewer-close" type="button" aria-label="Fermer"><i class="fas fa-xmark" aria-hidden="true"></i></button>
         </div>
         <iframe id="viewer-frame" title="Document"></iframe>
+        <div class="viewer-pic" id="viewer-pic" hidden>
+            <img id="viewer-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+            <p class="viewer-cap" id="viewer-cap"></p>
+        </div>
     </div>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<button class="to-top" id="to-top" type="button" aria-label="Haut de page / Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+<button class="to-top" id="to-top" type="button" aria-label="Haut de page" data-aria-fr="Haut de page" data-aria-en="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 
-<noscript><p class="noscript">Activez JavaScript pour afficher les compétences, les réalisations et le fil de veille. · Enable JavaScript to see skills, achievements and the news feed.</p></noscript>
+<noscript><p class="noscript">Activez JavaScript pour afficher les compétences, les réalisations, la carte du lab et le fil de veille. · Enable JavaScript to see skills, achievements, the lab map and the news feed.</p></noscript>
 
 <script src="assets/js/data.js" defer></script>
 <script src="assets/js/terminal.js" defer></script>
+<script src="assets/js/lab.js" defer></script>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/fx.js" defer></script>
 </body>
 </html>

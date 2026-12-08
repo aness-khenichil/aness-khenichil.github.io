@@ -22,10 +22,35 @@
     const byId = Object.fromEntries([...C, ...C2].map(c => [c.id, c]));
     const allComps = r => [...r.comps, ...(r.comps2 || [])];
     const countFor = id => R.filter(r => allComps(r).includes(id)).length;
-    // Nombre de réalisations affiché dans les chiffres clés
-    const factReal = document.querySelector('.facts [data-count]');
-    if (factReal) factReal.dataset.count = R.length;
+    // Chiffres clés de l'accueil : recalculés à partir des données, pour rester justes après chaque ajout
+    (function () {
+        const all = [...C, ...C2];
+        const covered = all.filter(c => R.some(r => allComps(r).includes(c.id))).length;
+        const facts = {
+            reals: R.length,
+            comps: covered,
+            missions: R.filter(r => r.group === 'alternance').length,
+            certs: document.querySelectorAll('#certifications .cert').length
+        };
+        document.querySelectorAll('.facts [data-fact]').forEach(el => {
+            const n = facts[el.dataset.fact];
+            if (!n) return;
+            el.dataset.count = n;
+            if (el.dataset.fact === 'comps') el.dataset.suffix = '/' + all.length;
+            el.textContent = n + (el.dataset.suffix || '');
+        });
+    })();
     const state = { comp: 'all', ctx: 'all', sheet: -1 };
+
+    // Écran de démarrage (fx.js) : les animations de l'accueil attendent qu'il se termine.
+    // Sécurité : s'il ne se termine pas (script absent), on libère la page au bout de 4 s.
+    const booting = () => root.classList.contains('is-booting');
+    const afterBoot = fn => (booting() ? document.addEventListener('bootdone', fn, { once: true }) : fn());
+    if (booting()) setTimeout(() => {
+        if (!booting()) return;
+        root.classList.toggle('is-booting', false);
+        document.dispatchEvent(new CustomEvent('bootdone'));
+    }, 4000);
 
     /* ================= Apparition au défilement ================= */
     const revealIO = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
@@ -48,15 +73,31 @@
         themeBtn.setAttribute('aria-label', dark ? ui('themeToLight') : ui('themeToDark'));
         themeMeta.content = dark ? '#07080a' : '#f6f7f9';
     }
-    function setTheme(t) {
+    // Le nouveau thème se dévoile en cercle à partir du bouton (ou du centre de l'écran)
+    function setTheme(t, origin) {
         const next = t === 'light' || t === 'dark' ? t : (root.dataset.theme === 'dark' ? 'light' : 'dark');
-        root.dataset.theme = next;
-        try { localStorage.setItem('theme', next); } catch (e) {}
-        paintThemeButton();
-        document.dispatchEvent(new CustomEvent('themechange'));
+        const apply = () => {
+            root.dataset.theme = next;
+            try { localStorage.setItem('theme', next); } catch (e) {}
+            paintThemeButton();
+            document.dispatchEvent(new CustomEvent('themechange'));
+        };
+        if (!document.startViewTransition || !motionOn() || next === root.dataset.theme) { apply(); return next; }
+        const x = origin ? origin.x : innerWidth / 2, y = origin ? origin.y : innerHeight / 2;
+        const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+        root.classList.add('vt-theme');
+        const vt = document.startViewTransition(apply);
+        vt.ready.then(() => root.animate(
+            { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+            { duration: 720, easing: 'cubic-bezier(.65, 0, .35, 1)', pseudoElement: '::view-transition-new(root)' }
+        )).catch(() => {});
+        vt.finished.finally(() => root.classList.toggle('vt-theme', false));
         return next;
     }
-    themeBtn.addEventListener('click', () => setTheme());
+    themeBtn.addEventListener('click', () => {
+        const b = themeBtn.getBoundingClientRect();
+        setTheme(undefined, { x: b.left + b.width / 2, y: b.top + b.height / 2 });
+    });
 
     /* ================= Animations (bouton pause) ================= */
     const motionBtn = $('#motion-btn');
@@ -87,6 +128,9 @@
         search.setAttribute('aria-label', ui('feedSearch'));
         $('#drawer-close').setAttribute('aria-label', ui('close'));
         $('#viewer-close').setAttribute('aria-label', ui('close'));
+        $('#viewer-prev').setAttribute('aria-label', ui('prevPic'));
+        $('#viewer-next').setAttribute('aria-label', ui('nextPic'));
+        $$('[data-aria-fr]').forEach(el => el.setAttribute('aria-label', el.dataset[L() === 'fr' ? 'ariaFr' : 'ariaEn']));
         $('#viewer-newtab .label').textContent = ui('viewerTab');
         $('#drawer-prev .label').textContent = ui('prev');
         $('#drawer-next .label').textContent = ui('next');
@@ -114,6 +158,7 @@
         Typed.restart();
         if (window.Terminal) window.Terminal.reset();
         if (state.sheet >= 0) renderSheet();
+        document.dispatchEvent(new CustomEvent('langchange'));
     }
     $('#lang-btn').addEventListener('click', () => setLang());
 
@@ -222,7 +267,8 @@
         const countIO = new IntersectionObserver(entries => entries.forEach(e => {
             if (e.isIntersecting) { animateCount(e.target); countIO.unobserve(e.target); }
         }), { threshold: 0.6 });
-        $$('[data-count]').forEach(el => { el.textContent = '0' + (el.dataset.suffix || ''); countIO.observe(el); });
+        $$('[data-count]').forEach(el => { el.textContent = '0' + (el.dataset.suffix || ''); });
+        afterBoot(() => $$('[data-count]').forEach(el => countIO.observe(el)));
     }
 
     /* ================= Bandeau des technologies (boucle continue) ================= */
@@ -530,26 +576,55 @@
             .catch(() => showToast(ui('copyFail')));
     });
 
-    /* ================= Fenêtre d'aperçu (PDF et présentations) ================= */
+    /* ================= Fenêtre d'aperçu (PDF, présentations et captures) ================= */
     const Viewer = (function () {
         const viewer = $('#viewer'), frame = $('#viewer-frame'), title = $('#viewer-title'), newTab = $('#viewer-newtab'), closeBtn = $('#viewer-close');
-        let last = null;
+        const pic = $('#viewer-pic'), img = $('#viewer-img'), cap = $('#viewer-cap'), nav = $('#viewer-nav'), count = $('#viewer-count');
+        let last = null, items = [], index = 0;
         const mobile = matchMedia('(max-width: 700px), (pointer: coarse)').matches;
-        function open(url, label) {
-            last = document.activeElement;
+        function show(url, label, image) {
             title.textContent = label;
-            frame.title = label;
             newTab.href = url;
-            frame.src = url;
+            if (image) {
+                frame.hidden = true;
+                frame.src = 'about:blank';
+                pic.hidden = false;
+                pic.classList.remove('zoom');
+                pic.scrollTop = 0;
+                img.src = url;
+                img.alt = label;
+                cap.textContent = label;
+            } else {
+                pic.hidden = true;
+                img.removeAttribute('src');
+                frame.hidden = false;
+                frame.title = label;
+                frame.src = url;
+            }
+            nav.hidden = items.length < 2;
+            count.textContent = items.length > 1 ? `${index + 1} / ${items.length}` : '';
+        }
+        function open(url, label, opts = {}) {
+            if (viewer.hidden) last = document.activeElement;
+            items = opts.items || [];
+            index = opts.index || 0;
+            show(url, label, !!opts.image);
             viewer.hidden = false;
             viewer.classList.add('open');
             document.body.classList.add('no-scroll');
             closeBtn.focus();
         }
+        function step(d) {
+            if (items.length < 2) return;
+            index = (index + d + items.length) % items.length;
+            show(new URL(items[index].href, location.href).href, labelFor(items[index]), true);
+        }
         function close() {
             viewer.classList.remove('open');
             viewer.hidden = true;
             frame.src = 'about:blank';
+            img.removeAttribute('src');
+            items = [];
             if (state.sheet < 0) document.body.classList.remove('no-scroll');
             if (last && document.contains(last)) last.focus({ preventScroll: true });
         }
@@ -566,18 +641,28 @@
             if (url.origin !== location.origin) return;
             const isPdf = /\.pdf$/i.test(url.pathname);
             const isPage = /\.html$/i.test(url.pathname) && !/\/(index\.html)?$/i.test(url.pathname);
-            if (!isPdf && !isPage) return;
+            const isImg = /\.(png|jpe?g|webp|gif)$/i.test(url.pathname);
+            if (!isPdf && !isPage && !isImg) return;
             if (isPdf && mobile) return;
             e.preventDefault();
             if (isPage) url.searchParams.set('lang', L()); // la présentation s'affiche dans la langue du portfolio
-            open(url.href, labelFor(a));
+            if (isImg) {
+                // Les captures d'un même bloc se feuillettent avec les flèches
+                const g = a.dataset.gallery;
+                const list = g ? $$('a[data-gallery]').filter(x => x.dataset.gallery === g) : [a];
+                open(url.href, labelFor(a), { image: true, items: list, index: Math.max(0, list.indexOf(a)) });
+            } else open(url.href, labelFor(a));
         });
         closeBtn.addEventListener('click', close);
-        viewer.addEventListener('click', e => { if (e.target === viewer) close(); });
+        $('#viewer-prev').addEventListener('click', () => step(-1));
+        $('#viewer-next').addEventListener('click', () => step(1));
+        img.addEventListener('click', () => { if (img.naturalWidth > img.clientWidth + 4 || pic.classList.contains('zoom')) pic.classList.toggle('zoom'); });
+        viewer.addEventListener('click', e => { if (e.target === viewer || e.target === pic) close(); });
         document.addEventListener('keydown', e => {
             if (viewer.hidden) return;
             if (e.key === 'Escape') { e.stopImmediatePropagation(); close(); }
-            if (e.key === 'Tab') trapFocus(e, viewer);
+            else if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && items.length > 1) { e.preventDefault(); e.stopImmediatePropagation(); step(e.key === 'ArrowRight' ? 1 : -1); }
+            else if (e.key === 'Tab') trapFocus(e, viewer);
         }, true);
         frame.addEventListener('load', () => {
             try { frame.contentWindow.document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }); } catch (err) {}
@@ -679,6 +764,7 @@
     /* ================= Impression ================= */
     addEventListener('beforeprint', () => {
         $$('.reveal').forEach(el => el.classList.add('in'));
+        $$('details').forEach(d => { d.open = true; });
         $$('[data-count]').forEach(el => { el.textContent = el.dataset.count + (el.dataset.suffix || ''); });
     });
 
@@ -692,13 +778,34 @@
     $('#year').textContent = new Date().getFullYear();
     applyStaticI18n();
     renderAll();
+    if (window.Lab) window.Lab.init();
     layoutTimeline();
-    Typed.restart();
     Feed.load();
     observeReveal();
 
-    // API utilisée par le terminal
-    window.Site = { setLang, setTheme, setMotion, goTo, openSheet, openCv, lang: L };
-    if (window.Terminal) window.Terminal.init();
+    // Ouvre un document dans la fenêtre d'aperçu (ou un nouvel onglet sur mobile), comme un clic sur un lien
+    function view(url, label) {
+        const a = document.createElement('a');
+        a.href = url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        if (label) { a.dataset.titleFr = label; a.dataset.titleEn = label; }
+        a.hidden = true;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+    }
+    // Filtre les réalisations sur une compétence et y amène le visiteur
+    function filterComp(id) {
+        setFilter(byId[id] ? id : 'all');
+        goTo('realisations');
+    }
+
+    // API utilisée par le terminal, la carte du lab et la palette de recherche
+    window.Site = { setLang, setTheme, setMotion, goTo, openSheet, openCv, view, filter: filterComp, toast: showToast, lang: L };
+    afterBoot(() => {
+        Typed.restart();
+        if (window.Terminal) window.Terminal.init();
+    });
     openFromHash();
 })();
