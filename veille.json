@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:53+00:00",
+ "updated": "2026-12-10T20:48+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -10,6 +10,158 @@
  "errors": [],
  "items": [
   {
+   "source": "BleepingComputer",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "date": "2026-12-10T20:18:19+00:00",
+   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "date": "2026-12-10T19:39:59+00:00",
+   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "date": "2026-12-10T17:28:06+00:00",
+   "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys,…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "date": "2026-12-10T17:14:11+00:00",
+   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
+   "link": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
+   "date": "2026-12-10T17:00:00+00:00",
+   "summary": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le post UserLock : MFA sur Windows et contrôle des sessions…",
+   "theme": true
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates",
+   "link": "https://www.it-connect.fr/cloudflare-dns-1-1-1-1-belgique-blocage/",
+   "date": "2026-12-10T16:48:06+00:00",
+   "summary": "Le 2 janvier 2027, Cloudflare coupera son DNS 1.1.1.1 en Belgique plutôt que de bloquer des sites pirates, à la suite d'une décision obtenue par DAZN. Le post Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "date": "2026-12-10T14:04:41+00:00",
+   "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Comment passer au SOC autonome",
+   "link": "https://www.lemagit.fr/conseil/Comment-passer-au-SOC-autonome",
+   "date": "2026-12-10T14:02:00+00:00",
+   "summary": "Les SOC ont traditionnellement compté exclusivement sur l'humain, laissant les analystes décident quelles alertes enquêter, quelles analyses effectuer et comment évaluer la gravité et la cause première d'un incident.",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
+   "link": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
+   "date": "2026-12-10T12:40:43+00:00",
+   "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code. Le post Lumo Code : Proton dégaine son agent IA open source face à Claude…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "date": "2026-12-10T12:15:11+00:00",
+   "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft fixes printing issues triggered by security updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "date": "2026-12-10T10:52:26+00:00",
+   "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Windows 11 : Microsoft confirme que la mise à jour KB5135566 casse les appels Bluetooth",
+   "link": "https://www.it-connect.fr/kb5135566-bug-bluetooth-appels-mobile-connecte/",
+   "date": "2026-12-10T10:48:37+00:00",
+   "summary": "Microsoft confirme un bug lié à la mise à jour KB5135566 sur Windows 11 : les appels mains libres en Bluetooth échouent, notamment dans Mobile connecté. Le post Windows 11 : Microsoft confirme que la mise à jour…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "date": "2026-12-10T09:44:22+00:00",
+   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
+   "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
+   "date": "2026-12-10T08:54:00+00:00",
+   "summary": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion,…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Word, Excel et PowerPoint vont enregistrer vos nouveaux fichiers dans le cloud dès leur création",
+   "link": "https://www.it-connect.fr/office-enregistrement-automatique-cloud-nouveaux-fichiers/",
+   "date": "2026-12-10T08:25:46+00:00",
+   "summary": "Word, Excel et PowerPoint pour Windows vont créer vos nouveaux fichiers dans le cloud, et l'enregistrement automatique sera activé dès la première seconde. Le post Word, Excel et PowerPoint vont enregistrer vos nouveaux…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Accompagnement IA : Devoteam formera 300 ingénieurs FDE avec AWS",
+   "link": "https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS",
+   "date": "2026-12-10T08:05:00+00:00",
+   "summary": "Les Forward Deployed Engineers que Devoteam entend dépêcher auprès de ses clients sont des ingénieurs qui maîtriseront à la fois les technologies d’IA d’AWS et les métiers concernés par un projet de transformation.…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
+   "link": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
+   "date": "2026-12-10T07:58:00+00:00",
+   "summary": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID. Le post Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol…",
+   "theme": true
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Signature électronique : ce que change le rachat de Signaturit par Namirial",
+   "link": "https://www.it-connect.fr/signature-electronique-ce-que-change-le-rachat-de-signaturit-par-namirial/",
+   "date": "2026-12-10T07:49:55+00:00",
+   "summary": "Namirial et Signaturit ne forment plus qu'une marque : ce qui change, ou non, pour les contrats signés, les API et le choix d'une signature électronique. Le post Signature électronique : ce que change le rachat de…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+   "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+   "date": "2026-12-10T06:00:37+00:00",
+   "summary": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans…",
+   "theme": false
+  },
+  {
    "source": "IT-Connect",
    "title": "Explorateur de Windows : 3 alternatives open source à découvrir",
    "link": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
@@ -18,35 +170,19 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-   "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-   "date": "2026-12-09T16:00:00+00:00",
-   "summary": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs…",
+   "source": "LeMagIT",
+   "title": "Google prépare la disponibilité générale de Gemini agent pour 2027",
+   "link": "https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027",
+   "date": "2026-12-09T13:59:00+00:00",
+   "summary": "L’agent universel de Google fait ses premiers pas chez les usagers de la suite Workspace. La véritable ouverture vers les systèmes tiers attendra l’année prochaine.",
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "date": "2026-12-09T15:52:58+00:00",
-   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE)…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
-   "link": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
-   "date": "2026-12-09T15:29:00+00:00",
-   "summary": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le post Connecteur Microsoft 365 de Claude : Anthropic…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "date": "2026-12-09T15:01:11+00:00",
-   "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how…",
+   "source": "LeMagIT",
+   "title": "NemesIIS : la faille de pré-authentification d’IIS et ASP.NET déjà exploitée en masse",
+   "link": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
+   "date": "2026-12-09T13:39:00+00:00",
+   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l’exécution de code à distance.",
    "theme": false
   },
   {
@@ -54,31 +190,7 @@
    "title": "Microsoft : un patch tuesday de décembre colossal",
    "link": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
    "date": "2026-12-09T13:35:00+00:00",
-   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1 329 vulnérabilités ont été corrigées ce mois-ci.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "date": "2026-12-09T11:56:28+00:00",
-   "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "date": "2026-12-09T11:00:00+00:00",
-   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-   "theme": true
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "date": "2026-12-09T10:50:25+00:00",
-   "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1329 vulnérabilités ont été corrigées ce mois-ci.",
    "theme": false
   },
   {
@@ -90,14 +202,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "date": "2026-12-09T09:44:22+00:00",
-   "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Qwen 4-35B-A3B : Alibaba a son champion de l’inférence IA locale",
    "link": "https://www.lemagit.fr/actualites/366655792/Qwen-4-35B-A3B-Alibaba-a-son-champion-de-linference-IA-locale",
@@ -106,75 +210,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "date": "2026-12-09T09:00:37+00:00",
-   "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Google lance Nano Banana 3 pour éditer vos images IA : calques, SVG, fonds transparents…",
-   "link": "https://www.it-connect.fr/nano-banana-3-google-modele-image/",
-   "date": "2026-12-09T08:28:38+00:00",
-   "summary": "Nano Banana 3 est disponible dans Gemini : le modèle d'images de Google peut retoucher un seul objet, séparer une image en calques et exporter en SVG. Le post Google lance Nano Banana 3 pour éditer vos images IA :…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "date": "2026-12-09T08:25:38+00:00",
-   "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
-   "link": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
-   "date": "2026-12-09T08:07:35+00:00",
-   "summary": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
-   "link": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
-   "date": "2026-12-09T08:00:00+00:00",
-   "summary": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes. Le post BunkerWeb en production : protéger un serveur Nextcloud…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
-   "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
-   "date": "2026-12-09T06:13:08+00:00",
-   "summary": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise à jour de décembre 2026",
-   "link": "https://www.it-connect.fr/windows-11-kb5135566-kb5135564-nouveautes-correctifs/",
-   "date": "2026-12-09T05:58:10+00:00",
-   "summary": "KB5135566 : nouvelle recherche, PowerShell durci pour JEA, builds à cinq chiffres... Voici l'essentiel de la mise à jour Windows 11 de décembre 2026. Le post Windows 11 KB5135566 : voici l’essentiel à savoir sur la mise…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "IA chez Air France : dix euros par euro investi",
    "link": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi",
    "date": "2026-12-09T04:51:00+00:00",
    "summary": "Parmi la centaine de cas d’usage de l’IA chez Air France, cinquante rapporteraient dix euros par euro investi. Mais pour obtenir un tel ROI, il faut suivre les coûts d’exécution et construire les projets avec les…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Sauvegardes : Cohesity en stocke davantage, plus vite, avec l’appliance Photon",
-   "link": "https://www.lemagit.fr/actualites/366655721/Sauvegardes-Cohesity-en-stocke-davantage-plus-vite-avec-lappliance-Photon",
-   "date": "2026-12-09T02:00:00+00:00",
-   "summary": "Le nouvel équipement dispose d’une électronique étonnamment de pointe pour un simple boîtier de sauvegarde. Il bénéficie aussi d’un nouveau module logiciel qui optimise de manière inédite les accès à ses SSD QLC.",
    "theme": false
   },
   {
@@ -194,44 +234,52 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "date": "2026-12-08T22:56:57+00:00",
-   "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
-   "link": "https://www.lemagit.fr/actualites/366655759/Crashstral-Mistral-AI-tient-son-premier-modele-IA-de-simulation-physique",
-   "date": "2026-12-08T13:55:00+00:00",
-   "summary": "Aussi appelé Mistral Crash Dynamics, il permet à la startup de faire ses premiers pas dans le petit milieu de la simulation de crash test, cher aux fabricants automobiles. Stellantis et TCS la suivent dans ses…",
+   "source": "CERT-FR",
+   "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "IA et sécurité : des risques qui transcendent les frontières",
-   "link": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
-   "date": "2026-12-08T13:46:00+00:00",
-   "summary": "L’Inesia structure l’analyse des risques de l’IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique…",
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Cyberattaques : comment l’agentique affecte la réponse à incident",
-   "link": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
-   "date": "2026-12-08T13:13:00+00:00",
-   "summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement…",
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-   "link": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/",
-   "date": "2026-12-08T09:19:38+00:00",
-   "summary": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le post Black Friday prolongé chez GoDeal24 : dernière semaine…",
-   "theme": true
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection…",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+   "date": "2026-12-09T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection…",
+   "theme": false
   },
   {
    "source": "Zataz",
@@ -290,54 +338,6 @@
    "theme": false
   },
   {
-   "source": "CERT-FR",
-   "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-   "date": "2026-12-08T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Football : une nouvelle fausse billetterie imite la FFF",
    "link": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
@@ -348,8 +348,8 @@
   {
    "source": "LeMagIT",
    "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
-   "link": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels",
-   "date": "2026-12-04T12:08:00+00:00",
+   "link": "https://www.lemagit.fr/dessin/Au-Royaume-Uni-certaines-organisations-nauront-plus-le-droit-de-ceder-aux-rancongiciels",
+   "date": "2026-12-07T04:21:00+00:00",
    "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
    "theme": true
   }
