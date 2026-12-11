@@ -670,7 +670,7 @@
         return { open };
     })();
     function openCv() {
-        const url = L() === 'fr' ? 'documents/CV-Aness-Khenichil.pdf?v=2e559da6' : 'documents/CV-Aness-Khenichil-EN.pdf?v=3a68d2e9';
+        const url = L() === 'fr' ? 'documents/CV-Aness-Khenichil.pdf?v=be67330e' : 'documents/CV-Aness-Khenichil-EN.pdf?v=4fcab2c5';
         if (matchMedia('(max-width: 700px), (pointer: coarse)').matches) window.open(url, '_blank', 'noopener');
         else Viewer.open(url, L() === 'fr' ? 'CV · Aness Khenichil' : 'Resume · Aness Khenichil');
     }
