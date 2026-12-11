@@ -18,7 +18,7 @@ window.Terminal = (function () {
     const T = {
         fr: {
             whoami: '<span class="hl">Aness Khenichil</span> · alternant IT chez QSRP',
-            skills: ['▸ Microsoft 365 · Entra ID · Intune', '▸ Exchange Online · Azure · Teams Rooms', '▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · support utilisateurs'],
+            skills: ['▸ Microsoft 365 · Entra ID · Intune', '▸ Exchange Online · Teams Rooms', '▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · support utilisateurs'],
             tip: '<span class="dim"># Tapez</span> <span class="cy">help</span> <span class="dim">pour explorer le portfolio depuis ce terminal.</span>',
             helpTitle: 'Commandes disponibles :',
             help: [
@@ -39,7 +39,7 @@ window.Terminal = (function () {
             tableau: 'Ouverture du tableau de synthèse…',
             veille: ['Thème : la sécurité Active Directory face aux rançongiciels.', '4 fiches de veille + un fil RSS mis à jour 3 fois par jour.'],
             certifs: ['Premiers pas avec Cisco Packet Tracer · 08/10/2025', 'Exploring Internet of Things with Cisco Packet Tracer · 22/10/2025', 'Exploring Networking with Cisco Packet Tracer · 05/11/2025'],
-            parcours: ['2026 → … Alternant IT · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', '2023 → 2025 Licence Sciences de la Matière · Sorbonne Université', '2023 Baccalauréat général · Lycée Voltaire'],
+            parcours: ['2026 → … Alternant IT · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', '2023 → 2025 L1 – L2 Sciences de la Matière · Sorbonne Université', '2023 Baccalauréat général · Lycée Voltaire'],
             contact: ['E-mail : <a href="mailto:anesskhenichilone@gmail.com">anesskhenichilone@gmail.com</a>', 'Téléphone : 06 10 05 79 60', 'LinkedIn : <a href="https://www.linkedin.com/in/aness-khenichil-630a10224" target="_blank" rel="noopener">aness-khenichil</a>'],
             cv: 'Ouverture du CV…',
             langDone: 'Langue : français.',
@@ -73,7 +73,7 @@ window.Terminal = (function () {
         },
         en: {
             whoami: '<span class="hl">Aness Khenichil</span> · IT apprentice at QSRP',
-            skills: ['▸ Microsoft 365 · Entra ID · Intune', '▸ Exchange Online · Azure · Teams Rooms', '▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · user support'],
+            skills: ['▸ Microsoft 365 · Entra ID · Intune', '▸ Exchange Online · Teams Rooms', '▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · user support'],
             tip: '<span class="dim"># Type</span> <span class="cy">help</span> <span class="dim">to explore the portfolio from this terminal.</span>',
             helpTitle: 'Available commands:',
             help: [
@@ -94,7 +94,7 @@ window.Terminal = (function () {
             tableau: 'Opening the summary table…',
             veille: ['Topic: securing Active Directory against ransomware.', '4 watch notes + an RSS feed refreshed 3 times a day.'],
             certifs: ['Getting Started with Cisco Packet Tracer · Oct 8, 2025', 'Exploring Internet of Things with Cisco Packet Tracer · Oct 22, 2025', 'Exploring Networking with Cisco Packet Tracer · Nov 5, 2025'],
-            parcours: ['2026 → … IT apprentice · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', "2023 → 2025 Bachelor's in Physical Sciences · Sorbonne University", '2023 French baccalaureate · Lycée Voltaire'],
+            parcours: ['2026 → … IT apprentice · QSRP', '2025 → 2027 BTS SIO SISR · ESUP Paris', "2023 → 2025 Physical Sciences (Bachelor's years 1–2) · Sorbonne University", '2023 French baccalaureate · Lycée Voltaire'],
             contact: ['Email: <a href="mailto:anesskhenichilone@gmail.com">anesskhenichilone@gmail.com</a>', 'Phone: +33 6 10 05 79 60', 'LinkedIn: <a href="https://www.linkedin.com/in/aness-khenichil-630a10224" target="_blank" rel="noopener">aness-khenichil</a>'],
             cv: 'Opening resume…',
             langDone: 'Language: English.',
