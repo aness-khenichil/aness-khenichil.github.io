@@ -146,8 +146,7 @@ window.REALISATIONS = [
                 "Zabbix 7.0 supervise 5 hôtes, vérifie l'intranet chaque minute et envoie les alertes par Telegram",
                 "Sauvegarde nocturne de toutes les machines (vzdump, 7 copies) sur un SSD dédié, copie sur le Proxmox Backup Server de l'école, restauration testée",
                 "Recette de 8 tests conformes et guide d'utilisation pour les élèves, les professeurs et l'administrateur",
-                'Panne DHCP simulée, détectée et résolue en 4 minutes ; incidents réels documentés : disque plein à 88 %, DHCP non autorisé, horloge décalée',
-                "Projet présenté à l'oral blanc du 9 novembre 2026, noté 15/20"
+                'Panne DHCP simulée, détectée et résolue en 4 minutes ; incidents réels documentés : disque plein à 88 %, DHCP non autorisé, horloge décalée'
             ],
             en: [
                 'pfSense isolates the 192.168.10.0/24 LAN and handles routing, NAT and NTP',
@@ -158,8 +157,7 @@ window.REALISATIONS = [
                 'Zabbix 7.0 monitors 5 hosts, checks the intranet every minute and sends alerts through Telegram',
                 "Nightly backup of every machine (vzdump, 7 copies) to a dedicated SSD, copy to the school's Proxmox Backup Server, restore tested",
                 'Acceptance test plan of 8 passed tests and a user guide for students, teachers and the administrator',
-                'Simulated DHCP outage detected and fixed in 4 minutes; real incidents documented: disk 88% full, unauthorized DHCP, clock drift',
-                'Presented at the mock oral exam on November 9, 2026, graded 15/20'
+                'Simulated DHCP outage detected and fixed in 4 minutes; real incidents documented: disk 88% full, unauthorized DHCP, clock drift'
             ]
         },
         links: [

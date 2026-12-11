@@ -51,7 +51,7 @@ window.Lab = (function () {
         1: {
             title: { fr: 'Projet 1 · Salle de formation', en: 'Project 1 · Training room' },
             short: { fr: 'Projet 1', en: 'Project 1' },
-            sub: { fr: 'Novembre 2026 · présenté à l’oral blanc, noté 15/20', en: 'November 2026 · presented at the mock oral, graded 15/20' },
+            sub: { fr: 'Novembre 2026 · conception et déploiement de l’infrastructure', en: 'November 2026 · infrastructure design and deployment' },
             slug: 'salle-de-formation', pdf: 'documents/projets/dossier-salle-de-formation.pdf',
             pdfTitle: { fr: 'Dossier de réalisation · Salle de formation', en: 'Project report · Training room (French)' },
             stats: [
