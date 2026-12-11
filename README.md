@@ -35,13 +35,13 @@ Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais 
 
 ## Modifier le contenu
 
-**Un texte de la page** : dans `index.html`, chaque texte existe en deux versions côte à côte :
+**Un texte de la page** : dans `index.html` (comme dans les pages de `projets/`), chaque texte existe en deux versions côte à côte :
 
 ```html
-<span data-l="fr">Texte en français</span><span data-l="en">English text</span>
+<span data-l="fr">Texte en français</span><span class="l-sep"> / </span><span data-l="en">English text</span>
 ```
 
-Modifier les deux.
+Modifier les deux. Le petit `<span class="l-sep"> / </span>` entre les deux versions est invisible sur le site : il évite que les outils qui lisent la page sans sa mise en forme (IA, mode lecture, certains robots) collent les deux langues (« relayé parvia »). À garder quand on ajoute un texte court en deux langues.
 
 **Une réalisation** : modifier la liste `REALISATIONS` dans `assets/js/data.js` (valeurs `fr` et `en`), puis la liste correspondante dans `scripts/tableau.py`, et lancer :
 

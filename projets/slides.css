@@ -86,6 +86,8 @@ table.data td.ok { color: var(--ok); font-weight: 700; }
 /* Langue : on n'affiche que la langue active */
 html[data-lang="fr"] [data-l="en"],
 html[data-lang="en"] [data-l="fr"] { display: none !important; }
+/* Séparateur « / » entre deux versions d'un même texte : visible seulement quand la page est lue sans CSS */
+.l-sep { display: none !important; }
 
 /* Bouton FR / EN */
 .lang-toggle { position: fixed; top: 14px; right: 14px; z-index: 1000; display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid var(--border); background: rgba(10, 10, 10, .7); cursor: pointer; font: 700 12px Inter, sans-serif; }

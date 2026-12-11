@@ -19,9 +19,9 @@ window.Lab = (function () {
     const bi = v => {
         if (v == null) return '';
         if (typeof v !== 'object') return fmt(v);
-        return v.fr === v.en ? fmt(v.fr) : `<span data-l="fr">${fmt(v.fr)}</span><span data-l="en">${fmt(v.en)}</span>`;
+        return v.fr === v.en ? fmt(v.fr) : `<span data-l="fr">${fmt(v.fr)}</span><span class="l-sep"> / </span><span data-l="en">${fmt(v.en)}</span>`;
     };
-    const biSvg = v => (typeof v !== 'object' ? esc(v) : `<tspan data-l="fr">${esc(v.fr)}</tspan><tspan data-l="en">${esc(v.en)}</tspan>`);
+    const biSvg = v => (typeof v !== 'object' ? esc(v) : `<tspan data-l="fr">${esc(v.fr)}</tspan><tspan class="l-sep"> / </tspan><tspan data-l="en">${esc(v.en)}</tspan>`);
     const tx = v => (typeof v === 'object' ? v[L()] : v);
     const sleep = ms => new Promise(r => setTimeout(r, ms));
 

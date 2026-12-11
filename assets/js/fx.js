@@ -400,7 +400,7 @@ window.FX = (function () {
         function visibleText(el) {
             if (!el) return '';
             const c = el.cloneNode(true);
-            $$(`[data-l]:not([data-l="${L()}"]), .dec, .sr-only`, c).forEach(detach);
+            $$(`[data-l]:not([data-l="${L()}"]), .l-sep, .dec, .sr-only`, c).forEach(detach);
             return c.textContent.replace(/\s+/g, ' ').trim();
         }
         const allText = el => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');

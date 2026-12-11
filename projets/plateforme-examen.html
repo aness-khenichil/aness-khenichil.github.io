@@ -25,25 +25,25 @@
 </head>
 <body>
 <nav aria-label="Portfolio">
-<a class="back-link" href="../index.html#realisations">&larr; <span data-l="fr">Retour au portfolio</span><span data-l="en">Back to portfolio</span></a>
+<a class="back-link" href="../index.html#realisations">&larr; <span data-l="fr">Retour au portfolio</span><span class="l-sep"> / </span><span data-l="en">Back to portfolio</span></a>
 <button class="lang-toggle" type="button"><span class="sr-only lang-sr">Switch to English: </span><span data-v="fr">FR</span><span data-v="en">EN</span></button>
 </nav>
-<footer class="footer-bar">Aness Khenichil · BTS SIO SISR · <span data-l="fr">Plateforme d'examen</span><span data-l="en">Exam platform</span></footer>
+<footer class="footer-bar">Aness Khenichil · BTS SIO SISR · <span data-l="fr">Plateforme d'examen</span><span class="l-sep"> / </span><span data-l="en">Exam platform</span></footer>
 
 <div class="reveal">
 <div class="slides">
 
     <section class="cover">
-        <span class="kicker"><span data-l="fr">Projet E6 · novembre – décembre 2026</span><span data-l="en">E6 project · November – December 2026</span></span>
-        <h1><span data-l="fr">Plateforme <span>d'examen</span></span><span data-l="en">Exam <span>platform</span></span></h1>
-        <p class="muted" style="font-size:.75em"><span data-l="fr">Mise en conformité sécurité avec l'Annexe II.E du référentiel</span><span data-l="en">Security compliance with Annex II.E of the curriculum</span></p>
+        <span class="kicker"><span data-l="fr">Projet E6 · novembre – décembre 2026</span><span class="l-sep"> / </span><span data-l="en">E6 project · November – December 2026</span></span>
+        <h1><span data-l="fr">Plateforme <span>d'examen</span></span><span class="l-sep"> / </span><span data-l="en">Exam <span>platform</span></span></h1>
+        <p class="muted" style="font-size:.75em"><span data-l="fr">Mise en conformité sécurité avec l'Annexe II.E du référentiel</span><span class="l-sep"> / </span><span data-l="en">Security compliance with Annex II.E of the curriculum</span></p>
         <div class="chips"><span>pfSense · DMZ</span><span>HTTPS</span><span>Fail2Ban</span><span>UFW</span><span>Nextcloud</span><span>tcpdump</span><span>Zabbix</span></div>
-        <p class="meta">Aness Khenichil · <span data-l="fr">BTS SIO option SISR</span><span data-l="en">BTS SIO, SISR option</span> · ESUP Paris</p>
+        <p class="meta">Aness Khenichil · <span data-l="fr">BTS SIO option SISR</span><span class="l-sep"> / </span><span data-l="en">BTS SIO, SISR option</span> · ESUP Paris</p>
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Contexte</span><span data-l="en">Context</span></span>
-        <h2><span data-l="fr">Objectif du projet</span><span data-l="en">Project goal</span></h2>
+        <span class="kicker"><span data-l="fr">Contexte</span><span class="l-sep"> / </span><span data-l="en">Context</span></span>
+        <h2><span data-l="fr">Objectif du projet</span><span class="l-sep"> / </span><span data-l="en">Project goal</span></h2>
         <div class="cols" style="grid-template-columns:1.4fr 1fr">
             <div class="panel">
                 <p data-l="fr">Faire évoluer l'infrastructure de la <strong>salle de formation</strong> pour qu'elle respecte l'<strong>Annexe II.E</strong> du référentiel BTS SIO : plusieurs périmètres de sécurité, chiffrement des échanges, gestion des incidents, détection d'intrusions, sauvegarde et supervision.</p>
@@ -61,15 +61,15 @@
 
     <section>
         <span class="kicker">Architecture</span>
-        <h2><span data-l="fr">Trois zones séparées par pfSense</span><span data-l="en">Three zones separated by pfSense</span></h2>
+        <h2><span data-l="fr">Trois zones séparées par pfSense</span><span class="l-sep"> / </span><span data-l="en">Three zones separated by pfSense</span></h2>
         <div class="cols" style="grid-template-columns:1fr 1.1fr">
             <img class="shot" src="../images/plateforme-examen/01-interfaces-pfsense.png" alt="pfSense : interfaces WAN, LAN, DMZ">
             <table class="data">
-                <thead><tr><th>Zone</th><th><span data-l="fr">Réseau</span><span data-l="en">Network</span></th><th><span data-l="fr">Machines</span><span data-l="en">Machines</span></th></tr></thead>
+                <thead><tr><th>Zone</th><th><span data-l="fr">Réseau</span><span class="l-sep"> / </span><span data-l="en">Network</span></th><th><span data-l="fr">Machines</span><span class="l-sep"> / </span><span data-l="en">Machines</span></th></tr></thead>
                 <tbody>
-                    <tr><td><strong>WAN</strong> · <code>vmbr0</code></td><td><code>192.168.1.0/24</code></td><td><span data-l="fr">Proxmox (Fail2Ban), sortie Internet de pfSense</span><span data-l="en">Proxmox (Fail2Ban), pfSense Internet uplink</span></td></tr>
+                    <tr><td><strong>WAN</strong> · <code>vmbr0</code></td><td><code>192.168.1.0/24</code></td><td><span data-l="fr">Proxmox (Fail2Ban), sortie Internet de pfSense</span><span class="l-sep"> / </span><span data-l="en">Proxmox (Fail2Ban), pfSense Internet uplink</span></td></tr>
                     <tr><td><strong>LAN</strong> · <code>vmbr1</code></td><td><code>192.168.10.0/24</code></td><td>Windows Server 2022, Debian 12, Zabbix 7.0, PC-ELEVE01</td></tr>
-                    <tr><td><strong>DMZ</strong> · <code>vmbr2</code></td><td><code>192.168.20.0/24</code></td><td><span data-l="fr">Nextcloud (conteneur LXC, <code>.40</code>)</span><span data-l="en">Nextcloud (LXC container, <code>.40</code>)</span></td></tr>
+                    <tr><td><strong>DMZ</strong> · <code>vmbr2</code></td><td><code>192.168.20.0/24</code></td><td><span data-l="fr">Nextcloud (conteneur LXC, <code>.40</code>)</span><span class="l-sep"> / </span><span data-l="en">Nextcloud (LXC container, <code>.40</code>)</span></td></tr>
                 </tbody>
             </table>
         </div>
@@ -78,43 +78,43 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Conformité</span><span data-l="en">Compliance</span></span>
-        <h2><span data-l="fr">Annexe II.E : 13 points sur 15</span><span data-l="en">Annex II.E: 13 of 15 points</span></h2>
+        <span class="kicker"><span data-l="fr">Conformité</span><span class="l-sep"> / </span><span data-l="en">Compliance</span></span>
+        <h2><span data-l="fr">Annexe II.E : 13 points sur 15</span><span class="l-sep"> / </span><span data-l="en">Annex II.E: 13 of 15 points</span></h2>
         <table class="data compact">
-            <thead><tr><th><span data-l="fr">Exigence</span><span data-l="en">Requirement</span></th><th><span data-l="fr">Solution mise en place</span><span data-l="en">Solution</span></th><th><span data-l="fr">État</span><span data-l="en">Status</span></th></tr></thead>
+            <thead><tr><th><span data-l="fr">Exigence</span><span class="l-sep"> / </span><span data-l="en">Requirement</span></th><th><span data-l="fr">Solution mise en place</span><span class="l-sep"> / </span><span data-l="en">Solution</span></th><th><span data-l="fr">État</span><span class="l-sep"> / </span><span data-l="en">Status</span></th></tr></thead>
             <tbody>
-                <tr><td><span data-l="fr">Deux systèmes d'exploitation, dont un libre</span><span data-l="en">Two operating systems, one open source</span></td><td>Windows Server 2022, Debian 12 (Debian 13 <span data-l="fr">pour</span><span data-l="en">for</span> Nextcloud)</td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Service d'authentification</span><span data-l="en">Authentication service</span></td><td><span data-l="fr">Active Directory, utilisé aussi par GLPI (LDAP)</span><span data-l="en">Active Directory, also used by GLPI (LDAP)</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Base de données</span><span data-l="en">Database system</span></td><td>MariaDB 10.11 (GLPI, Nextcloud), PostgreSQL (Zabbix)</td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Accès sécurisé à Internet</span><span data-l="en">Secure Internet access</span></td><td><span data-l="fr">pfSense en NAT, seul point de sortie</span><span data-l="en">pfSense NAT, single exit point</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Plusieurs périmètres de sécurité</span><span data-l="en">Several security perimeters</span></td><td><span data-l="fr">LAN, DMZ et WAN avec règles de filtrage</span><span data-l="en">LAN, DMZ and WAN with filtering rules</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Ressources soumises à habilitation</span><span data-l="en">Access-controlled resources</span></td><td><span data-l="fr">Partages SMB avec droits NTFS par groupe</span><span data-l="en">SMB shares with NTFS permissions per group</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Chiffrement des échanges</span><span data-l="en">Encrypted traffic</span></td><td><span data-l="fr">HTTPS : intranet, GLPI, Nextcloud, pfSense</span><span data-l="en">HTTPS: intranet, GLPI, Nextcloud, pfSense</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Gestion des incidents</span><span data-l="en">Incident management</span></td><td><span data-l="fr">GLPI 10.0.16, authentification par l'AD</span><span data-l="en">GLPI 10.0.16, AD authentication</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Supervision avec alertes</span><span data-l="en">Monitoring with alerts</span></td><td><span data-l="fr">Zabbix 7.0 : 5 hôtes, scénario web, Telegram</span><span data-l="en">Zabbix 7.0: 5 hosts, web scenario, Telegram</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Détection et prévention des intrusions</span><span data-l="en">Intrusion detection and prevention</span></td><td><span data-l="fr">Fail2Ban sur l'hyperviseur (SSH, interface web)</span><span data-l="en">Fail2Ban on the hypervisor (SSH, web UI)</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Analyse de trafic</span><span data-l="en">Traffic analysis</span></td><td><span data-l="fr">Capture tcpdump sur le pont du LAN</span><span data-l="en">tcpdump capture on the LAN bridge</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Sauvegarde</span><span data-l="en">Backup</span></td><td><span data-l="fr">Chaque nuit, SSD dédié, 7 jours, restauration testée</span><span data-l="en">Nightly, dedicated SSD, 7 days, restore tested</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Travail collaboratif</span><span data-l="en">Collaborative workspace</span></td><td><span data-l="fr">Nextcloud en DMZ, en HTTPS</span><span data-l="en">Nextcloud in the DMZ, over HTTPS</span></td><td class="ok">✓</td></tr>
-                <tr><td><span data-l="fr">Deux types de terminaux, dont un mobile</span><span data-l="en">Two device types, one mobile</span></td><td><span data-l="fr">Accès à l'intranet depuis un téléphone</span><span data-l="en">Intranet access from a phone</span></td><td class="todo"><span data-l="fr">À faire</span><span data-l="en">To do</span></td></tr>
-                <tr><td><span data-l="fr">Continuité, répartition de charge</span><span data-l="en">Continuity, load balancing</span></td><td><span data-l="fr">DNS secondaire, répartiteur HAProxy</span><span data-l="en">Secondary DNS, HAProxy load balancer</span></td><td class="todo"><span data-l="fr">Prévu</span><span data-l="en">Planned</span></td></tr>
+                <tr><td><span data-l="fr">Deux systèmes d'exploitation, dont un libre</span><span class="l-sep"> / </span><span data-l="en">Two operating systems, one open source</span></td><td>Windows Server 2022, Debian 12 (Debian 13 <span data-l="fr">pour</span><span class="l-sep"> / </span><span data-l="en">for</span> Nextcloud)</td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Service d'authentification</span><span class="l-sep"> / </span><span data-l="en">Authentication service</span></td><td><span data-l="fr">Active Directory, utilisé aussi par GLPI (LDAP)</span><span class="l-sep"> / </span><span data-l="en">Active Directory, also used by GLPI (LDAP)</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Base de données</span><span class="l-sep"> / </span><span data-l="en">Database system</span></td><td>MariaDB 10.11 (GLPI, Nextcloud), PostgreSQL (Zabbix)</td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Accès sécurisé à Internet</span><span class="l-sep"> / </span><span data-l="en">Secure Internet access</span></td><td><span data-l="fr">pfSense en NAT, seul point de sortie</span><span class="l-sep"> / </span><span data-l="en">pfSense NAT, single exit point</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Plusieurs périmètres de sécurité</span><span class="l-sep"> / </span><span data-l="en">Several security perimeters</span></td><td><span data-l="fr">LAN, DMZ et WAN avec règles de filtrage</span><span class="l-sep"> / </span><span data-l="en">LAN, DMZ and WAN with filtering rules</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Ressources soumises à habilitation</span><span class="l-sep"> / </span><span data-l="en">Access-controlled resources</span></td><td><span data-l="fr">Partages SMB avec droits NTFS par groupe</span><span class="l-sep"> / </span><span data-l="en">SMB shares with NTFS permissions per group</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Chiffrement des échanges</span><span class="l-sep"> / </span><span data-l="en">Encrypted traffic</span></td><td><span data-l="fr">HTTPS : intranet, GLPI, Nextcloud, pfSense</span><span class="l-sep"> / </span><span data-l="en">HTTPS: intranet, GLPI, Nextcloud, pfSense</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Gestion des incidents</span><span class="l-sep"> / </span><span data-l="en">Incident management</span></td><td><span data-l="fr">GLPI 10.0.16, authentification par l'AD</span><span class="l-sep"> / </span><span data-l="en">GLPI 10.0.16, AD authentication</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Supervision avec alertes</span><span class="l-sep"> / </span><span data-l="en">Monitoring with alerts</span></td><td><span data-l="fr">Zabbix 7.0 : 5 hôtes, scénario web, Telegram</span><span class="l-sep"> / </span><span data-l="en">Zabbix 7.0: 5 hosts, web scenario, Telegram</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Détection et prévention des intrusions</span><span class="l-sep"> / </span><span data-l="en">Intrusion detection and prevention</span></td><td><span data-l="fr">Fail2Ban sur l'hyperviseur (SSH, interface web)</span><span class="l-sep"> / </span><span data-l="en">Fail2Ban on the hypervisor (SSH, web UI)</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Analyse de trafic</span><span class="l-sep"> / </span><span data-l="en">Traffic analysis</span></td><td><span data-l="fr">Capture tcpdump sur le pont du LAN</span><span class="l-sep"> / </span><span data-l="en">tcpdump capture on the LAN bridge</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Sauvegarde</span><span class="l-sep"> / </span><span data-l="en">Backup</span></td><td><span data-l="fr">Chaque nuit, SSD dédié, 7 jours, restauration testée</span><span class="l-sep"> / </span><span data-l="en">Nightly, dedicated SSD, 7 days, restore tested</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Travail collaboratif</span><span class="l-sep"> / </span><span data-l="en">Collaborative workspace</span></td><td><span data-l="fr">Nextcloud en DMZ, en HTTPS</span><span class="l-sep"> / </span><span data-l="en">Nextcloud in the DMZ, over HTTPS</span></td><td class="ok">✓</td></tr>
+                <tr><td><span data-l="fr">Deux types de terminaux, dont un mobile</span><span class="l-sep"> / </span><span data-l="en">Two device types, one mobile</span></td><td><span data-l="fr">Accès à l'intranet depuis un téléphone</span><span class="l-sep"> / </span><span data-l="en">Intranet access from a phone</span></td><td class="todo"><span data-l="fr">À faire</span><span class="l-sep"> / </span><span data-l="en">To do</span></td></tr>
+                <tr><td><span data-l="fr">Continuité, répartition de charge</span><span class="l-sep"> / </span><span data-l="en">Continuity, load balancing</span></td><td><span data-l="fr">DNS secondaire, répartiteur HAProxy</span><span class="l-sep"> / </span><span data-l="en">Secondary DNS, HAProxy load balancer</span></td><td class="todo"><span data-l="fr">Prévu</span><span class="l-sep"> / </span><span data-l="en">Planned</span></td></tr>
             </tbody>
         </table>
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Périmètres de sécurité</span><span data-l="en">Security perimeters</span></span>
-        <h2><span data-l="fr">Nextcloud isolé en DMZ</span><span data-l="en">Nextcloud isolated in a DMZ</span></h2>
+        <span class="kicker"><span data-l="fr">Périmètres de sécurité</span><span class="l-sep"> / </span><span data-l="en">Security perimeters</span></span>
+        <h2><span data-l="fr">Nextcloud isolé en DMZ</span><span class="l-sep"> / </span><span data-l="en">Nextcloud isolated in a DMZ</span></h2>
         <div class="cols" style="grid-template-columns:1.25fr 1fr">
             <img class="shot" src="../images/plateforme-examen/02-regles-dmz.png" alt="pfSense : règles de la DMZ / DMZ rules">
             <div>
                 <table class="data">
                     <thead><tr><th>#</th><th>Action</th><th>Destination</th></tr></thead>
                     <tbody>
-                        <tr><td>1</td><td class="ok"><span data-l="fr">Autoriser</span><span data-l="en">Allow</span></td><td><span data-l="fr">pfSense, port 53 (DNS)</span><span data-l="en">pfSense, port 53 (DNS)</span></td></tr>
-                        <tr><td>2</td><td class="todo"><span data-l="fr">Bloquer</span><span data-l="en">Block</span></td><td><span data-l="fr">LAN : isolement</span><span data-l="en">LAN: isolation</span></td></tr>
-                        <tr><td>3</td><td class="todo"><span data-l="fr">Bloquer</span><span data-l="en">Block</span></td><td><span data-l="fr">pfSense : protection du pare-feu</span><span data-l="en">pfSense: firewall protection</span></td></tr>
-                        <tr><td>4</td><td class="ok"><span data-l="fr">Autoriser</span><span data-l="en">Allow</span></td><td><span data-l="fr">Internet : mises à jour</span><span data-l="en">Internet: updates</span></td></tr>
+                        <tr><td>1</td><td class="ok"><span data-l="fr">Autoriser</span><span class="l-sep"> / </span><span data-l="en">Allow</span></td><td><span data-l="fr">pfSense, port 53 (DNS)</span><span class="l-sep"> / </span><span data-l="en">pfSense, port 53 (DNS)</span></td></tr>
+                        <tr><td>2</td><td class="todo"><span data-l="fr">Bloquer</span><span class="l-sep"> / </span><span data-l="en">Block</span></td><td><span data-l="fr">LAN : isolement</span><span class="l-sep"> / </span><span data-l="en">LAN: isolation</span></td></tr>
+                        <tr><td>3</td><td class="todo"><span data-l="fr">Bloquer</span><span class="l-sep"> / </span><span data-l="en">Block</span></td><td><span data-l="fr">pfSense : protection du pare-feu</span><span class="l-sep"> / </span><span data-l="en">pfSense: firewall protection</span></td></tr>
+                        <tr><td>4</td><td class="ok"><span data-l="fr">Autoriser</span><span class="l-sep"> / </span><span data-l="en">Allow</span></td><td><span data-l="fr">Internet : mises à jour</span><span class="l-sep"> / </span><span data-l="en">Internet: updates</span></td></tr>
                     </tbody>
                 </table>
                 <p class="muted" style="font-size:.55em; margin-top:1em" data-l="fr">Le service le plus exposé peut être joint depuis le LAN, mais ne peut jamais ouvrir de connexion vers le LAN : une compromission de Nextcloud ne donne pas accès au contrôleur de domaine.</p>
@@ -124,21 +124,21 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Tests</span><span data-l="en">Tests</span></span>
-        <h2><span data-l="fr">La DMZ ne joint pas le LAN</span><span data-l="en">The DMZ cannot reach the LAN</span></h2>
+        <span class="kicker"><span data-l="fr">Tests</span><span class="l-sep"> / </span><span data-l="en">Tests</span></span>
+        <h2><span data-l="fr">La DMZ ne joint pas le LAN</span><span class="l-sep"> / </span><span data-l="en">The DMZ cannot reach the LAN</span></h2>
         <div class="shots two">
-            <figure><img class="shot" src="../images/plateforme-examen/03-dmz-vers-lan-bloque.png" alt="ping DMZ vers LAN bloqué / DMZ to LAN ping blocked"><figcaption><span data-l="fr">Depuis la DMZ, le contrôleur de domaine est injoignable : 2 paquets envoyés, 0 reçu.</span><span data-l="en">From the DMZ, the domain controller is unreachable: 2 packets sent, 0 received.</span></figcaption></figure>
-            <figure><img class="shot" src="../images/plateforme-examen/04-nextcloud-https.png" alt="Nextcloud en HTTPS / Nextcloud over HTTPS"><figcaption><span data-l="fr">Depuis le LAN, Nextcloud s'ouvre en HTTPS.</span><span data-l="en">From the LAN, Nextcloud opens over HTTPS.</span></figcaption></figure>
+            <figure><img class="shot" src="../images/plateforme-examen/03-dmz-vers-lan-bloque.png" alt="ping DMZ vers LAN bloqué / DMZ to LAN ping blocked"><figcaption><span data-l="fr">Depuis la DMZ, le contrôleur de domaine est injoignable : 2 paquets envoyés, 0 reçu.</span><span class="l-sep"> / </span><span data-l="en">From the DMZ, the domain controller is unreachable: 2 packets sent, 0 received.</span></figcaption></figure>
+            <figure><img class="shot" src="../images/plateforme-examen/04-nextcloud-https.png" alt="Nextcloud en HTTPS / Nextcloud over HTTPS"><figcaption><span data-l="fr">Depuis le LAN, Nextcloud s'ouvre en HTTPS.</span><span class="l-sep"> / </span><span data-l="en">From the LAN, Nextcloud opens over HTTPS.</span></figcaption></figure>
         </div>
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Chiffrement</span><span data-l="en">Encryption</span></span>
-        <h2><span data-l="fr">HTTPS et GLPI sécurisé</span><span data-l="en">HTTPS and a hardened GLPI</span></h2>
+        <span class="kicker"><span data-l="fr">Chiffrement</span><span class="l-sep"> / </span><span data-l="en">Encryption</span></span>
+        <h2><span data-l="fr">HTTPS et GLPI sécurisé</span><span class="l-sep"> / </span><span data-l="en">HTTPS and a hardened GLPI</span></h2>
         <div class="cols" style="grid-template-columns:1fr 1fr">
             <div class="shots" style="grid-template-columns:1fr">
-                <figure><img class="shot" src="../images/plateforme-examen/05-glpi-ticket-https.png" alt="GLPI en HTTPS / GLPI over HTTPS"><figcaption><span data-l="fr">Ticket ouvert par <code>prof01</code> avec son compte du domaine.</span><span data-l="en">Ticket opened by <code>prof01</code> with a domain account.</span></figcaption></figure>
-                <figure><img class="shot" src="../images/plateforme-examen/06-ancien-acces-glpi-refuse.png" alt="Ancien accès à GLPI refusé / old GLPI access refused"><figcaption><span data-l="fr">L'ancien accès à GLPI renvoie « Forbidden ».</span><span data-l="en">The old GLPI access returns “Forbidden”.</span></figcaption></figure>
+                <figure><img class="shot" src="../images/plateforme-examen/05-glpi-ticket-https.png" alt="GLPI en HTTPS / GLPI over HTTPS"><figcaption><span data-l="fr">Ticket ouvert par <code>prof01</code> avec son compte du domaine.</span><span class="l-sep"> / </span><span data-l="en">Ticket opened by <code>prof01</code> with a domain account.</span></figcaption></figure>
+                <figure><img class="shot" src="../images/plateforme-examen/06-ancien-acces-glpi-refuse.png" alt="Ancien accès à GLPI refusé / old GLPI access refused"><figcaption><span data-l="fr">L'ancien accès à GLPI renvoie « Forbidden ».</span><span class="l-sep"> / </span><span data-l="en">The old GLPI access returns “Forbidden”.</span></figcaption></figure>
             </div>
             <div class="panel">
                 <ul data-l="fr">
@@ -158,25 +158,25 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Pare-feu Linux</span><span data-l="en">Linux firewall</span></span>
-        <h2><span data-l="fr">UFW : chaque port limité à sa source</span><span data-l="en">UFW: each port limited to its source</span></h2>
+        <span class="kicker"><span data-l="fr">Pare-feu Linux</span><span class="l-sep"> / </span><span data-l="en">Linux firewall</span></span>
+        <h2><span data-l="fr">UFW : chaque port limité à sa source</span><span class="l-sep"> / </span><span data-l="en">UFW: each port limited to its source</span></h2>
         <div class="cols" style="grid-template-columns:1fr 1.2fr">
             <table class="data">
-                <thead><tr><th>Port</th><th>Service</th><th><span data-l="fr">Source autorisée</span><span data-l="en">Allowed source</span></th></tr></thead>
+                <thead><tr><th>Port</th><th>Service</th><th><span data-l="fr">Source autorisée</span><span class="l-sep"> / </span><span data-l="en">Allowed source</span></th></tr></thead>
                 <tbody>
-                    <tr><td>80</td><td><span data-l="fr">HTTP (redirection)</span><span data-l="en">HTTP (redirect)</span></td><td>LAN</td></tr>
-                    <tr><td>443</td><td><span data-l="fr">HTTPS intranet et GLPI</span><span data-l="en">HTTPS intranet and GLPI</span></td><td>LAN</td></tr>
-                    <tr><td>10050</td><td><span data-l="fr">Agent Zabbix</span><span data-l="en">Zabbix agent</span></td><td><span data-l="fr">Serveur Zabbix seul</span><span data-l="en">Zabbix server only</span></td></tr>
+                    <tr><td>80</td><td><span data-l="fr">HTTP (redirection)</span><span class="l-sep"> / </span><span data-l="en">HTTP (redirect)</span></td><td>LAN</td></tr>
+                    <tr><td>443</td><td><span data-l="fr">HTTPS intranet et GLPI</span><span class="l-sep"> / </span><span data-l="en">HTTPS intranet and GLPI</span></td><td>LAN</td></tr>
+                    <tr><td>10050</td><td><span data-l="fr">Agent Zabbix</span><span class="l-sep"> / </span><span data-l="en">Zabbix agent</span></td><td><span data-l="fr">Serveur Zabbix seul</span><span class="l-sep"> / </span><span data-l="en">Zabbix server only</span></td></tr>
                     <tr><td>22</td><td>SSH</td><td>LAN</td></tr>
                 </tbody>
             </table>
-            <figure class="fig"><img class="shot" src="../images/plateforme-examen/07-ufw.png" alt="sudo ufw status verbose"><figcaption><span data-l="fr">Entrées refusées par défaut, sorties autorisées, journalisation active.</span><span data-l="en">Inbound denied by default, outbound allowed, logging on.</span></figcaption></figure>
+            <figure class="fig"><img class="shot" src="../images/plateforme-examen/07-ufw.png" alt="sudo ufw status verbose"><figcaption><span data-l="fr">Entrées refusées par défaut, sorties autorisées, journalisation active.</span><span class="l-sep"> / </span><span data-l="en">Inbound denied by default, outbound allowed, logging on.</span></figcaption></figure>
         </div>
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Détection d'intrusions</span><span data-l="en">Intrusion detection</span></span>
-        <h2><span data-l="fr">Fail2Ban et surface d'attaque réduite</span><span data-l="en">Fail2Ban and a smaller attack surface</span></h2>
+        <span class="kicker"><span data-l="fr">Détection d'intrusions</span><span class="l-sep"> / </span><span data-l="en">Intrusion detection</span></span>
+        <h2><span data-l="fr">Fail2Ban et surface d'attaque réduite</span><span class="l-sep"> / </span><span data-l="en">Fail2Ban and a smaller attack surface</span></h2>
         <div class="cols even">
             <div class="panel">
                 <span class="tag">Fail2Ban</span>
@@ -194,7 +194,7 @@
                 </ul>
             </div>
             <div class="panel">
-                <span class="tag orange"><span data-l="fr">Durcissement</span><span data-l="en">Hardening</span></span>
+                <span class="tag orange"><span data-l="fr">Durcissement</span><span class="l-sep"> / </span><span data-l="en">Hardening</span></span>
                 <ul data-l="fr">
                     <li>Nextcloud : Webmin et Adminer désactivés, MariaDB limitée à la machine locale ; seuls 22, 80 et 443 restent exposés</li>
                     <li>Apache : version masquée (<code>ServerTokens Prod</code>)</li>
@@ -211,8 +211,8 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Analyse de trafic</span><span data-l="en">Traffic analysis</span></span>
-        <h2><span data-l="fr">Pourquoi le HTTPS : la preuve par tcpdump</span><span data-l="en">Why HTTPS: proof with tcpdump</span></h2>
+        <span class="kicker"><span data-l="fr">Analyse de trafic</span><span class="l-sep"> / </span><span data-l="en">Traffic analysis</span></span>
+        <h2><span data-l="fr">Pourquoi le HTTPS : la preuve par tcpdump</span><span class="l-sep"> / </span><span data-l="en">Why HTTPS: proof with tcpdump</span></h2>
         <div class="cols" style="grid-template-columns:1.5fr 1fr">
             <img class="shot" src="../images/plateforme-examen/09-tcpdump.png" alt="tcpdump sur vmbr1 / tcpdump on vmbr1">
             <div class="panel">
@@ -225,8 +225,8 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Continuité de service</span><span data-l="en">Service continuity</span></span>
-        <h2><span data-l="fr">Deux sauvegardes chaque nuit</span><span data-l="en">Two backups every night</span></h2>
+        <span class="kicker"><span data-l="fr">Continuité de service</span><span class="l-sep"> / </span><span data-l="en">Service continuity</span></span>
+        <h2><span data-l="fr">Deux sauvegardes chaque nuit</span><span class="l-sep"> / </span><span data-l="en">Two backups every night</span></h2>
         <div class="cols even">
             <div class="panel">
                 <span class="tag">02:00 · backup-ssd</span>
@@ -243,16 +243,16 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Incidents</span><span data-l="en">Incidents</span></span>
-        <h2><span data-l="fr">Difficultés rencontrées</span><span data-l="en">Issues encountered</span></h2>
+        <span class="kicker"><span data-l="fr">Incidents</span><span class="l-sep"> / </span><span data-l="en">Incidents</span></span>
+        <h2><span data-l="fr">Difficultés rencontrées</span><span class="l-sep"> / </span><span data-l="en">Issues encountered</span></h2>
         <table class="data" style="font-size:.52em">
-            <thead><tr><th>Incident</th><th>Cause</th><th><span data-l="fr">Résolution</span><span data-l="en">Fix</span></th></tr></thead>
+            <thead><tr><th>Incident</th><th>Cause</th><th><span data-l="fr">Résolution</span><span class="l-sep"> / </span><span data-l="en">Fix</span></th></tr></thead>
             <tbody>
-                <tr><td><span data-l="fr">GLPI refuse les connexions par l'AD</span><span data-l="en">GLPI rejects AD sign-ins</span></td><td><span data-l="fr">Mot de passe du compte de liaison modifié</span><span data-l="en">Bind account password changed</span></td><td><span data-l="fr">Mot de passe mis à jour dans la configuration LDAP de GLPI</span><span data-l="en">Password updated in GLPI's LDAP settings</span></td></tr>
-                <tr><td><span data-l="fr">Installation de Nextcloud interrompue</span><span data-l="en">Nextcloud setup interrupted</span></td><td><span data-l="fr">Fenêtres trop grandes pour le terminal, configuration verrouillée</span><span data-l="en">Dialogs too large for the terminal, configuration locked</span></td><td><span data-l="fr">Réponses fournies à l'avance (<code>inithooks.conf</code>)</span><span data-l="en">Answers provided in advance (<code>inithooks.conf</code>)</span></td></tr>
-                <tr><td><span data-l="fr">MariaDB de Nextcloud joignable depuis le réseau</span><span data-l="en">Nextcloud's MariaDB reachable from the network</span></td><td><span data-l="fr">Configuration par défaut du modèle TurnKey</span><span data-l="en">TurnKey template default settings</span></td><td><span data-l="fr">Écoute limitée à 127.0.0.1 (surcharge systemd)</span><span data-l="en">Listening limited to 127.0.0.1 (systemd override)</span></td></tr>
-                <tr><td><span data-l="fr">pfSense injoignable en HTTPS</span><span data-l="en">pfSense unreachable over HTTPS</span></td><td><span data-l="fr">Interface configurée en HTTP seulement</span><span data-l="en">UI set to HTTP only</span></td><td><span data-l="fr">Passage en HTTPS dans System > Advanced</span><span data-l="en">Switched to HTTPS in System > Advanced</span></td></tr>
-                <tr><td><span data-l="fr">Erreurs de syntaxe Apache</span><span data-l="en">Apache syntax errors</span></td><td><span data-l="fr">Fautes de frappe</span><span data-l="en">Typos</span></td><td><span data-l="fr">Repérées par <code>apache2ctl configtest</code>, sans coupure</span><span data-l="en">Caught by <code>apache2ctl configtest</code>, no downtime</span></td></tr>
+                <tr><td><span data-l="fr">GLPI refuse les connexions par l'AD</span><span class="l-sep"> / </span><span data-l="en">GLPI rejects AD sign-ins</span></td><td><span data-l="fr">Mot de passe du compte de liaison modifié</span><span class="l-sep"> / </span><span data-l="en">Bind account password changed</span></td><td><span data-l="fr">Mot de passe mis à jour dans la configuration LDAP de GLPI</span><span class="l-sep"> / </span><span data-l="en">Password updated in GLPI's LDAP settings</span></td></tr>
+                <tr><td><span data-l="fr">Installation de Nextcloud interrompue</span><span class="l-sep"> / </span><span data-l="en">Nextcloud setup interrupted</span></td><td><span data-l="fr">Fenêtres trop grandes pour le terminal, configuration verrouillée</span><span class="l-sep"> / </span><span data-l="en">Dialogs too large for the terminal, configuration locked</span></td><td><span data-l="fr">Réponses fournies à l'avance (<code>inithooks.conf</code>)</span><span class="l-sep"> / </span><span data-l="en">Answers provided in advance (<code>inithooks.conf</code>)</span></td></tr>
+                <tr><td><span data-l="fr">MariaDB de Nextcloud joignable depuis le réseau</span><span class="l-sep"> / </span><span data-l="en">Nextcloud's MariaDB reachable from the network</span></td><td><span data-l="fr">Configuration par défaut du modèle TurnKey</span><span class="l-sep"> / </span><span data-l="en">TurnKey template default settings</span></td><td><span data-l="fr">Écoute limitée à 127.0.0.1 (surcharge systemd)</span><span class="l-sep"> / </span><span data-l="en">Listening limited to 127.0.0.1 (systemd override)</span></td></tr>
+                <tr><td><span data-l="fr">pfSense injoignable en HTTPS</span><span class="l-sep"> / </span><span data-l="en">pfSense unreachable over HTTPS</span></td><td><span data-l="fr">Interface configurée en HTTP seulement</span><span class="l-sep"> / </span><span data-l="en">UI set to HTTP only</span></td><td><span data-l="fr">Passage en HTTPS dans System > Advanced</span><span class="l-sep"> / </span><span data-l="en">Switched to HTTPS in System > Advanced</span></td></tr>
+                <tr><td><span data-l="fr">Erreurs de syntaxe Apache</span><span class="l-sep"> / </span><span data-l="en">Apache syntax errors</span></td><td><span data-l="fr">Fautes de frappe</span><span class="l-sep"> / </span><span data-l="en">Typos</span></td><td><span data-l="fr">Repérées par <code>apache2ctl configtest</code>, sans coupure</span><span class="l-sep"> / </span><span data-l="en">Caught by <code>apache2ctl configtest</code>, no downtime</span></td></tr>
             </tbody>
         </table>
         <p class="muted" style="font-size:.55em; margin-top:1em" data-l="fr">Chaque modification risquée a été précédée d'un snapshot Proxmox (<code>avant-dmz</code>, <code>avant-https</code>).</p>
@@ -260,8 +260,8 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Bilan</span><span data-l="en">Review</span></span>
-        <h2><span data-l="fr">Limites et améliorations prévues</span><span data-l="en">Limits and planned improvements</span></h2>
+        <span class="kicker"><span data-l="fr">Bilan</span><span class="l-sep"> / </span><span data-l="en">Review</span></span>
+        <h2><span data-l="fr">Limites et améliorations prévues</span><span class="l-sep"> / </span><span data-l="en">Limits and planned improvements</span></h2>
         <div class="panel">
             <ul data-l="fr">
                 <li><strong>Certificats autosignés</strong> : une autorité de certification interne (AD CS) donnerait des certificats reconnus par tous les postes</li>
@@ -281,11 +281,11 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Référentiel BTS SIO</span><span data-l="en">BTS SIO curriculum</span></span>
-        <h2><span data-l="fr">Compétences mobilisées</span><span data-l="en">Skills used</span></h2>
+        <span class="kicker"><span data-l="fr">Référentiel BTS SIO</span><span class="l-sep"> / </span><span data-l="en">BTS SIO curriculum</span></span>
+        <h2><span data-l="fr">Compétences mobilisées</span><span class="l-sep"> / </span><span data-l="en">Skills used</span></h2>
         <div class="cols even" style="align-items:stretch">
             <div class="panel">
-                <span class="tag"><span data-l="fr">Bloc 1</span><span data-l="en">Block 1</span></span>
+                <span class="tag"><span data-l="fr">Bloc 1</span><span class="l-sep"> / </span><span data-l="en">Block 1</span></span>
                 <ul data-l="fr">
                     <li><strong>C1</strong> Exploiter un référentiel (Annexe II.E), habilitations, sauvegardes</li>
                     <li><strong>C2</strong> Gestion des incidents avec GLPI, difficultés analysées</li>
@@ -300,7 +300,7 @@
                 </ul>
             </div>
             <div class="panel">
-                <span class="tag orange"><span data-l="fr">Bloc 2 option SISR</span><span data-l="en">Block 2, SISR option</span></span>
+                <span class="tag orange"><span data-l="fr">Bloc 2 option SISR</span><span class="l-sep"> / </span><span data-l="en">Block 2, SISR option</span></span>
                 <ul data-l="fr">
                     <li><strong>B2.1</strong> Étudier l'impact de l'évolution, concevoir la DMZ</li>
                     <li><strong>B2.2</strong> Installer et configurer les éléments de sécurité et de continuité</li>

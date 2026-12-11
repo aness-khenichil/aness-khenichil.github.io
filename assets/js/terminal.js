@@ -18,7 +18,7 @@ window.Terminal = (function () {
     const T = {
         fr: {
             whoami: '<span class="hl">Aness Khenichil</span> · alternant IT chez QSRP',
-            skills: ['▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ Microsoft 365 · Intune · Teams Rooms', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · support utilisateurs'],
+            skills: ['▸ Microsoft 365 · Entra ID · Intune', '▸ Exchange Online · Azure · Teams Rooms', '▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · support utilisateurs'],
             tip: '<span class="dim"># Tapez</span> <span class="cy">help</span> <span class="dim">pour explorer le portfolio depuis ce terminal.</span>',
             helpTitle: 'Commandes disponibles :',
             help: [
@@ -31,7 +31,7 @@ window.Terminal = (function () {
                 ['lang en', 'switch to English'], ['theme', 'thème clair ou sombre'], ['animations', 'mettre en pause ou relancer'], ['clear', 'effacer le terminal']
             ],
             helpMore: 'Et quelques autres à découvrir : status, ls, cat, history, neofetch, matrix… (Ctrl+K pour tout rechercher)',
-            profil: ["Étudiant en BTS SIO option SISR à l'ESUP Paris (2025 – 2027).", 'Alternant IT chez QSRP depuis août 2026.', 'Objectif : administrateur systèmes et réseaux.'],
+            profil: ["Étudiant en BTS SIO option SISR à l'ESUP Paris (2025 – 2027).", 'Alternant IT chez QSRP depuis août 2026.', 'Objectif : administrateur systèmes et cloud Microsoft 365 (identités et postes avec Entra ID et Intune, sécurisation des environnements hybrides et cloud).'],
             seeSection: 'voir la section',
             realHint: 'Tapez <span class="cy">fiche 1</span> à <span class="cy">fiche %n</span> pour ouvrir une fiche.',
             ficheUsage: 'Usage : fiche <numéro> (de 1 à %n). Tapez realisations pour la liste.',
@@ -73,7 +73,7 @@ window.Terminal = (function () {
         },
         en: {
             whoami: '<span class="hl">Aness Khenichil</span> · IT apprentice at QSRP',
-            skills: ['▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ Microsoft 365 · Intune · Teams Rooms', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · user support'],
+            skills: ['▸ Microsoft 365 · Entra ID · Intune', '▸ Exchange Online · Azure · Teams Rooms', '▸ Proxmox VE · pfSense · Zabbix', '▸ Windows Server · Active Directory · GPO', '▸ DMZ · HTTPS · Fail2Ban · UFW', '▸ GLPI · user support'],
             tip: '<span class="dim"># Type</span> <span class="cy">help</span> <span class="dim">to explore the portfolio from this terminal.</span>',
             helpTitle: 'Available commands:',
             help: [
@@ -86,7 +86,7 @@ window.Terminal = (function () {
                 ['lang fr', 'passer en français'], ['theme', 'light or dark theme'], ['animations', 'pause or play animations'], ['clear', 'clear the terminal']
             ],
             helpMore: 'And a few more to discover: status, ls, cat, history, neofetch, matrix… (Ctrl+K to search everything)',
-            profil: ['BTS SIO student (infrastructure, systems & networks) at ESUP Paris (2025 – 2027).', 'IT apprentice at QSRP since August 2026.', 'Goal: systems and network administrator.'],
+            profil: ['BTS SIO student (infrastructure, systems & networks) at ESUP Paris (2025 – 2027).', 'IT apprentice at QSRP since August 2026.', 'Goal: Microsoft 365 systems and cloud administrator (identities and devices with Entra ID and Intune, securing hybrid and cloud environments).'],
             seeSection: 'go to section',
             realHint: 'Type <span class="cy">sheet 1</span> to <span class="cy">sheet %n</span> to open one.',
             ficheUsage: 'Usage: sheet <number> (1 to %n). Type projects for the list.',

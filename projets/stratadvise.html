@@ -25,7 +25,7 @@
 </head>
 <body>
 <nav aria-label="Portfolio">
-<a class="back-link" href="../index.html#realisations">&larr; <span data-l="fr">Retour au portfolio</span><span data-l="en">Back to portfolio</span></a>
+<a class="back-link" href="../index.html#realisations">&larr; <span data-l="fr">Retour au portfolio</span><span class="l-sep"> / </span><span data-l="en">Back to portfolio</span></a>
 <button class="lang-toggle" type="button"><span class="sr-only lang-sr">Switch to English: </span><span data-v="fr">FR</span><span data-v="en">EN</span></button>
 </nav>
 <footer class="footer-bar">Aness Khenichil · BTS SIO SISR · StratAdvise</footer>
@@ -34,26 +34,26 @@
 <div class="slides">
 
     <section class="cover">
-        <span class="kicker"><span data-l="fr">Projet de formation · Cisco Packet Tracer</span><span data-l="en">Training project · Cisco Packet Tracer</span></span>
+        <span class="kicker"><span data-l="fr">Projet de formation · Cisco Packet Tracer</span><span class="l-sep"> / </span><span data-l="en">Training project · Cisco Packet Tracer</span></span>
         <h1>Strat<span>Advise</span></h1>
-        <p class="muted" style="font-size:.75em"><span data-l="fr">Infrastructure réseau segmentée pour un cabinet de conseil</span><span data-l="en">Segmented network infrastructure for a consulting firm</span></p>
-        <div class="chips"><span>VLAN</span><span data-l="fr">Routage inter-VLAN</span><span data-l="en">Inter-VLAN routing</span><span>802.1Q</span><span>DHCP</span><span>Wi-Fi</span><span>Packet Tracer</span></div>
-        <p class="meta">Aness Khenichil · <span data-l="fr">BTS SIO option SISR</span><span data-l="en">BTS SIO, SISR option</span> · ESUP Paris</p>
+        <p class="muted" style="font-size:.75em"><span data-l="fr">Infrastructure réseau segmentée pour un cabinet de conseil</span><span class="l-sep"> / </span><span data-l="en">Segmented network infrastructure for a consulting firm</span></p>
+        <div class="chips"><span>VLAN</span><span data-l="fr">Routage inter-VLAN</span><span class="l-sep"> / </span><span data-l="en">Inter-VLAN routing</span><span>802.1Q</span><span>DHCP</span><span>Wi-Fi</span><span>Packet Tracer</span></div>
+        <p class="meta">Aness Khenichil · <span data-l="fr">BTS SIO option SISR</span><span class="l-sep"> / </span><span data-l="en">BTS SIO, SISR option</span> · ESUP Paris</p>
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Contexte</span><span data-l="en">Context</span></span>
-        <h2><span data-l="fr">Besoin et objectifs</span><span data-l="en">Needs and goals</span></h2>
+        <span class="kicker"><span data-l="fr">Contexte</span><span class="l-sep"> / </span><span data-l="en">Context</span></span>
+        <h2><span data-l="fr">Besoin et objectifs</span><span class="l-sep"> / </span><span data-l="en">Needs and goals</span></h2>
         <div class="cols even">
             <div class="panel">
-                <span class="tag"><span data-l="fr">Contexte</span><span data-l="en">Context</span></span>
+                <span class="tag"><span data-l="fr">Contexte</span><span class="l-sep"> / </span><span data-l="en">Context</span></span>
                 <p data-l="fr">Le cabinet fictif <strong>StratAdvise</strong> accueille des visiteurs et emploie du personnel sur le même site.</p>
                 <p data-l="en">The fictional firm <strong>StratAdvise</strong> welcomes visitors and employs staff on the same site.</p>
                 <p data-l="fr">Les deux populations ne doivent pas partager le même réseau.</p>
                 <p data-l="en">The two groups must not share the same network.</p>
             </div>
             <div class="panel">
-                <span class="tag orange"><span data-l="fr">Objectifs</span><span data-l="en">Goals</span></span>
+                <span class="tag orange"><span data-l="fr">Objectifs</span><span class="l-sep"> / </span><span data-l="en">Goals</span></span>
                 <ul data-l="fr">
                     <li>Séparer le réseau en deux VLAN : <strong>Accueil</strong> et <strong>Gestion</strong></li>
                     <li>Permettre la communication entre VLAN par le routeur</li>
@@ -72,7 +72,7 @@
 
     <section>
         <span class="kicker">Architecture</span>
-        <h2><span data-l="fr">Topologie</span><span data-l="en">Topology</span></h2>
+        <h2><span data-l="fr">Topologie</span><span class="l-sep"> / </span><span data-l="en">Topology</span></h2>
         <div class="cols">
             <img class="shot" src="../images/stratadvise/01-topologie.png" alt="Topologie Packet Tracer / Packet Tracer topology">
             <div class="panel">
@@ -95,13 +95,13 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Conception</span><span data-l="en">Design</span></span>
-        <h2><span data-l="fr">Plan d'adressage</span><span data-l="en">Addressing plan</span></h2>
+        <span class="kicker"><span data-l="fr">Conception</span><span class="l-sep"> / </span><span data-l="en">Design</span></span>
+        <h2><span data-l="fr">Plan d'adressage</span><span class="l-sep"> / </span><span data-l="en">Addressing plan</span></h2>
         <table class="data">
-            <thead><tr><th>VLAN</th><th><span data-l="fr">Réseau</span><span data-l="en">Network</span></th><th><span data-l="fr">Passerelle (routeur)</span><span data-l="en">Gateway (router)</span></th><th><span data-l="fr">Ports du commutateur</span><span data-l="en">Switch ports</span></th><th><span data-l="fr">Postes</span><span data-l="en">Workstations</span></th></tr></thead>
+            <thead><tr><th>VLAN</th><th><span data-l="fr">Réseau</span><span class="l-sep"> / </span><span data-l="en">Network</span></th><th><span data-l="fr">Passerelle (routeur)</span><span class="l-sep"> / </span><span data-l="en">Gateway (router)</span></th><th><span data-l="fr">Ports du commutateur</span><span class="l-sep"> / </span><span data-l="en">Switch ports</span></th><th><span data-l="fr">Postes</span><span class="l-sep"> / </span><span data-l="en">Workstations</span></th></tr></thead>
             <tbody>
-                <tr><td><strong>10 · <span data-l="fr">Accueil</span><span data-l="en">Reception</span></strong></td><td><code>192.168.10.0/24</code></td><td><code>192.168.10.1</code> · Fa1/0.10</td><td>Fa1/1, Fa2/1, Fa3/1, Fa5/1</td><td>PC1 <code>.2</code> · PC2 <code>.6</code> (Wi-Fi) · PC5 <code>.5</code> (Wi-Fi)</td></tr>
-                <tr><td><strong>20 · <span data-l="fr">Gestion</span><span data-l="en">Management</span></strong></td><td><code>192.168.20.0/24</code></td><td><code>192.168.20.1</code> · Fa1/0.20</td><td>Fa4/1, Fa6/1</td><td>PC4 <code>.2</code> · PC6 <code>.3</code></td></tr>
+                <tr><td><strong>10 · <span data-l="fr">Accueil</span><span class="l-sep"> / </span><span data-l="en">Reception</span></strong></td><td><code>192.168.10.0/24</code></td><td><code>192.168.10.1</code> · Fa1/0.10</td><td>Fa1/1, Fa2/1, Fa3/1, Fa5/1</td><td>PC1 <code>.2</code> · PC2 <code>.6</code> (Wi-Fi) · PC5 <code>.5</code> (Wi-Fi)</td></tr>
+                <tr><td><strong>20 · <span data-l="fr">Gestion</span><span class="l-sep"> / </span><span data-l="en">Management</span></strong></td><td><code>192.168.20.0/24</code></td><td><code>192.168.20.1</code> · Fa1/0.20</td><td>Fa4/1, Fa6/1</td><td>PC4 <code>.2</code> · PC6 <code>.3</code></td></tr>
             </tbody>
         </table>
         <p class="muted" style="font-size:.55em; margin-top:1em" data-l="fr">Masque <code>255.255.255.0</code> pour les deux réseaux. Les valeurs sont relevées sur les captures des équipements.</p>
@@ -109,8 +109,8 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Étape 1</span><span data-l="en">Step 1</span></span>
-        <h2><span data-l="fr">Création des VLAN</span><span data-l="en">Creating the VLANs</span></h2>
+        <span class="kicker"><span data-l="fr">Étape 1</span><span class="l-sep"> / </span><span data-l="en">Step 1</span></span>
+        <h2><span data-l="fr">Création des VLAN</span><span class="l-sep"> / </span><span data-l="en">Creating the VLANs</span></h2>
         <div class="cols">
             <img class="shot" src="../images/stratadvise/02-show-vlan-brief.png" alt="show vlan brief">
             <div class="panel">
@@ -129,8 +129,8 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Étape 2</span><span data-l="en">Step 2</span></span>
-        <h2><span data-l="fr">Routage inter-VLAN</span><span data-l="en">Inter-VLAN routing</span></h2>
+        <span class="kicker"><span data-l="fr">Étape 2</span><span class="l-sep"> / </span><span data-l="en">Step 2</span></span>
+        <h2><span data-l="fr">Routage inter-VLAN</span><span class="l-sep"> / </span><span data-l="en">Inter-VLAN routing</span></h2>
         <div class="cols reverse">
             <div class="panel">
                 <span class="tag">Router-on-a-stick</span>
@@ -152,8 +152,8 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Étape 3</span><span data-l="en">Step 3</span></span>
-        <h2><span data-l="fr">Adressage des postes</span><span data-l="en">Workstation addressing</span></h2>
+        <span class="kicker"><span data-l="fr">Étape 3</span><span class="l-sep"> / </span><span data-l="en">Step 3</span></span>
+        <h2><span data-l="fr">Adressage des postes</span><span class="l-sep"> / </span><span data-l="en">Workstation addressing</span></h2>
         <div class="shots three">
             <figure><img class="shot" src="../images/stratadvise/04-pc1-vlan10.png" alt="ipconfig PC1"><figcaption>PC1 · VLAN 10 · 192.168.10.2</figcaption></figure>
             <figure><img class="shot" src="../images/stratadvise/05-pc2-vlan10-wifi.png" alt="ipconfig PC2"><figcaption>PC2 · VLAN 10 Wi-Fi · 192.168.10.6</figcaption></figure>
@@ -168,21 +168,21 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Recette</span><span data-l="en">Acceptance testing</span></span>
-        <h2><span data-l="fr">Tests de connectivité</span><span data-l="en">Connectivity tests</span></h2>
+        <span class="kicker"><span data-l="fr">Recette</span><span class="l-sep"> / </span><span data-l="en">Acceptance testing</span></span>
+        <h2><span data-l="fr">Tests de connectivité</span><span class="l-sep"> / </span><span data-l="en">Connectivity tests</span></h2>
         <div class="cols" style="grid-template-columns:1fr 1.1fr">
             <div class="shots" style="grid-template-columns:1fr 1fr">
-                <figure><img class="shot" src="../images/stratadvise/09-ping-pc1.png" alt="ping PC1"><figcaption><span data-l="fr">Depuis PC1 (VLAN 10)</span><span data-l="en">From PC1 (VLAN 10)</span></figcaption></figure>
-                <figure><img class="shot" src="../images/stratadvise/10-ping-pc4.png" alt="ping PC4"><figcaption><span data-l="fr">Depuis PC4 (VLAN 20)</span><span data-l="en">From PC4 (VLAN 20)</span></figcaption></figure>
+                <figure><img class="shot" src="../images/stratadvise/09-ping-pc1.png" alt="ping PC1"><figcaption><span data-l="fr">Depuis PC1 (VLAN 10)</span><span class="l-sep"> / </span><span data-l="en">From PC1 (VLAN 10)</span></figcaption></figure>
+                <figure><img class="shot" src="../images/stratadvise/10-ping-pc4.png" alt="ping PC4"><figcaption><span data-l="fr">Depuis PC4 (VLAN 20)</span><span class="l-sep"> / </span><span data-l="en">From PC4 (VLAN 20)</span></figcaption></figure>
             </div>
             <div>
                 <table class="data">
-                    <thead><tr><th>Test</th><th><span data-l="fr">Depuis</span><span data-l="en">From</span></th><th><span data-l="fr">Vers</span><span data-l="en">To</span></th><th><span data-l="fr">Résultat</span><span data-l="en">Result</span></th></tr></thead>
+                    <thead><tr><th>Test</th><th><span data-l="fr">Depuis</span><span class="l-sep"> / </span><span data-l="en">From</span></th><th><span data-l="fr">Vers</span><span class="l-sep"> / </span><span data-l="en">To</span></th><th><span data-l="fr">Résultat</span><span class="l-sep"> / </span><span data-l="en">Result</span></th></tr></thead>
                     <tbody>
-                        <tr><td><span data-l="fr">Passerelle</span><span data-l="en">Gateway</span></td><td>PC1</td><td>192.168.10.1</td><td class="ok">4/4</td></tr>
-                        <tr><td><span data-l="fr">Même VLAN (Wi-Fi)</span><span data-l="en">Same VLAN (Wi-Fi)</span></td><td>PC1</td><td>PC2 · 192.168.10.6</td><td class="ok">4/4</td></tr>
+                        <tr><td><span data-l="fr">Passerelle</span><span class="l-sep"> / </span><span data-l="en">Gateway</span></td><td>PC1</td><td>192.168.10.1</td><td class="ok">4/4</td></tr>
+                        <tr><td><span data-l="fr">Même VLAN (Wi-Fi)</span><span class="l-sep"> / </span><span data-l="en">Same VLAN (Wi-Fi)</span></td><td>PC1</td><td>PC2 · 192.168.10.6</td><td class="ok">4/4</td></tr>
                         <tr><td>Inter-VLAN</td><td>PC1</td><td>PC4 · 192.168.20.2</td><td class="ok">3/4*</td></tr>
-                        <tr><td><span data-l="fr">Passerelle</span><span data-l="en">Gateway</span></td><td>PC4</td><td>192.168.20.1</td><td class="ok">4/4</td></tr>
+                        <tr><td><span data-l="fr">Passerelle</span><span class="l-sep"> / </span><span data-l="en">Gateway</span></td><td>PC4</td><td>192.168.20.1</td><td class="ok">4/4</td></tr>
                         <tr><td>Inter-VLAN</td><td>PC4</td><td>PC1 · 192.168.10.2</td><td class="ok">4/4</td></tr>
                     </tbody>
                 </table>
@@ -193,11 +193,11 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Bilan</span><span data-l="en">Review</span></span>
-        <h2><span data-l="fr">Résultat et pistes d'amélioration</span><span data-l="en">Results and next steps</span></h2>
+        <span class="kicker"><span data-l="fr">Bilan</span><span class="l-sep"> / </span><span data-l="en">Review</span></span>
+        <h2><span data-l="fr">Résultat et pistes d'amélioration</span><span class="l-sep"> / </span><span data-l="en">Results and next steps</span></h2>
         <div class="cols even">
             <div class="panel">
-                <span class="tag"><span data-l="fr">Ce qui fonctionne</span><span data-l="en">What works</span></span>
+                <span class="tag"><span data-l="fr">Ce qui fonctionne</span><span class="l-sep"> / </span><span data-l="en">What works</span></span>
                 <ul data-l="fr">
                     <li>Deux VLAN séparés au niveau du commutateur</li>
                     <li>Routage entre VLAN opérationnel</li>
@@ -212,7 +212,7 @@
                 </ul>
             </div>
             <div class="panel">
-                <span class="tag orange"><span data-l="fr">Pour aller plus loin</span><span data-l="en">Next steps</span></span>
+                <span class="tag orange"><span data-l="fr">Pour aller plus loin</span><span class="l-sep"> / </span><span data-l="en">Next steps</span></span>
                 <ul data-l="fr">
                     <li>Ajouter une <strong>ACL</strong> sur le routeur : aujourd'hui le VLAN Accueil peut joindre le VLAN Gestion</li>
                     <li>Sécuriser le Wi-Fi en <strong>WPA2/WPA3</strong></li>
@@ -228,11 +228,11 @@
     </section>
 
     <section>
-        <span class="kicker"><span data-l="fr">Référentiel BTS SIO · Bloc 1</span><span data-l="en">BTS SIO curriculum · Block 1</span></span>
-        <h2><span data-l="fr">Compétences mobilisées</span><span data-l="en">Skills used</span></h2>
+        <span class="kicker"><span data-l="fr">Référentiel BTS SIO · Bloc 1</span><span class="l-sep"> / </span><span data-l="en">BTS SIO curriculum · Block 1</span></span>
+        <h2><span data-l="fr">Compétences mobilisées</span><span class="l-sep"> / </span><span data-l="en">Skills used</span></h2>
         <div class="cols even">
             <div class="panel">
-                <span class="tag"><span data-l="fr">C5 · Mettre à disposition un service</span><span data-l="en">C5 · Deliver an IT service</span></span>
+                <span class="tag"><span data-l="fr">C5 · Mettre à disposition un service</span><span class="l-sep"> / </span><span data-l="en">C5 · Deliver an IT service</span></span>
                 <ul data-l="fr">
                     <li>Déployer un service : réseau segmenté et routage inter-VLAN</li>
                     <li>Réaliser les tests d'intégration et d'acceptation d'un service : plan de tests de connectivité</li>
@@ -243,7 +243,7 @@
                 </ul>
             </div>
             <div class="panel">
-                <span class="tag"><span data-l="fr">Compétences techniques</span><span data-l="en">Technical skills</span></span>
+                <span class="tag"><span data-l="fr">Compétences techniques</span><span class="l-sep"> / </span><span data-l="en">Technical skills</span></span>
                 <ul data-l="fr">
                     <li>Configuration Cisco IOS : VLAN, sous-interfaces 802.1Q</li>
                     <li>Plan d'adressage IPv4</li>

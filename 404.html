@@ -28,6 +28,7 @@
     </script>
     <style>
         html[data-lang="fr"] [data-l="en"], html[data-lang="en"] [data-l="fr"] { display: none; }
+        .l-sep { display: none !important; }
         body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; background: #07080a; color: #e8edf3; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
         .term { width: min(620px, 100%); border-radius: 16px; border: 1px solid rgba(255, 255, 255, .12); background: #0b0d11; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); overflow: hidden; }
         .bar { display: flex; gap: 7px; padding: 12px 16px; border-bottom: 1px solid rgba(255, 255, 255, .08); }
@@ -48,14 +49,14 @@
 </head>
 <body>
     <main class="term">
-        <h1 class="sr-only"><span data-l="fr">Page introuvable</span><span data-l="en">Page not found</span></h1>
+        <h1 class="sr-only"><span data-l="fr">Page introuvable</span><span class="l-sep"> / </span><span data-l="en">Page not found</span></h1>
         <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
         <pre><span class="ps">aness@portfolio:~$</span> cd <span id="path">/page</span>
-<span class="err" data-l="fr">bash: cd: aucun fichier ou dossier de ce type</span><span class="err" data-l="en">bash: cd: no such file or directory</span>
-<span class="big">404</span><span data-l="fr">Cette page n'existe pas ou a été déplacée.</span><span data-l="en">This page doesn't exist or has moved.</span></pre>
+<span class="err" data-l="fr">bash: cd: aucun fichier ou dossier de ce type</span><span class="l-sep"> / </span><span class="err" data-l="en">bash: cd: no such file or directory</span>
+<span class="big">404</span><span data-l="fr">Cette page n'existe pas ou a été déplacée.</span><span class="l-sep"> / </span><span data-l="en">This page doesn't exist or has moved.</span></pre>
         <div class="actions">
-            <a class="primary" href="/"><span data-l="fr">Retour au portfolio</span><span data-l="en">Back to portfolio</span></a>
-            <a class="ghost" href="/#realisations"><span data-l="fr">Voir les réalisations</span><span data-l="en">See achievements</span></a>
+            <a class="primary" href="/"><span data-l="fr">Retour au portfolio</span><span class="l-sep"> / </span><span data-l="en">Back to portfolio</span></a>
+            <a class="ghost" href="/#realisations"><span data-l="fr">Voir les réalisations</span><span class="l-sep"> / </span><span data-l="en">See achievements</span></a>
         </div>
     </main>
     <script>document.getElementById('path').textContent = location.pathname.slice(0, 60);</script>
