@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:54+00:00",
+ "updated": "2026-12-12T20:41+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,38 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "date": "2026-12-12T17:50:56+00:00",
+   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "date": "2026-12-12T15:16:54+00:00",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "date": "2026-12-12T14:10:19+00:00",
+   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Agence de communication piratée, journalistes ciblés",
+   "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+   "date": "2026-12-12T09:50:51+00:00",
+   "summary": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -98,14 +130,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "date": "2026-12-11T15:01:11+00:00",
-   "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
    "link": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
@@ -138,14 +162,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "date": "2026-12-11T10:58:58+00:00",
-   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Acronis joue la carte des régions",
    "link": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
@@ -167,14 +183,6 @@
    "link": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
    "date": "2026-12-11T10:06:00+00:00",
    "summary": "Zorin OS 18.2 est disponible avec Wine 11, plus de 430 applications Windows reconnues, de nouvelles polices et le noyau Linux 7. Voici ce qu'il faut retenir. Le post Zorin OS 18.2 : Wine 11, polices compatibles Office,…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "date": "2026-12-11T09:34:17+00:00",
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
    "theme": false
   },
   {
@@ -351,14 +359,6 @@
    "link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
    "date": "2026-12-08T09:00:10+00:00",
    "summary": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles. Cet article NRG Energy divulgue un vol de données clients est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "LG Energy Solution relance ses usines après une attaque",
-   "link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-   "date": "2026-12-08T08:37:35+00:00",
-   "summary": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur…",
    "theme": false
   }
  ]
