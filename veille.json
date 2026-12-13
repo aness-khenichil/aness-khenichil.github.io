@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:41+00:00",
+ "updated": "2026-12-13T19:53+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "date": "2026-12-13T15:26:13+00:00",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+   "link": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "date": "2026-12-13T07:32:24+00:00",
+   "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "EVE Online data breach exposes players' real-world identities",
@@ -71,14 +87,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
    "date": "2026-12-11T17:48:35+00:00",
    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "date": "2026-12-11T17:30:58+00:00",
-   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a…",
    "theme": false
   },
   {
@@ -226,14 +234,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "date": "2026-12-10T23:15:51+00:00",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in…",
-   "theme": true
-  },
-  {
    "source": "IT-Connect",
    "title": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
    "link": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
@@ -351,14 +351,6 @@
    "link": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
    "date": "2026-12-08T09:15:09+00:00",
    "summary": "Une faille exploitée dans Azure API Management a exposé des identifiants. Cet article Des identifiants Azure API Management dérobés est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "NRG Energy divulgue un vol de données clients",
-   "link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
-   "date": "2026-12-08T09:00:10+00:00",
-   "summary": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles. Cet article NRG Energy divulgue un vol de données clients est apparu en premier sur ZATAZ.COM .",
    "theme": false
   }
  ]
