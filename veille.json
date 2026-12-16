@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:56+00:00",
+ "updated": "2026-12-16T23:25+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,94 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "date": "2026-12-16T22:32:21+00:00",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "date": "2026-12-16T21:37:40+00:00",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "date": "2026-12-16T20:46:03+00:00",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "date": "2026-12-16T20:42:34+00:00",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "date": "2026-12-16T19:04:36+00:00",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "date": "2026-12-16T18:15:05+00:00",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+   "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+   "date": "2026-12-16T17:49:00+00:00",
+   "summary": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF a…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+   "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+   "date": "2026-12-16T16:57:00+00:00",
+   "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-il…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "date": "2026-12-16T16:46:07+00:00",
+   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+   "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+   "date": "2026-12-16T16:24:13+00:00",
+   "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour…",
+   "theme": true
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
+   "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
+   "date": "2026-12-16T16:00:00+00:00",
+   "summary": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix. Le post Bon plan Noël 2026 : jusqu’à 60 € de remise sur les…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -26,19 +114,27 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "date": "2026-12-16T15:00:10+00:00",
-   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability…",
+   "source": "LeMagIT",
+   "title": "Data Marketplace: Huwise organise la cohabitation des humains et des agents IA",
+   "link": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
+   "date": "2026-12-16T13:29:00+00:00",
+   "summary": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "date": "2026-12-16T13:01:09+00:00",
-   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials.…",
+   "source": "LeMagIT",
+   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+   "link": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+   "date": "2026-12-16T12:28:00+00:00",
+   "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Agents IA, comment les déployer sans casser son entreprise",
+   "link": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
+   "date": "2026-12-16T12:27:00+00:00",
+   "summary": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises doivent d’abord repenser leurs modes de prises de…",
    "theme": false
   },
   {
@@ -47,14 +143,6 @@
    "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
    "date": "2026-12-16T11:12:00+00:00",
    "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "date": "2026-12-16T10:54:04+00:00",
-   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
    "theme": false
   },
   {
@@ -67,27 +155,11 @@
   },
   {
    "source": "BleepingComputer",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "date": "2026-12-16T09:34:00+00:00",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
    "date": "2026-12-16T08:29:14+00:00",
    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
    "theme": true
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "date": "2026-12-16T07:19:18+00:00",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-   "theme": false
   },
   {
    "source": "LeMagIT",
@@ -114,51 +186,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-   "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-   "date": "2026-12-16T05:53:40+00:00",
-   "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
-   "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
-   "date": "2026-12-16T05:00:00+00:00",
-   "summary": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC. Le post Alimentation d’un PC : pourquoi le nombre de watts ne suffit…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
    "link": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
    "date": "2026-12-16T03:42:00+00:00",
    "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "date": "2026-12-15T20:53:52+00:00",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "date": "2026-12-15T20:00:03+00:00",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
-   "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
-   "date": "2026-12-15T16:00:00+00:00",
-   "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec…",
    "theme": false
   },
   {
@@ -218,14 +250,6 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
-   "link": "https://www.lemagit.fr/actualites/366655885/GPT-63-Astra-OpenAI-doit-a-nouveau-faire-ses-preuves",
-   "date": "2026-12-15T06:51:00+00:00",
-   "summary": "Moins populaire qu’Anthropic auprès des développeurs et des entreprises, OpenAI tente de se différencier par une meilleure gestion des coûts. Or, la montée en régime de Google l’oblige à gommer des défauts persistants…",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
    "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
@@ -242,14 +266,6 @@
    "theme": true
   },
   {
-   "source": "IT-Connect",
-   "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
-   "link": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
-   "date": "2026-12-14T17:00:00+00:00",
-   "summary": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post Proxmox VE : créer un modèle Windows Server 2025 avec…",
-   "theme": true
-  },
-  {
    "source": "Zataz",
    "title": "Main Square d’Arras, gare aux arnaques",
    "link": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
@@ -263,22 +279,6 @@
    "link": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
    "date": "2026-12-14T13:18:49+00:00",
    "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Gemini se connecte à Salesforce, Slack et Tableau",
-   "link": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau",
-   "date": "2026-12-14T12:50:00+00:00",
-   "summary": "Salesforce et Google Cloud se rapprochent encore. Avec Geminiforce, l’agent Gemini de Google accède au CRM de Salesforce, à Slack et à Tableau en respectant les droits des utilisateurs.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "La flotte d’agents IA de CMA CGM",
-   "link": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM",
-   "date": "2026-12-14T11:46:00+00:00",
-   "summary": "Chez CMA CGM, 100 000 licences d’IA générative n’ont été qu’un début. Plus de 60 agents s’attaquent désormais à la mainlevée des conteneurs, là où la moindre erreur engage l’argent du groupe. Pour aller vite sans perdre…",
    "theme": false
   },
   {
