@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:05+00:00",
+ "updated": "2026-12-16T15:56+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,134 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "date": "2026-12-16T15:28:51+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+   "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+   "date": "2026-12-16T15:17:26+00:00",
+   "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "date": "2026-12-16T15:00:10+00:00",
+   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "date": "2026-12-16T13:01:09+00:00",
+   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials.…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+   "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+   "date": "2026-12-16T11:12:00+00:00",
+   "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "date": "2026-12-16T10:54:04+00:00",
+   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
+   "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
+   "date": "2026-12-16T10:35:02+00:00",
+   "summary": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon. Le post Le top du mini-PC chez VZMORE : les offres de Noël…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "date": "2026-12-16T09:34:00+00:00",
+   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "date": "2026-12-16T08:29:14+00:00",
+   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "theme": true
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "date": "2026-12-16T07:19:18+00:00",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "IA : la communauté fait ses adieux à TensorFlow",
+   "link": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
+   "date": "2026-12-16T07:11:00+00:00",
+   "summary": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
+   "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
+   "date": "2026-12-16T06:58:00+00:00",
+   "summary": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
+   "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
+   "date": "2026-12-16T06:29:00+00:00",
+   "summary": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés. Le post Lyria 4 : Google veut faire de son IA un vrai producteur…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+   "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+   "date": "2026-12-16T05:53:40+00:00",
+   "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
+   "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
+   "date": "2026-12-16T05:00:00+00:00",
+   "summary": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC. Le post Alimentation d’un PC : pourquoi le nombre de watts ne suffit…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+   "link": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+   "date": "2026-12-16T03:42:00+00:00",
+   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -26,35 +154,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "date": "2026-12-15T16:18:25+00:00",
-   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "date": "2026-12-15T16:00:30+00:00",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
    "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
    "date": "2026-12-15T16:00:00+00:00",
    "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "date": "2026-12-15T15:01:11+00:00",
-   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how…",
    "theme": false
   },
   {
@@ -66,19 +170,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
-   "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
-   "date": "2026-12-15T13:55:00+00:00",
-   "summary": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Artex : quand l’intrusion devient une chaîne d’assemblage",
    "link": "https://www.lemagit.fr/actualites/366655823/Artex-quand-lintrusion-devient-une-chaine-dassemblage",
    "date": "2026-12-15T13:16:00+00:00",
-   "summary": "Plusieurs rapports décrivent moins une nouvelle arme qu'un changement de cadence. Les attaques menées par Artex restent techniquement familières, mais s'exécutent vite. Quoi qu'avec des... pauses.",
+   "summary": "Plusieurs rapports décrivent moins une nouvelle arme qu’un changement de cadence. Les attaques menées par Artex restent techniquement familières, mais s’exécutent vite. Quoiqu’avec des… pauses.",
    "theme": false
   },
   {
@@ -90,28 +186,12 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
-   "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
-   "date": "2026-12-15T12:50:52+00:00",
-   "summary": "Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur. Le post Microsoft Teams : Rusty Teams, le client open source qui tourne même sous…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "NemesIIS : après les rançongiciels, place au ver",
    "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
    "date": "2026-12-15T12:26:00+00:00",
-   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d'elle, avec notamment non pas un mais deux ransomware déployés dans le sillage de son exploitation, ainsi qu'un ver.",
+   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
    "theme": true
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "date": "2026-12-15T11:14:19+00:00",
-   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "theme": false
   },
   {
    "source": "Zataz",
@@ -130,27 +210,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "date": "2026-12-15T09:54:27+00:00",
-   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
    "link": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
    "date": "2026-12-15T09:41:00+00:00",
    "summary": "L’hyperscaler d’Amazon doit s’efforcer de maintenir l’écart avec ses deux concurrents qui progressent plus vite que lui grâce à l’IA. Lors de sa conférence annuelle, il a donc présenté de nouveaux produits dont le…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "date": "2026-12-15T08:55:30+00:00",
-   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
    "theme": false
   },
   {
@@ -170,22 +234,6 @@
    "theme": true
   },
   {
-   "source": "IT-Connect",
-   "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
-   "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
-   "date": "2026-12-15T06:00:48+00:00",
-   "summary": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-   "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
-   "date": "2026-12-14T18:13:32+00:00",
-   "summary": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
    "link": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
@@ -195,42 +243,10 @@
   },
   {
    "source": "IT-Connect",
-   "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
-   "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
-   "date": "2026-12-14T17:18:08+00:00",
-   "summary": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer des…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
    "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
    "link": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
    "date": "2026-12-14T17:00:00+00:00",
    "summary": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post Proxmox VE : créer un modèle Windows Server 2025 avec…",
-   "theme": true
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "date": "2026-12-14T16:36:17+00:00",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of…",
-   "theme": true
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "date": "2026-12-14T15:01:11+00:00",
-   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention,…",
-   "theme": true
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026",
-   "link": "https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/",
-   "date": "2026-12-14T14:49:27+00:00",
-   "summary": "NemesIIS, zero-day IIS, PowerShell durci : voici les mises à jour de décembre 2026 à installer sur Windows Server, sans oublier celle de .NET Framework. Le post Windows Server : voici les nouveautés et changements des…",
    "theme": true
   },
   {
@@ -275,14 +291,6 @@
   },
   {
    "source": "LeMagIT",
-   "title": "De ClickFix à Rhysida : une litanie d’occasions manquées",
-   "link": "https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees",
-   "date": "2026-12-14T10:59:00+00:00",
-   "summary": "Un scientifique cherche le menu du déjeuner ; 36 jours plus tard, environ 3 To avaient quitté le SI et Rhysida était en cours de déploiement. Zéro faille inédite dans ce cas : des identifiants valides, des outils…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
    "title": "Ransomware : Akira frappé par une opération judiciaire internationale",
    "link": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale",
    "date": "2026-12-14T10:25:00+00:00",
@@ -290,35 +298,11 @@
    "theme": true
   },
   {
-   "source": "IT-Connect",
-   "title": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
-   "link": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/",
-   "date": "2026-12-14T10:23:45+00:00",
-   "summary": "Le 13 décembre 2026, une panne d'Azure Storage liée à l'agent RDAgent a perturbé VM, bases SQL et Key Vault pendant plus de 11 heures. Voici ce que l'on sait. Le post Panne Azure : une panne de 11 heures à cause d’un…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
    "link": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
    "date": "2026-12-14T09:27:11+00:00",
    "summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Stockage de sauvegardes : Cubixion, un nouveau Wasabi européen",
-   "link": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen",
-   "date": "2026-12-14T08:53:00+00:00",
-   "summary": "La startup belge propose un stockage S3 en cloud dédié aux sauvegardes, à moins de 6 € par To et par mois, sans facturer les téléchargements et depuis des équipements Huawei qu’elle possède. Elle se veut un concurrent…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
-   "link": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
-   "date": "2026-12-14T08:51:50+00:00",
-   "summary": "WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir. Le post WSL 3.1 : Azure Linux 4, redémarrage des conteneurs,…",
    "theme": false
   },
   {
@@ -387,10 +371,10 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-   "date": "2026-12-09T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
+   "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+   "date": "2026-12-10T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
    "theme": false
   }
  ]
