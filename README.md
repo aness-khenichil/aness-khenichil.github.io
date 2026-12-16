@@ -11,6 +11,10 @@ Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais 
 - **Terminal** : `help`, `ipconfig`, `ping 192.168.10.10`, `scenario 2`, `status`, `matrix`… Les résultats affichés sont ceux relevés pendant les tests, jamais inventés.
 - **Statut en direct** : date de la dernière modification du site (API GitHub) et de la dernière mise à jour de la veille, en bas de page.
 - **Écran de démarrage** (une fois par session, passable d'une touche), thème clair ou sombre, animations que le visiteur peut mettre en pause, version imprimable.
+- **Hors ligne et installable** : un service worker garde une copie du site. Le bouton « Enregistrer le portfolio pour le consulter hors ligne » (bas de page, ou recherche Ctrl+K) télécharge tout, projets, captures et PDF compris : le portfolio s'ouvre ensuite sans connexion, par exemple le jour de l'oral. Le site peut aussi être installé comme une application.
+- **Aucune ressource externe** : polices, icônes et moteur des présentations sont hébergés sur le site. Rien n'est chargé depuis Google ou un CDN, donc aucune adresse IP de visiteur ne leur est transmise.
+- **Sécurité** : politique de sécurité du contenu (CSP) stricte sur chaque page (seuls les scripts du site peuvent s'exécuter) et Referrer-Policy.
+- **Mesures** : Lighthouse 100 / 100 / 100 / 100 sur ordinateur (performance, accessibilité, bonnes pratiques, référencement), 0 violation axe-core, HTML valide.
 
 ## Contenu du dépôt
 
@@ -23,7 +27,11 @@ Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais 
 | `assets/js/lab.js` | Carte interactive du lab E6 : machines, preuves et scénarios de test |
 | `assets/js/fx.js` | Écran de démarrage, recherche Ctrl+K, statut en direct, mode Matrix et effets visuels |
 | `assets/css/style.css` | Style du site (thème sombre et clair) |
-| `projets/` | Présentations des projets (salle de formation, plateforme d'examen, Active Directory, StratAdvise), en français et en anglais |
+| `assets/css/fonts.css`, `assets/fonts/` | Polices Inter, Syncopate et JetBrains Mono hébergées sur le site (licences dans le dossier) |
+| `assets/css/icons.css` | Icônes Font Awesome utilisées par le site, générées par `scripts/icons.py` |
+| `assets/js/boot.js` | Langue, thème et écran de démarrage appliqués avant l'affichage |
+| `sw.js`, `manifest.webmanifest` | Mode hors ligne (service worker) et application installable |
+| `projets/` | Présentations des projets (salle de formation, plateforme d'examen, Active Directory, StratAdvise), en français et en anglais ; `projets/vendor/reveal/` contient reveal.js 4.3.1 |
 | `documents/` | CV (français et anglais), tableau de synthèse E5, dossiers des projets E6, certificats Cisco |
 | `images/` | Captures des projets, certificats, icône et image de partage |
 | `veille.json` | Articles du fil de veille, mis à jour automatiquement |
@@ -32,6 +40,8 @@ Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais 
 | `scripts/build_pdf.js` | Génère les deux CV en PDF à partir de `documents/cv.html` et `documents/cv-en.html` |
 | `scripts/qr.py` | Place dans les CV le QR code qui mène au portfolio |
 | `scripts/domaine.py` | Change l'adresse du site partout en une seule commande |
+| `scripts/icons.py` | Régénère `assets/css/icons.css` avec les icônes utilisées |
+| `scripts/offline.py` | Met à jour la liste des fichiers gardés pour le mode hors ligne (`sw.js`) |
 
 ## Modifier le contenu
 
@@ -55,11 +65,30 @@ python3 scripts/tableau.py
 node scripts/build_pdf.js
 ```
 
-Le script vérifie que chaque CV tient sur une page, régénère les deux PDF et met à jour le numéro de version des liens vers le CV (`…pdf?v=…` dans `index.html`, `404.html` et `assets/js/main.js`) : les visiteurs voient tout de suite le nouveau CV au lieu de l'ancien gardé en cache par leur navigateur.
+Le script vérifie que chaque CV tient sur une page, régénère les deux PDF et met à jour le numéro de version des liens vers le CV (`…pdf?v=…` dans `index.html`, `assets/js/404.js` et `assets/js/main.js`) : les visiteurs voient tout de suite le nouveau CV au lieu de l'ancien gardé en cache par leur navigateur.
 
 **Le lab E6** : les machines, les captures et les scénarios sont décrits en haut de `assets/js/lab.js` (valeurs `fr` et `en`). Chaque information vient des dossiers de réalisation des projets.
 
 **La veille** : rien à faire, le fil se met à jour tout seul. Pour forcer une mise à jour : onglet *Actions* → *Veille RSS* → *Run workflow*.
+
+**Une icône** : écrire `<i class="fas fa-nom-de-l-icone" aria-hidden="true"></i>` (nom pris sur fontawesome.com, version gratuite 6.4), puis régénérer les icônes :
+
+```bash
+npm install @fortawesome/fontawesome-free@6.4.0
+python3 scripts/icons.py node_modules/@fortawesome/fontawesome-free
+```
+
+**De nouveaux fichiers** (captures, PDF, pages) : mettre à jour la liste du mode hors ligne :
+
+```bash
+python3 scripts/offline.py
+```
+
+## Sécurité
+
+Chaque page déclare sa politique de sécurité du contenu dans une balise `<meta http-equiv="Content-Security-Policy">` en haut du `<head>` : seuls les scripts, styles, polices et images du site sont autorisés (plus l'API GitHub pour le statut en direct). Conséquence : **aucun script dans la page** (`<script>…</script>` ou `onclick="…"`), il est bloqué. Tout script va dans un fichier `.js` du site.
+
+Pour désactiver le mode hors ligne, remplacer `sw.js` par la version qui se désinstalle, indiquée en tête du fichier.
 
 ## Changer l'adresse du site
 

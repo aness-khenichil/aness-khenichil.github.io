@@ -71,6 +71,8 @@ window.FX = (function () {
             aMatrix: 'Lancer le mode Matrix',
             aMatrixHint: 'Aussi avec le code Konami',
             aBoot: 'Rejouer l’écran de démarrage',
+            aOffline: 'Enregistrer le portfolio hors ligne',
+            aOfflineHint: 'consultable sans connexion',
             aGit: 'Voir le code source sur GitHub',
             aIn: 'Voir mon profil LinkedIn',
             home: 'Accueil',
@@ -123,6 +125,8 @@ window.FX = (function () {
             aMatrix: 'Start Matrix mode',
             aMatrixHint: 'Also with the Konami code',
             aBoot: 'Replay the boot screen',
+            aOffline: 'Save the portfolio for offline use',
+            aOfflineHint: 'works without a connection',
             aGit: 'View the source code on GitHub',
             aIn: 'View my LinkedIn profile',
             home: 'Home',
@@ -420,6 +424,7 @@ window.FX = (function () {
             add('act', 'fas fa-terminal', t('aTerm'), openTerminal, { hint: 'help · ipconfig · ping · scenario', keys: 'terminal shell console commande command cli bash', top: 3, focus: 'term' });
             add('act', 'fas fa-code', t('aMatrix'), () => Matrix.start(), { hint: t('aMatrixHint'), keys: 'matrix konami easter egg pluie rain' });
             add('act', 'fas fa-power-off', t('aBoot'), () => Boot.replay(), { keys: 'boot demarrage startup intro ecran screen' });
+            add('act', 'fas fa-download', t('aOffline'), () => S.saveOffline(), { hint: t('aOfflineHint'), keys: 'hors ligne offline enregistrer save telecharger download cache wifi connexion internet oral examen exam' });
             add('act', 'fab fa-github', t('aGit'), () => window.open('https://github.com/' + REPO, '_blank', 'noopener'), { ext: true, keys: 'github code source depot repository git' });
             add('act', 'fab fa-linkedin', t('aIn'), () => window.open(LINKEDIN, '_blank', 'noopener'), { ext: true, keys: 'linkedin reseau network profil profile' });
 

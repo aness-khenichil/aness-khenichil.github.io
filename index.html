@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://api.github.com; frame-src 'self'; worker-src 'self'; manifest-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Aness Khenichil · Portfolio BTS SIO SISR</title>
     <meta name="description" content="Portfolio BTS SIO option SISR d'Aness Khenichil, alternant IT chez QSRP : réalisations professionnelles, lab E6 interactif (Proxmox, pfSense, DMZ), compétences des Blocs 1 et 2, tableau de synthèse E5 et veille technologique.">
     <meta name="author" content="Aness Khenichil">
@@ -26,29 +28,14 @@
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
 
-    <script>
-        // Langue et thème appliqués avant l'affichage (aucun flash)
-        (function () {
-            var d = document.documentElement, l = null, t = null;
-            d.className = d.className.replace('no-js', 'js');
-            try {
-                var p = new URLSearchParams(location.search).get('lang');
-                l = (p === 'fr' || p === 'en') ? p : localStorage.getItem('lang');
-                t = localStorage.getItem('theme');
-                if (localStorage.getItem('motion') === 'off') d.className += ' motion-off'; // animations mises en pause par le visiteur
-            } catch (e) {}
-            try { if (!sessionStorage.getItem('booted') && d.className.indexOf('motion-off') < 0 && !location.hash) d.className += ' is-booting'; } catch (e) {}
-            if (l !== 'fr' && l !== 'en') l = 'fr';
-            if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-            d.lang = l; d.dataset.lang = l; d.dataset.theme = t;
-        })();
-    </script>
+    <script src="assets/js/boot.js"></script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/syncopate-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/icons.css">
     <link rel="stylesheet" href="assets/css/style.css">
 
     <script type="application/ld+json">
@@ -672,6 +659,10 @@
         <a href="#accueil" class="brand"><span class="monogram" aria-hidden="true">A<span>K</span></span><span class="brand-name">Aness <span class="accent">Khenichil</span></span></a>
         <p>© <span id="year">2026</span> Aness Khenichil · <span data-l="fr">Portfolio BTS SIO SISR · ESUP Paris</span><span class="l-sep"> / </span><span data-l="en">BTS SIO SISR portfolio · ESUP Paris</span></p>
         <p class="live tiny" id="live" hidden><span class="live-dot" aria-hidden="true"></span><span id="live-text"></span></p>
+        <p class="offline tiny" id="offline" hidden>
+            <button class="offline-btn" type="button" id="offline-btn"><i class="fas fa-download" aria-hidden="true"></i> <span data-l="fr">Enregistrer le portfolio pour le consulter hors ligne</span><span class="l-sep"> / </span><span data-l="en">Save the portfolio for offline viewing</span></button>
+            <span id="offline-status" role="status" aria-live="polite"></span>
+        </p>
         <p class="muted tiny"><span data-l="fr">Site bilingue fait main (HTML, CSS, JavaScript), hébergé sur GitHub Pages ·</span><span class="l-sep"> / </span><span data-l="en">Handmade bilingual website (HTML, CSS, JavaScript), hosted on GitHub Pages ·</span> <a href="https://github.com/aness-khenichil/aness-khenichil.github.io" target="_blank" rel="noopener"><span data-l="fr">code source</span><span class="l-sep"> / </span><span data-l="en">source code</span></a></p>
     </div>
 </footer>

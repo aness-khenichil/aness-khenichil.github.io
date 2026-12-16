@@ -72,10 +72,15 @@ table.data td.ok { color: var(--ok); font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 1em; }
 .chips span { font-size: .5em; border: 1px solid var(--border); border-radius: 999px; padding: 4px 14px; color: var(--text); }
 
-.footer-bar { position: fixed; bottom: 12px; left: 20px; margin: 0; font-size: 12px; color: #8b95a3; letter-spacing: .08em; text-transform: uppercase; z-index: 10; }
+.footer-bar { position: fixed; bottom: 12px; left: 20px; margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #8b95a3; letter-spacing: .08em; text-transform: uppercase; z-index: 10; }
 .back-link { position: fixed; top: 14px; left: 14px; z-index: 1000; background: var(--accent); color: #140a02; padding: 8px 14px; border-radius: 8px; font: 600 13px Inter, sans-serif; text-decoration: none; }
 .reveal .progress { color: var(--accent); }
 .reveal .slide-number { background: transparent; color: var(--muted); font-size: 13px; }
+.reveal .slide-number a { display: inline-block; min-width: 24px; min-height: 24px; padding: 5px 9px; }
+/* Numéro de diapositive à gauche des flèches (il les chevauchait) ; bandeau du bas raccourci, masqué sur téléphone */
+.reveal .slide-number { right: 128px; bottom: 14px; }
+.footer-bar { max-width: calc(100% - 300px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 600px) { .footer-bar { display: none; } }
 .reveal .controls { color: var(--accent); }
 
 /* Agrandissement d'une capture au clic */

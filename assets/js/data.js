@@ -484,7 +484,17 @@ window.UI = {
         feedMore: 'Afficher plus', feedSearch: 'Rechercher un article…', themeBadge: 'Mon thème',
         copied: 'Adresse copiée dans le presse-papiers', copyFail: 'Copie impossible : sélectionnez l’adresse',
         viewerTab: 'Nouvel onglet', document: 'Document', prevPic: 'Capture précédente', nextPic: 'Capture suivante',
-        termLabel: 'Terminal interactif : tapez une commande puis Entrée'
+        termLabel: 'Terminal interactif : tapez une commande puis Entrée',
+        offlineStart: 'Enregistrement en cours…',
+        offlineProgress: (d, t) => `Enregistrement : ${d} fichiers sur ${t}…`,
+        offlineDone: (n, size) => `Disponible hors ligne : ${n} fichiers, ${size}.`,
+        offlinePartial: n => `Enregistrement incomplet : ${n} fichier${n > 1 ? 's' : ''} non téléchargé${n > 1 ? 's' : ''}. Réessayez avec une connexion.`,
+        offlineSaved: d => `Disponible hors ligne, enregistré le ${d.toLocaleDateString('fr-FR')}.`,
+        offlineToast: 'Portfolio enregistré : il s’ouvrira même sans connexion.',
+        offlineNo: 'Le mode hors ligne n’est pas disponible dans ce navigateur.',
+        offlineNow: 'Hors ligne : la version enregistrée reste consultable.',
+        onlineAgain: 'Connexion rétablie.',
+        mb: 'Mo'
     },
     en: {
         title: 'Aness Khenichil · BTS SIO SISR Portfolio',
@@ -511,6 +521,16 @@ window.UI = {
         feedMore: 'Show more', feedSearch: 'Search articles…', themeBadge: 'My topic',
         copied: 'Address copied to clipboard', copyFail: 'Copy failed: please select the address',
         viewerTab: 'New tab', document: 'Document', prevPic: 'Previous screenshot', nextPic: 'Next screenshot',
-        termLabel: 'Interactive terminal: type a command then press Enter'
+        termLabel: 'Interactive terminal: type a command then press Enter',
+        offlineStart: 'Saving…',
+        offlineProgress: (d, t) => `Saving: ${d} of ${t} files…`,
+        offlineDone: (n, size) => `Available offline: ${n} files, ${size}.`,
+        offlinePartial: n => `Incomplete: ${n} file${n > 1 ? 's' : ''} could not be downloaded. Try again with a connection.`,
+        offlineSaved: d => `Available offline, saved on ${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}.`,
+        offlineToast: 'Portfolio saved: it will open even without a connection.',
+        offlineNo: 'Offline mode isn’t available in this browser.',
+        offlineNow: 'You’re offline: the saved version is still available.',
+        onlineAgain: 'Back online.',
+        mb: 'MB'
     }
 };

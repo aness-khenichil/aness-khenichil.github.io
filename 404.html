@@ -3,29 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>404 · Aness Khenichil</title>
     <meta name="robots" content="noindex">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <script>
-        (function () {
-            // Anciennes adresses de documents : redirection vers les nouvelles
-            var p = decodeURIComponent(location.pathname);
-            var map = [
-                [/CV ANESS KHENICHIL/i, '/documents/CV-Aness-Khenichil.pdf?v=be67330e'],
-                [/TABLEAU DE SYNTHESE.*\.pdf$/i, '/documents/tableau-synthese-E5.pdf'],
-                [/TABLEAU DE SYNTHESE.*\.xlsx$/i, '/documents/tableau-synthese-E5.xlsx']
-            ];
-            for (var i = 0; i < map.length; i++) {
-                if (map[i][0].test(p)) { location.replace(map[i][1]); return; }
-            }
-            // Langue du portfolio
-            var l = null;
-            try { l = localStorage.getItem('lang'); } catch (e) {}
-            if (l !== 'en' && l !== 'fr') l = (navigator.language || 'fr').slice(0, 2) === 'fr' ? 'fr' : 'en';
-            document.documentElement.lang = l;
-            document.documentElement.dataset.lang = l;
-        })();
-    </script>
+    <script src="/assets/js/404.js"></script>
+    <link rel="stylesheet" href="/assets/css/fonts.css">
     <style>
         html[data-lang="fr"] [data-l="en"], html[data-lang="en"] [data-l="fr"] { display: none; }
         .l-sep { display: none !important; }
@@ -59,6 +43,5 @@
             <a class="ghost" href="/#realisations"><span data-l="fr">Voir les réalisations</span><span class="l-sep"> / </span><span data-l="en">See achievements</span></a>
         </div>
     </main>
-    <script>document.getElementById('path').textContent = location.pathname.slice(0, 60);</script>
 </body>
 </html>

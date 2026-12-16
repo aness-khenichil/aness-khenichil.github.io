@@ -156,6 +156,7 @@
         renderAll();
         Feed.render();
         Typed.restart();
+        Offline.paint();
         if (window.Terminal) window.Terminal.reset();
         if (state.sheet >= 0) renderSheet();
         document.dispatchEvent(new CustomEvent('langchange'));
@@ -227,10 +228,24 @@
     const Typed = (function () {
         const el = $('#role-typed'), sr = $('#role-sr');
         let timer = null, gen = 0;
+        // Réserve la hauteur du rôle le plus long : sur mobile, un rôle long passe sur deux lignes,
+        // et le texte en dessous sauterait à chaque changement de rôle
+        function reserve() {
+            const line = el.closest('.role'), keep = el.textContent;
+            line.style.minHeight = '';
+            let max = 0;
+            ui('roles').forEach(r => { el.textContent = r; max = Math.max(max, line.getBoundingClientRect().height); });
+            el.textContent = keep;
+            line.style.minHeight = Math.ceil(max) + 'px';
+        }
+        let resizeTimer = 0;
+        addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(reserve, 150); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(reserve);
         function restart() {
             clearTimeout(timer);
             const roles = ui('roles');
             sr.textContent = roles.join(', ');
+            reserve();
             const g = ++gen;
             if (!motionOn()) { el.textContent = roles[0]; return; }
             let i = 0, j = 0, deleting = false;
@@ -801,8 +816,56 @@
         goTo('realisations');
     }
 
+    /* ================= Hors ligne ================= */
+    // Le service worker (sw.js) garde une copie du site : il reste consultable sans connexion, par exemple le jour de l'oral
+    const Offline = (function () {
+        const box = $('#offline'), btn = $('#offline-btn'), status = $('#offline-status');
+        const supported = 'serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname));
+        let saved = null, last = null;
+        try { saved = localStorage.getItem('offline-saved'); } catch (e) {}
+        const size = b => (b / 1048576).toLocaleString(L() === 'fr' ? 'fr-FR' : 'en-US', { maximumFractionDigits: 1 }) + ' ' + ui('mb');
+        function paint() {
+            if (last) status.textContent = last();
+            else if (saved) status.textContent = ui('offlineSaved')(new Date(+saved));
+        }
+        async function save() {
+            if (!supported) { showToast(ui('offlineNo')); return; }
+            const reg = await navigator.serviceWorker.ready;
+            const sw = navigator.serviceWorker.controller || reg.active;
+            if (!sw) { showToast(ui('offlineNo')); return; }
+            btn.disabled = true;
+            last = () => ui('offlineStart');
+            paint();
+            sw.postMessage({ type: 'cache-all' });
+        }
+        if (supported) {
+            navigator.serviceWorker.addEventListener('message', e => {
+                const d = e.data || {};
+                if (d.type === 'cache-progress') last = () => ui('offlineProgress')(d.done, d.total);
+                if (d.type === 'cache-done') {
+                    btn.disabled = false;
+                    if (d.failed) last = () => ui('offlinePartial')(d.failed);
+                    else {
+                        saved = String(Date.now());
+                        try { localStorage.setItem('offline-saved', saved); } catch (err) {}
+                        last = () => ui('offlineDone')(d.done, size(d.bytes));
+                        showToast(ui('offlineToast'));
+                    }
+                }
+                paint();
+            });
+            addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').then(() => { box.hidden = false; paint(); }).catch(() => {});
+            });
+            btn.addEventListener('click', save);
+        }
+        addEventListener('offline', () => { if (supported && navigator.serviceWorker.controller) showToast(ui('offlineNow')); });
+        addEventListener('online', () => showToast(ui('onlineAgain')));
+        return { save, paint };
+    })();
+
     // API utilisée par le terminal, la carte du lab et la palette de recherche
-    window.Site = { setLang, setTheme, setMotion, goTo, openSheet, openCv, view, filter: filterComp, toast: showToast, lang: L };
+    window.Site = { setLang, setTheme, setMotion, goTo, openSheet, openCv, view, filter: filterComp, toast: showToast, lang: L, saveOffline: Offline.save };
     afterBoot(() => {
         Typed.restart();
         if (window.Terminal) window.Terminal.init();

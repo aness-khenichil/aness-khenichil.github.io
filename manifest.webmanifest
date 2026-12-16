@@ -1,0 +1,18 @@
+{
+    "id": "./",
+    "name": "Aness Khenichil · Portfolio BTS SIO SISR",
+    "short_name": "Portfolio AK",
+    "description": "Portfolio BTS SIO SISR : réalisations professionnelles, lab E6 interactif, tableau de synthèse E5 et veille technologique. Consultable hors ligne.",
+    "lang": "fr",
+    "dir": "ltr",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#07080a",
+    "theme_color": "#07080a",
+    "icons": [
+        { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "images/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}

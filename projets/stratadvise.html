@@ -3,24 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self'; frame-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>StratAdvise · Réseau segmenté | Aness Khenichil</title>
     <meta name="description" content="Projet BTS SIO SISR : segmentation en VLAN, routage inter-VLAN et tests de connectivité sous Cisco Packet Tracer.">
-    <script>
-        // Langue choisie sur le portfolio (même site) ou dans l'adresse
-        (function () {
-            var l = null;
-            try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); } catch (e) {}
-            if (l !== 'en') l = 'fr';
-            document.documentElement.lang = l;
-            document.documentElement.dataset.lang = l;
-        })();
-    </script>
+    <script src="boot.js"></script>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/reveal/reveal.css">
+    <link rel="stylesheet" href="vendor/reveal/theme/black.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
     <link rel="stylesheet" href="slides.css">
 </head>
 <body>
@@ -261,7 +252,7 @@
 </div>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
+<script src="vendor/reveal/reveal.js"></script>
 <script src="slides.js"></script>
 </body>
 </html>

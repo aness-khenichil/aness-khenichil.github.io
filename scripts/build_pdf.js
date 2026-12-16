@@ -10,7 +10,7 @@ const crypto = require('crypto');
 const { chromium } = require('playwright');
 const CVS = [['cv.html', 'CV-Aness-Khenichil.pdf'], ['cv-en.html', 'CV-Aness-Khenichil-EN.pdf']];
 // Fichiers du site qui contiennent des liens vers les CV
-const LINKS = ['index.html', '404.html', 'assets/js/main.js'];
+const LINKS = ['index.html', 'assets/js/404.js', 'assets/js/main.js'];
 (async () => {
     const repo = path.join(__dirname, '..'), root = path.join(repo, 'documents');
     const browser = await chromium.launch();
