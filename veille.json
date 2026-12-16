@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:26+00:00",
+ "updated": "2026-12-16T01:05+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -11,26 +11,170 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "date": "2026-12-14T21:56:54+00:00",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "date": "2026-12-15T20:53:52+00:00",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
    "theme": false
   },
   {
    "source": "BleepingComputer",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "date": "2026-12-14T20:59:49+00:00",
-   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "date": "2026-12-15T20:00:03+00:00",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
    "theme": false
   },
   {
    "source": "BleepingComputer",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "date": "2026-12-14T19:32:22+00:00",
-   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "date": "2026-12-15T16:18:25+00:00",
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "date": "2026-12-15T16:00:30+00:00",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
+   "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
+   "date": "2026-12-15T16:00:00+00:00",
+   "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "date": "2026-12-15T15:01:11+00:00",
+   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+   "link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+   "date": "2026-12-15T15:00:04+00:00",
+   "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+   "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
+   "date": "2026-12-15T13:55:00+00:00",
+   "summary": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Artex : quand l’intrusion devient une chaîne d’assemblage",
+   "link": "https://www.lemagit.fr/actualites/366655823/Artex-quand-lintrusion-devient-une-chaine-dassemblage",
+   "date": "2026-12-15T13:16:00+00:00",
+   "summary": "Plusieurs rapports décrivent moins une nouvelle arme qu'un changement de cadence. Les attaques menées par Artex restent techniquement familières, mais s'exécutent vite. Quoi qu'avec des... pauses.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Relate : Neo4j mise sur une base de données graphes à destination des agents IA",
+   "link": "https://www.lemagit.fr/actualites/366655807/Relate-Neo4j-mise-sur-une-base-de-donnees-graphes-a-destination-des-agents-IA",
+   "date": "2026-12-15T12:55:00+00:00",
+   "summary": "Avec Relate, Neo4j propose à la fois une alternative à SQLite, Memgraph ou DuckDB, mais aussi un moyen pour les agents IA d’exécuter rapidement les requêtes Cypher et des analyses graphes les plus simples.",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
+   "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
+   "date": "2026-12-15T12:50:52+00:00",
+   "summary": "Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur. Le post Microsoft Teams : Rusty Teams, le client open source qui tourne même sous…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "NemesIIS : après les rançongiciels, place au ver",
+   "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
+   "date": "2026-12-15T12:26:00+00:00",
+   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d'elle, avec notamment non pas un mais deux ransomware déployés dans le sillage de son exploitation, ainsi qu'un ver.",
+   "theme": true
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "date": "2026-12-15T11:14:19+00:00",
+   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "NIS2 et fuites de données : ce que change le texte",
+   "link": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+   "date": "2026-12-15T10:41:15+00:00",
+   "summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+   "link": "https://www.zataz.com/ecole-outil-video/",
+   "date": "2026-12-15T10:16:54+00:00",
+   "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "date": "2026-12-15T09:54:27+00:00",
+   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
+   "link": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
+   "date": "2026-12-15T09:41:00+00:00",
+   "summary": "L’hyperscaler d’Amazon doit s’efforcer de maintenir l’écart avec ses deux concurrents qui progressent plus vite que lui grâce à l’IA. Lors de sa conférence annuelle, il a donc présenté de nouveaux produits dont le…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "date": "2026-12-15T08:55:30+00:00",
+   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
+   "link": "https://www.lemagit.fr/actualites/366655885/GPT-63-Astra-OpenAI-doit-a-nouveau-faire-ses-preuves",
+   "date": "2026-12-15T06:51:00+00:00",
+   "summary": "Moins populaire qu’Anthropic auprès des développeurs et des entreprises, OpenAI tente de se différencier par une meilleure gestion des coûts. Or, la montée en régime de Google l’oblige à gommer des défauts persistants…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
+   "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
+   "date": "2026-12-15T06:49:00+00:00",
+   "summary": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira :…",
+   "theme": true
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
+   "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
+   "date": "2026-12-15T06:00:48+00:00",
+   "summary": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée…",
    "theme": false
   },
   {
@@ -90,14 +234,6 @@
    "theme": true
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "date": "2026-12-14T14:04:56+00:00",
-   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Main Square d’Arras, gare aux arnaques",
    "link": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
@@ -114,27 +250,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "date": "2026-12-14T12:53:26+00:00",
-   "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-   "theme": true
-  },
-  {
    "source": "LeMagIT",
    "title": "Gemini se connecte à Salesforce, Slack et Tableau",
    "link": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau",
    "date": "2026-12-14T12:50:00+00:00",
    "summary": "Salesforce et Google Cloud se rapprochent encore. Avec Geminiforce, l’agent Gemini de Google accède au CRM de Salesforce, à Slack et à Tableau en respectant les droits des utilisateurs.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft says December security updates may fail on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-   "date": "2026-12-14T11:46:23+00:00",
-   "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
    "theme": false
   },
   {
@@ -159,14 +279,6 @@
    "link": "https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees",
    "date": "2026-12-14T10:59:00+00:00",
    "summary": "Un scientifique cherche le menu du déjeuner ; 36 jours plus tard, environ 3 To avaient quitté le SI et Rhysida était en cours de déploiement. Zéro faille inédite dans ce cas : des identifiants valides, des outils…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "date": "2026-12-14T10:40:07+00:00",
-   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
    "theme": false
   },
   {
@@ -215,110 +327,6 @@
    "link": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
    "date": "2026-12-14T08:47:54+00:00",
    "summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "date": "2026-12-14T08:44:29+00:00",
-   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
-   "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
-   "date": "2026-12-14T08:05:03+00:00",
-   "summary": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite à des…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "date": "2026-12-13T15:26:13+00:00",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-   "link": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
-   "date": "2026-12-13T07:32:24+00:00",
-   "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
-   "link": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
-   "date": "2026-12-12T15:51:34+00:00",
-   "summary": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a demandé la…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Agence de communication piratée, journalistes ciblés",
-   "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
-   "date": "2026-12-12T09:50:51+00:00",
-   "summary": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
-   "link": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
-   "date": "2026-12-11T16:45:00+00:00",
-   "summary": "RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA. Le post Cryptographie : comprendre RSA, les courbes…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
-   "link": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/",
-   "date": "2026-12-11T15:41:49+00:00",
-   "summary": "Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à savoir. Le post Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes,…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-   "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
-   "date": "2026-12-11T14:27:05+00:00",
-   "summary": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de prendre…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-   "link": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-   "date": "2026-12-11T12:35:00+00:00",
-   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Acronis joue la carte des régions",
-   "link": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
-   "date": "2026-12-11T10:34:00+00:00",
-   "summary": "L’éditeur y voit un relais de croissance, et le moyen d’accompagner ses partenaires qui passent de la revente de licences aux services managés. Acronis mise sur des événements plus près de son écosystème, et sur une…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 11 décembre 2026 : encore une semaine redoutablement intense",
-   "link": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026",
-   "date": "2026-12-11T10:28:00+00:00",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Infrastructures IA : augmentez vos travaux d’inférence sans payer plus",
-   "link": "https://www.lemagit.fr/conseil/Infrastructures-IA-augmentez-vos-travaux-dinference-sans-payer-plus",
-   "date": "2026-12-11T08:00:00+00:00",
-   "summary": "Cet article montre comment il est possible d’améliorer les traitements d'inférence pour optimiser leurs performances et réduire leurs coûts, grâce à l'IA hybride, à des outils de gestion et des bonnes pratiques.",
    "theme": false
   },
   {
