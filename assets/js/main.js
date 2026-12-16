@@ -167,7 +167,10 @@
     const nav = $('#nav');
     const navLinks = $('#nav-links');
     const menuBtn = $('#menu-btn');
+    // Le menu mobile commence sous la barre, plus bas tant que le bandeau d'alternance est visible : sa hauteur maximale suit
+    const fitMenu = () => navLinks.style.setProperty('--menu-top', Math.max(0, Math.round(nav.getBoundingClientRect().bottom)) + 'px');
     function setMenu(open) {
+        if (open) fitMenu();
         navLinks.classList.toggle('open', open);
         nav.classList.toggle('menu-open', open);
         menuBtn.setAttribute('aria-expanded', String(open));
@@ -187,8 +190,10 @@
         progress.style.setProperty('--p', h > 0 ? (y / h).toFixed(4) : 0);
         nav.classList.toggle('scrolled', y > 12);
         toTop.classList.toggle('show', y > 800);
+        if (navLinks.classList.contains('open')) fitMenu();
     }
     addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    addEventListener('resize', () => { if (navLinks.classList.contains('open')) fitMenu(); });
     onScroll();
     toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: motionOn() ? 'smooth' : 'auto' }));
 
