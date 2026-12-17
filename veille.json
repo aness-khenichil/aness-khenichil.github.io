@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:25+00:00",
+ "updated": "2026-12-17T11:38+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,54 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "date": "2026-12-17T11:19:46+00:00",
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "date": "2026-12-17T10:00:00+00:00",
+   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+   "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+   "date": "2026-12-17T08:15:00+00:00",
+   "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+   "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+   "date": "2026-12-17T08:10:28+00:00",
+   "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+   "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+   "date": "2026-12-17T05:58:15+00:00",
+   "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date": "2026-12-17T01:34:34+00:00",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -42,19 +90,19 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+   "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+   "date": "2026-12-16T19:20:00+00:00",
+   "summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait…",
+   "theme": false
+  },
+  {
    "source": "BleepingComputer",
    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
    "date": "2026-12-16T19:04:36+00:00",
    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "date": "2026-12-16T18:15:05+00:00",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
    "theme": false
   },
   {
@@ -74,14 +122,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "date": "2026-12-16T16:46:07+00:00",
-   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows…",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
    "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
@@ -95,14 +135,6 @@
    "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
    "date": "2026-12-16T16:00:00+00:00",
    "summary": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix. Le post Bon plan Noël 2026 : jusqu’à 60 € de remise sur les…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T15:28:51+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and…",
    "theme": false
   },
   {
@@ -146,43 +178,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
-   "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
-   "date": "2026-12-16T10:35:02+00:00",
-   "summary": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon. Le post Le top du mini-PC chez VZMORE : les offres de Noël…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "date": "2026-12-16T08:29:14+00:00",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-   "theme": true
-  },
-  {
    "source": "LeMagIT",
    "title": "IA : la communauté fait ses adieux à TensorFlow",
    "link": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
    "date": "2026-12-16T07:11:00+00:00",
    "summary": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
-   "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
-   "date": "2026-12-16T06:58:00+00:00",
-   "summary": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
-   "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
-   "date": "2026-12-16T06:29:00+00:00",
-   "summary": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés. Le post Lyria 4 : Google veut faire de son IA un vrai producteur…",
    "theme": false
   },
   {
@@ -240,22 +240,6 @@
    "date": "2026-12-15T10:16:54+00:00",
    "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
    "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
-   "link": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
-   "date": "2026-12-15T09:41:00+00:00",
-   "summary": "L’hyperscaler d’Amazon doit s’efforcer de maintenir l’écart avec ses deux concurrents qui progressent plus vite que lui grâce à l’IA. Lors de sa conférence annuelle, il a donc présenté de nouveaux produits dont le…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
-   "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
-   "date": "2026-12-15T06:49:00+00:00",
-   "summary": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira :…",
-   "theme": true
   },
   {
    "source": "Zataz",
