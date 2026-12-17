@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:38+00:00",
+ "updated": "2026-12-17T21:10+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -11,18 +11,154 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "date": "2026-12-17T11:19:46+00:00",
-   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "date": "2026-12-17T20:19:23+00:00",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
    "theme": false
   },
   {
    "source": "BleepingComputer",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "date": "2026-12-17T10:00:00+00:00",
-   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "date": "2026-12-17T19:24:00+00:00",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "date": "2026-12-17T17:32:37+00:00",
+   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
+   "link": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
+   "date": "2026-12-17T17:08:28+00:00",
+   "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "date": "2026-12-17T16:38:25+00:00",
+   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
+   "link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
+   "date": "2026-12-17T16:28:19+00:00",
+   "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "date": "2026-12-17T15:29:51+00:00",
+   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+   "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+   "date": "2026-12-17T15:08:21+00:00",
+   "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "date": "2026-12-17T15:01:11+00:00",
+   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential…",
+   "theme": true
+  },
+  {
+   "source": "Zataz",
+   "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+   "link": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+   "date": "2026-12-17T15:00:09+00:00",
+   "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "date": "2026-12-17T14:27:54+00:00",
+   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Vestiaire Collective : fuite de données d’anciens clients",
+   "link": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
+   "date": "2026-12-17T13:34:28+00:00",
+   "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "date": "2026-12-17T13:24:48+00:00",
+   "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
+   "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
+   "date": "2026-12-17T12:39:00+00:00",
+   "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "date": "2026-12-17T12:21:42+00:00",
+   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
+   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
+   "date": "2026-12-17T11:40:00+00:00",
+   "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "GIPHAR ou les surprises d’un déploiement S/4",
+   "link": "https://www.lemagit.fr/etude/GIPHAR-ou-les-surprises-dun-deploiement-S-4",
+   "date": "2026-12-17T11:33:00+00:00",
+   "summary": "La coopérative pharmaceutique a basculé sur S/4HANA sans heurt et dans son budget. Mais entre un OMS à remplacer, une BI à déménager et des licences à optimiser, le projet s’est révélé plus « costaud » que prévu. Retour…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Databricks lève 4 milliards de dollars et libère son ontologie",
+   "link": "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie",
+   "date": "2026-12-17T11:09:00+00:00",
+   "summary": "Le 16 décembre, l’éditeur californien a dévoilé une énième collecte de fonds et repousse à nouveau son introduction en bourse. La somme récoltée doit financer la recherche et le développement consacrés à Unity Ontology,…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Comment une architecture cloud native gère le stockage persistant",
+   "link": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
+   "date": "2026-12-17T10:25:00+00:00",
+   "summary": "Une compréhension approfondie du fonctionnement des applications containerisées en matière de stockage des données est nécessaire pour faire évoluer l’infrastructure informatique d’une entreprise vers une architecture…",
    "theme": false
   },
   {
@@ -47,62 +183,6 @@
    "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
    "date": "2026-12-17T05:58:15+00:00",
    "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "date": "2026-12-17T01:34:34+00:00",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "date": "2026-12-16T22:32:21+00:00",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "date": "2026-12-16T21:37:40+00:00",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "date": "2026-12-16T20:46:03+00:00",
-   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "date": "2026-12-16T20:42:34+00:00",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
-   "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
-   "date": "2026-12-16T19:20:00+00:00",
-   "summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T19:04:36+00:00",
-   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
    "theme": false
   },
   {
@@ -147,7 +227,15 @@
   },
   {
    "source": "LeMagIT",
-   "title": "Data Marketplace: Huwise organise la cohabitation des humains et des agents IA",
+   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+   "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+   "date": "2026-12-16T14:15:00+00:00",
+   "summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
    "link": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
    "date": "2026-12-16T13:29:00+00:00",
    "summary": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
@@ -162,59 +250,11 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Agents IA, comment les déployer sans casser son entreprise",
-   "link": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
-   "date": "2026-12-16T12:27:00+00:00",
-   "summary": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises doivent d’abord repenser leurs modes de prises de…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-   "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-   "date": "2026-12-16T11:12:00+00:00",
-   "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "IA : la communauté fait ses adieux à TensorFlow",
-   "link": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
-   "date": "2026-12-16T07:11:00+00:00",
-   "summary": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-   "link": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-   "date": "2026-12-16T03:42:00+00:00",
-   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
    "link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
    "date": "2026-12-15T15:00:04+00:00",
    "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Artex : quand l’intrusion devient une chaîne d’assemblage",
-   "link": "https://www.lemagit.fr/actualites/366655823/Artex-quand-lintrusion-devient-une-chaine-dassemblage",
-   "date": "2026-12-15T13:16:00+00:00",
-   "summary": "Plusieurs rapports décrivent moins une nouvelle arme qu’un changement de cadence. Les attaques menées par Artex restent techniquement familières, mais s’exécutent vite. Quoiqu’avec des… pauses.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Relate : Neo4j mise sur une base de données graphes à destination des agents IA",
-   "link": "https://www.lemagit.fr/actualites/366655807/Relate-Neo4j-mise-sur-une-base-de-donnees-graphes-a-destination-des-agents-IA",
-   "date": "2026-12-15T12:55:00+00:00",
-   "summary": "Avec Relate, Neo4j propose à la fois une alternative à SQLite, Memgraph ou DuckDB, mais aussi un moyen pour les agents IA d’exécuter rapidement les requêtes Cypher et des analyses graphes les plus simples.",
    "theme": false
   },
   {
@@ -258,22 +298,6 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
-   "link": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
-   "date": "2026-12-14T13:18:49+00:00",
-   "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
-   "link": "https://www.zataz.com/agent-ia-jeu-video/",
-   "date": "2026-12-14T11:14:17+00:00",
-   "summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Ransomware : Akira frappé par une opération judiciaire internationale",
    "link": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale",
@@ -282,19 +306,35 @@
    "theme": true
   },
   {
-   "source": "Zataz",
-   "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
-   "link": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
-   "date": "2026-12-14T09:27:11+00:00",
-   "summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de…",
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "France / Algérie : un pirate revendique des vols de données",
-   "link": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
-   "date": "2026-12-14T08:47:54+00:00",
-   "summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par…",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
    "theme": false
   },
   {
@@ -327,38 +367,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
    "date": "2026-12-10T00:00:00+00:00",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
    "theme": false
   }
  ]
