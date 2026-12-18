@@ -3,6 +3,7 @@
 //   documents/sources/teams-rooms/guide.html     -> documents/projets/teams-rooms-guide-utilisateur.pdf
 //   documents/sources/intune/procedure.html      -> documents/projets/intune-procedure-enrolement.pdf
 //   documents/sources/uniflow/procedure.html     -> documents/projets/uniflow-procedure-deploiement.pdf
+//   documents/sources/m365/procedure.html        -> documents/projets/m365-procedure-gestion-comptes.pdf
 // Avant d'écrire chaque PDF, vérifie que les polices et les images sont chargées et qu'aucune donnée
 // sensible n'apparaît dans le texte (adresse e-mail, mot de passe en clair, identifiant de réunion).
 // Les photos de documents/sources/*/img/ doivent déjà être anonymisées (zones masquées dans l'image).
@@ -14,6 +15,7 @@ const DOCS = [
     ['teams-rooms/guide.html', 'teams-rooms-guide-utilisateur.pdf'],
     ['intune/procedure.html', 'intune-procedure-enrolement.pdf'],
     ['uniflow/procedure.html', 'uniflow-procedure-deploiement.pdf'],
+    ['m365/procedure.html', 'm365-procedure-gestion-comptes.pdf'],
 ];
 // Ce qui ne doit jamais apparaître dans un document publié
 const SENSITIVE = [

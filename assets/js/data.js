@@ -397,15 +397,17 @@ window.REALISATIONS = [
         title: { fr: 'Administration des comptes utilisateurs et des licences Microsoft 365', en: 'Managing Microsoft 365 user accounts and licenses' },
         period: { fr: 'Depuis le 24/08/26', en: 'Since Aug 24, 2026' },
         comps: ['C1', 'C2'],
-        techs: [{ fr: 'Centre d’administration Microsoft 365', en: 'Microsoft 365 admin center' }, { fr: 'Licences Microsoft', en: 'Microsoft licenses' }, { fr: 'Comptes utilisateurs', en: 'User accounts' }],
+        techs: [{ fr: 'Centre d’administration Microsoft 365', en: 'Microsoft 365 admin center' }, { fr: 'Licences Microsoft', en: 'Microsoft licenses' }, { fr: 'Comptes utilisateurs', en: 'User accounts' }, 'Microsoft Entra ID', 'Exchange Online'],
         summary: { fr: 'Création, modification et désactivation des comptes utilisateurs et gestion des licences Microsoft 365.', en: 'Creating, updating and disabling user accounts, and managing Microsoft 365 licenses.' },
         context: { fr: 'Chez QSRP : gestion du cycle de vie des comptes (arrivées, départs, changements de poste).', en: 'At QSRP: account lifecycle management (new hires, departures, role changes).' },
         goals: { fr: 'Donner à chaque utilisateur les bons accès et les bonnes licences, sans licence inutilisée.', en: 'Give every user the right access and licenses, with no unused licenses.' },
         done: {
-            fr: ['Création des comptes pour les nouveaux arrivants', 'Attribution et retrait des licences', 'Gestion des droits', 'Désactivation des comptes au départ des collaborateurs'],
-            en: ['Created accounts for new hires', 'Assigned and removed licenses', 'Managed permissions', 'Disabled accounts when staff left']
+            fr: ['Création des comptes des nouveaux arrivants : domaine de la marque, mot de passe à changer à la première connexion', 'Groupes copiés sur le profil du poste, après validation du pôle avec les RH', 'Création des comptes des restaurants : groupes région et fournisseurs, licence Office 365 E1, registre de suivi', 'Attribution et retrait des licences par groupes (Microsoft 365 E3)', 'Gestion des droits et des boîtes aux lettres partagées', 'Désactivation des comptes au départ des collaborateurs', 'Mise à jour et réécriture de la procédure de gestion des comptes'],
+            en: ['Created accounts for new hires: brand mail domain, password to change at first sign-in', "Copied groups from the role's profile, after checking the department with HR", 'Created restaurant accounts: region and supplier groups, Office 365 E1 license, tracking register', 'Assigned and removed licenses through groups (Microsoft 365 E3)', 'Managed permissions and shared mailboxes', 'Disabled accounts when staff left', 'Updated and rewrote the account management procedure']
         },
-        links: []
+        links: [
+            { kind: 'doc', label: { fr: 'Procédure de gestion des comptes (PDF)', en: 'Account management procedure (PDF, French)' }, href: 'documents/projets/m365-procedure-gestion-comptes.pdf' }
+        ]
     },
     {
         slug: 'intune',

@@ -60,6 +60,7 @@ const ALL = [
     "documents/projets/dossier-plateforme-examen.pdf",
     "documents/projets/dossier-salle-de-formation.pdf",
     "documents/projets/intune-procedure-enrolement.pdf",
+    "documents/projets/m365-procedure-gestion-comptes.pdf",
     "documents/projets/teams-rooms-guide-utilisateur.pdf",
     "documents/projets/teams-rooms-procedure-deploiement.pdf",
     "documents/projets/uniflow-procedure-deploiement.pdf",
