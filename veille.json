@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:14+00:00",
+ "updated": "2026-12-18T16:46+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,62 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "Zataz",
+   "title": "Booking.com : alerte sur les données d’identité",
+   "link": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+   "date": "2026-12-18T15:25:28+00:00",
+   "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+   "link": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+   "date": "2026-12-18T15:10:38+00:00",
+   "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "date": "2026-12-18T15:00:10+00:00",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Paiement en ligne : cloisonner pour mieux se protéger",
+   "link": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+   "date": "2026-12-18T13:31:00+00:00",
+   "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "date": "2026-12-18T11:24:48+00:00",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l'énergie polonais dans la tourmente",
+   "link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+   "date": "2026-12-18T11:15:00+00:00",
+   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
+   "link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
+   "date": "2026-12-18T10:55:00+00:00",
+   "summary": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de Nvidia, la startup optimise son architecture pour…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -82,27 +138,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "date": "2026-12-17T16:38:25+00:00",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
    "link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
    "date": "2026-12-17T16:28:19+00:00",
    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "date": "2026-12-17T15:29:51+00:00",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
    "theme": false
   },
   {
@@ -243,58 +283,10 @@
   },
   {
    "source": "LeMagIT",
-   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
-   "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
-   "date": "2026-12-16T14:15:00+00:00",
-   "summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
-   "link": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
-   "date": "2026-12-16T13:29:00+00:00",
-   "summary": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
-   "link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
-   "date": "2026-12-15T15:00:04+00:00",
-   "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
    "title": "NemesIIS : après les rançongiciels, place au ver",
    "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
    "date": "2026-12-15T12:26:00+00:00",
    "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
-   "theme": true
-  },
-  {
-   "source": "Zataz",
-   "title": "NIS2 et fuites de données : ce que change le texte",
-   "link": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
-   "date": "2026-12-15T10:41:15+00:00",
-   "summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
-   "link": "https://www.zataz.com/ecole-outil-video/",
-   "date": "2026-12-15T10:16:54+00:00",
-   "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
-   "link": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-   "date": "2026-12-14T17:44:50+00:00",
-   "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
    "theme": true
   },
   {
@@ -347,18 +339,18 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à…",
+   "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni…",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à…",
+   "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement…",
    "theme": false
   }
  ]
