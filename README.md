@@ -32,8 +32,8 @@ Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais 
 | `assets/js/boot.js` | Langue, thème et écran de démarrage appliqués avant l'affichage |
 | `sw.js`, `manifest.webmanifest` | Mode hors ligne (service worker) et application installable |
 | `projets/` | Présentations des projets (salle de formation, plateforme d'examen, Active Directory, StratAdvise), en français et en anglais ; `projets/vendor/reveal/` contient reveal.js 4.3.1 |
-| `documents/` | CV (français et anglais), tableau de synthèse E5, dossiers des projets E6, procédure et guide utilisateur des salles Teams Rooms (versions publiques anonymisées), certificats Cisco |
-| `documents/sources/` | Sources HTML des documents PDF aux couleurs du site (procédure et guide Teams Rooms, photos déjà anonymisées) ; `docs.css` commun, `icons.css` généré par `scripts/icons.py` |
+| `documents/` | CV (français et anglais), tableau de synthèse E5, dossiers des projets E6, procédure et guide utilisateur des salles Teams Rooms, procédures d'enrôlement Intune et de déploiement uniFLOW (versions publiques anonymisées), certificats Cisco |
+| `documents/sources/` | Sources HTML des documents PDF aux couleurs du site (guides Teams Rooms, procédures Intune et uniFLOW ; captures déjà anonymisées) ; `docs.css` commun, `icons.css` généré par `scripts/icons.py` |
 | `images/` | Captures des projets, certificats, icône et image de partage |
 | `veille.json` | Articles du fil de veille, mis à jour automatiquement |
 | `scripts/veille.py` | Récupère les flux RSS de veille (lancé par GitHub Actions) |
@@ -69,13 +69,13 @@ node scripts/build_pdf.js
 
 Le script vérifie que chaque CV tient sur une page, régénère les deux PDF et met à jour le numéro de version des liens vers le CV (`…pdf?v=…` dans `index.html`, `assets/js/404.js` et `assets/js/main.js`) : les visiteurs voient tout de suite le nouveau CV au lieu de l'ancien gardé en cache par leur navigateur.
 
-**Les guides des salles Teams Rooms** : modifier `documents/sources/teams-rooms/procedure.html` ou `guide.html`, puis lancer :
+**Les documents PDF** (guides Teams Rooms, procédures Intune et uniFLOW) : modifier la source dans `documents/sources/` (`teams-rooms/`, `intune/` ou `uniflow/`), puis lancer (ajouter un filtre, par exemple `intune`, pour ne régénérer qu'un document) :
 
 ```bash
 node scripts/build_docs.js
 ```
 
-Le script vérifie que les polices et les images sont chargées, et refuse de générer un PDF dont le texte contient une adresse e-mail, un mot de passe du type `Mot2026!` ou un identifiant de réunion Teams. Les photos de `documents/sources/teams-rooms/img/` sont déjà anonymisées (zones peintes dans l'image elle-même) : une nouvelle capture doit l'être avant d'être ajoutée.
+Le script vérifie que les polices et les images sont chargées, et refuse de générer un PDF dont le texte contient une adresse e-mail, un mot de passe du type `Mot2026!`, un identifiant de réunion Teams, un identifiant d'application (GUID) ou un nom de tenant `…onmicrosoft.com`. Les captures des dossiers `img/` sont déjà anonymisées (zones peintes dans l'image elle-même) : une nouvelle capture doit l'être avant d'être ajoutée.
 
 **Le lab E6** : les machines, les captures et les scénarios sont décrits en haut de `assets/js/lab.js` (valeurs `fr` et `en`). Chaque information vient des dossiers de réalisation des projets.
 

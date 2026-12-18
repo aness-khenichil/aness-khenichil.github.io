@@ -414,15 +414,17 @@ window.REALISATIONS = [
         title: { fr: 'Enrôlement des nouveaux postes de travail dans Microsoft Intune', en: 'Enrolling new workstations in Microsoft Intune' },
         period: { fr: 'Depuis le 24/08/26', en: 'Since Aug 24, 2026' },
         comps: ['C1', 'C5'],
-        techs: ['Microsoft Intune', 'Windows', 'Microsoft 365', { fr: 'Gestion de parc', en: 'IT asset management' }],
-        summary: { fr: 'Préparation et enrôlement des nouveaux PC dans Microsoft Intune avant leur remise aux utilisateurs.', en: 'Prepared and enrolled new PCs in Microsoft Intune before handing them over to users.' },
+        techs: ['Microsoft Intune', 'Microsoft Entra ID', 'Windows', 'Microsoft 365', { fr: 'Gestion de parc', en: 'IT asset management' }],
+        summary: { fr: 'Préparation des nouveaux PC (premier démarrage, compte administrateur, mises à jour), jonction à Microsoft Entra ID et inscription dans Intune avant leur remise aux collaborateurs.', en: 'Prepared new PCs (first start-up, admin account, updates), joined them to Microsoft Entra ID and enrolled them in Intune before handing them over to staff.' },
         context: { fr: 'Chez QSRP : arrivée de nouveaux collaborateurs et renouvellement du matériel.', en: 'At QSRP: new staff arriving and hardware renewal.' },
         goals: { fr: "Livrer des postes prêts à l'emploi, conformes et inventoriés.", en: 'Deliver ready-to-use, compliant and inventoried workstations.' },
         done: {
-            fr: ['Enrôlement des postes dans Intune', 'Installation des applications', "Connexion du compte de l'utilisateur et vérification du bon fonctionnement", "Mise à jour de l'inventaire du parc"],
-            en: ['Enrolled the devices in Intune', 'Installed the applications', "Signed in the user's account and checked that everything works", 'Updated the IT asset inventory']
+            fr: ["Préparation du poste au premier démarrage : contournement de l'étape réseau (OOBE\\BYPASSNRO), compte administrateur local, mises à jour Windows", 'Nommage des postes par entité pour les retrouver facilement dans Intune', 'Jonction à Microsoft Entra ID et inscription automatique dans Intune', 'Installation des applications', "Connexion du compte de l'utilisateur (code PIN, Microsoft Authenticator) et vérification du bon fonctionnement", "Mise à jour de l'inventaire du parc", "Mise à jour et réécriture de la procédure d'enrôlement de l'équipe, complétée de la préparation du poste"],
+            en: ['Prepared each PC at first start-up: skipped the network step (OOBE\\BYPASSNRO), created the local admin account, installed Windows updates', 'Named devices by entity so they are easy to find in Intune', 'Joined devices to Microsoft Entra ID with automatic Intune enrollment', 'Installed the applications', "Signed in the user's account (PIN, Microsoft Authenticator) and checked that everything works", 'Updated the IT asset inventory', "Updated and rewrote the team's enrollment procedure, adding the device preparation steps"]
         },
-        links: []
+        links: [
+            { kind: 'doc', label: { fr: "Procédure d'enrôlement (PDF)", en: 'Enrollment procedure (PDF, French)' }, href: 'documents/projets/intune-procedure-enrolement.pdf' }
+        ]
     },
     {
         slug: 'telephonie',
@@ -448,15 +450,17 @@ window.REALISATIONS = [
         title: { fr: 'Support utilisateurs : impression, SharePoint, cloud et matériel', en: 'User support: printing, SharePoint, cloud and hardware' },
         period: { fr: 'Depuis le 24/08/26', en: 'Since Aug 24, 2026' },
         comps: ['C1', 'C2'],
-        techs: ['SharePoint', 'OneDrive', { fr: 'Impression', en: 'Printing' }, { fr: 'Écrans', en: 'Screens' }, 'Microsoft 365'],
+        techs: ['SharePoint', 'OneDrive', { fr: 'Impression', en: 'Printing' }, { fr: 'Écrans', en: 'Screens' }, 'Microsoft 365', 'uniFLOW', 'Microsoft Intune', 'Microsoft Entra ID'],
         summary: { fr: 'Résolution des demandes et incidents des collaborateurs : impression, SharePoint, cloud, écrans en panne.', en: 'Solved staff requests and incidents: printing, SharePoint, cloud storage, faulty screens.' },
         context: { fr: 'Chez QSRP : support informatique des collaborateurs au quotidien.', en: 'At QSRP: day-to-day IT support for staff.' },
         goals: { fr: "Rétablir rapidement le service pour l'utilisateur.", en: 'Restore service quickly for the user.' },
         done: {
-            fr: ["Traitement des problèmes d'impression", 'Accès et partages SharePoint', 'Problèmes de stockage cloud', 'Diagnostic et remplacement des écrans défectueux'],
-            en: ['Fixed printing issues', 'SharePoint access and sharing', 'Cloud storage problems', 'Diagnosed and replaced faulty screens']
+            fr: ["Traitement des problèmes d'impression", "Déploiement du client d'impression uniFLOW SmartClient avec Intune : affectation au groupe, suivi et diagnostic des échecs", "Résolution des accès refusés à uniFLOW Online (erreur AADSTS50105) par l'attribution de l'application dans Microsoft Entra ID", 'Accès et partages SharePoint', 'Problèmes de stockage cloud', 'Diagnostic et remplacement des écrans défectueux', 'Mise à jour et réécriture de la procédure uniFLOW'],
+            en: ['Fixed printing issues', 'Deployed the uniFLOW SmartClient print client with Intune: group assignment, monitoring and failure troubleshooting', 'Fixed denied access to uniFLOW Online (error AADSTS50105) by assigning the app in Microsoft Entra ID', 'SharePoint access and sharing', 'Cloud storage problems', 'Diagnosed and replaced faulty screens', 'Updated and rewrote the uniFLOW procedure']
         },
-        links: []
+        links: [
+            { kind: 'doc', label: { fr: 'Procédure uniFLOW (PDF)', en: 'uniFLOW procedure (PDF, French)' }, href: 'documents/projets/uniflow-procedure-deploiement.pdf' }
+        ]
     }
 ];
 

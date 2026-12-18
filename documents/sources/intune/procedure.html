@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procédure d'enrôlement d'un PC dans Microsoft Intune</title>
+<!-- Source du PDF documents/projets/intune-procedure-enrolement.pdf : modifier ce fichier puis lancer
+     node scripts/build_docs.js (voir README). Version publique : identifiants, adresses et noms masqués.
+     Mise à jour de la procédure interne de mars 2026, complétée de la préparation du poste. -->
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../icons.css">
+<link rel="stylesheet" href="../docs.css">
+<style>
+    @page {
+        size: A4; margin: 13mm 13mm 15mm;
+        @bottom-left { content: "Procédure d'enrôlement d'un PC dans Intune · version publique"; font: 600 6.4pt 'JetBrains Mono', monospace; letter-spacing: .05em; color: #64748b; }
+        @bottom-right { content: counter(page) " / " counter(pages); font: 700 6.8pt 'JetBrains Mono', monospace; color: #c2410c; }
+    }
+    ol.steps > li { padding-bottom: 2.6mm; }
+    .shots { display: grid; grid-template-columns: .9fr 1.1fr; gap: 4mm; margin-top: 3.4mm; break-inside: avoid; }
+    .tips .card p { color: var(--muted); font-size: 8.7pt; line-height: 1.47; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <svg class="net" viewBox="0 0 340 250" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+        <g stroke="rgba(255,255,255,.13)" stroke-width="1">
+            <line x1="96" y1="44" x2="190" y2="96"/><line x1="190" y1="96" x2="282" y2="40"/><line x1="190" y1="96" x2="228" y2="178"/>
+            <line x1="282" y1="40" x2="322" y2="128"/><line x1="228" y1="178" x2="322" y2="128"/><line x1="228" y1="178" x2="132" y2="206"/>
+        </g>
+        <g fill="#ff6b00"><circle cx="190" cy="96" r="3.4"/><circle cx="322" cy="128" r="2.6"/><circle cx="132" cy="206" r="2.2"/></g>
+        <g fill="#00d4ff"><circle cx="282" cy="40" r="3"/><circle cx="228" cy="178" r="3.2"/><circle cx="96" cy="44" r="2"/></g>
+        <g fill="none" stroke-width="1"><circle cx="190" cy="96" r="8" stroke="rgba(255,107,0,.35)"/><circle cx="228" cy="178" r="8" stroke="rgba(0,212,255,.35)"/></g>
+    </svg>
+    <div class="brand">
+        <span class="monogram" aria-hidden="true">A<span>K</span></span>
+        <span class="brand-name">Aness <span>Khenichil</span></span>
+        <span class="doc-type">Standard d'exploitation informatique</span>
+    </div>
+    <p class="status"><span class="dot"></span>Procédure technique · Gestion du parc</p>
+    <h1>Enrôlement<br><span class="accent">d'un PC dans Intune</span></h1>
+    <p class="lead">Préparer un PC neuf, le joindre à <strong>Microsoft Entra ID</strong> et l'inscrire dans <strong>Microsoft Intune</strong> avant de le remettre au collaborateur.</p>
+    <dl class="meta">
+        <div><dt>Rédaction</dt><dd><i class="fas fa-user-pen" aria-hidden="true"></i>Aness Khenichil, alternant IT</dd></div>
+        <div><dt>Date</dt><dd><i class="fas fa-calendar" aria-hidden="true"></i>Décembre 2026</dd></div>
+        <div><dt>Base</dt><dd><i class="fas fa-file-lines" aria-hidden="true"></i>Procédure interne de mars 2026, complétée</dd></div>
+        <div><dt>Version</dt><dd><i class="fas fa-shield-halved" aria-hidden="true"></i>Publique, anonymisée</dd></div>
+    </dl>
+</header>
+
+<div class="flow six">
+    <div class="phase"><span class="n">01</span><b>Premier démarrage</b><span>Passer l'étape réseau</span></div>
+    <div class="phase"><span class="n">02</span><b>Compte et MAJ</b><span>Admin local, Windows Update</span></div>
+    <div class="phase"><span class="n">03</span><b>Nommage</b><span>Préfixe de l'entité</span></div>
+    <div class="phase"><span class="n">04</span><b>Entra ID</b><span>Jonction et inscription Intune</span></div>
+    <div class="phase"><span class="n">05</span><b>Collaborateur</b><span>Session, PIN, MFA, applis</span></div>
+    <div class="phase"><span class="n">06</span><b>Réattribution</b><span>Bonnes pratiques</span></div>
+</div>
+
+<section class="sec">
+    <div class="kicker"><span class="num">01</span>Premier démarrage</div>
+    <h2>Passer l'étape réseau (OOBE)</h2>
+    <p class="intro">À la réception du PC, l'assistant de configuration de Windows exige une connexion réseau. On la contourne pour créer d'abord le compte administrateur local&nbsp;:</p>
+    <div class="cols">
+        <ol class="steps">
+            <li><b>Choisir le pays et la langue</b>Sélectionner le pays (ou la région), puis la langue et la disposition du clavier.</li>
+            <li><b>À l'écran de connexion au réseau, appuyer sur Maj + F10</b>L'invite de commandes s'ouvre (sur certains portables&nbsp;: Maj + Fn + F10).</li>
+            <li><b>Taper <code>OOBE\BYPASSNRO</code> puis Entrée</b>Le PC redémarre.</li>
+            <li><b>Choisir à nouveau le pays et la langue</b></li>
+            <li><b>À l'écran réseau, choisir «&nbsp;Je n'ai pas Internet&nbsp;»</b>L'option apparaît désormais&nbsp;: la configuration continue sans réseau.</li>
+        </ol>
+        <figure>
+            <div class="term">
+                <div class="term-bar"><i></i><i></i><i></i>Administrateur&nbsp;: invite de commandes</div>
+<pre><span class="p">C:\Windows\system32&gt;</span><span class="c">OOBE\BYPASSNRO</span>
+<span class="m"># Le PC redémarre. À l'écran réseau,
+# l'option « Je n'ai pas Internet »
+# est maintenant proposée.</span></pre>
+            </div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>L'invite de commandes s'ouvre par-dessus l'assistant de configuration, avec Maj + F10.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">02</span>Compte et mises à jour</div>
+    <h2>Compte administrateur local et mises à jour</h2>
+    <ol class="steps accent">
+        <li><b>Créer le compte administrateur local</b>Compte commun à tous les PC de l'entreprise&nbsp;: identifiant et mot de passe <span class="masked"><i class="fas fa-lock" aria-hidden="true"></i>masqués · version publique</span></li>
+        <li><b>Une fois sur le bureau, connecter le PC au réseau</b>Câble Ethernet ou Wi-Fi.</li>
+        <li><b>Installer toutes les mises à jour</b><span class="path">Paramètres › Windows Update › Rechercher des mises à jour</span>, puis redémarrer et recommencer jusqu'à ce qu'il n'y en ait plus.</li>
+    </ol>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">03</span>Nommage</div>
+    <h2>Nommer le poste</h2>
+    <p>Chaque PC est nommé selon son entité&nbsp;: préfixe de l'entité, année, numéro d'ordre, par exemple <code>ENT-2026-01</code>. Grâce à ce nom, on retrouve facilement le poste dans Intune avec ses informations complémentaires&nbsp;: journaux de connexion, utilisateur associé…</p>
+    <p class="path-line"><span class="code">Paramètres</span>›<span class="code">Système</span>›<span class="code">Informations système</span>›<span class="code">Renommer ce PC</span>puis redémarrer.</p>
+</section>
+
+<section class="sec">
+    <div class="kicker"><span class="num">04</span>Entra ID</div>
+    <h2>Joindre le PC à Microsoft Entra ID</h2>
+    <p class="intro">La jonction à Microsoft Entra ID inscrit automatiquement le PC dans Intune&nbsp;:</p>
+    <ol class="steps">
+        <li><b>Ouvrir l'accès professionnel</b><span class="path">Paramètres › Comptes › Accès professionnel ou scolaire</span>, puis cliquer sur «&nbsp;Se connecter&nbsp;».</li>
+        <li><b>Choisir «&nbsp;Joindre cet appareil à Microsoft Entra ID&nbsp;»</b>Lien situé sous «&nbsp;Actions alternatives&nbsp;».</li>
+        <li><b>Saisir l'adresse e-mail professionnelle et le mot de passe</b>Puis confirmer l'organisation en cliquant sur «&nbsp;Joindre&nbsp;».</li>
+        <li><b>Vérifier dans Intune</b>Le PC apparaît dans le centre d'administration Intune (<span class="path">Appareils › Windows</span>) avec le nom qui lui a été attribué et l'utilisateur du poste.</li>
+    </ol>
+    <div class="shots">
+        <figure>
+            <div class="shot"><img src="img/intune-acces-pro.png" alt="Paramètres Windows, Accès professionnel ou scolaire : compte professionnel connecté, appareil géré par l'organisation (adresse et organisation masquées)."></div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Sur le PC&nbsp;: le compte professionnel est connecté et l'appareil est géré par l'organisation.</figcaption>
+        </figure>
+        <figure>
+            <div class="shot"><img src="img/intune-appareils.png" alt="Centre d'administration Intune, appareils Windows : le poste apparaît, géré par Intune, propriété Entreprise, conforme (nom du poste masqué)."></div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Dans Intune&nbsp;: le poste apparaît, géré par Intune et conforme.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">05</span>Collaborateur</div>
+    <h2>Première session du collaborateur</h2>
+    <ol class="steps accent">
+        <li><b>Changer de session</b>Se déconnecter du compte administrateur, choisir «&nbsp;Autre utilisateur&nbsp;» et se connecter avec le compte du nouveau collaborateur.</li>
+        <li><b>Suivre l'installation initiale et configurer le code PIN</b>Le code PIN sert à déverrouiller le PC.</li>
+        <li><b>Valider la demande de Microsoft Authenticator</b>La double authentification doit avoir été configurée dans Microsoft Entra ID (méthode d'authentification). Sinon, la configurer en ajoutant un numéro de téléphone, sur lequel un code de vérification est envoyé.</li>
+        <li><b>Lancer Teams, Outlook et OneDrive</b>Ils se synchronisent automatiquement.</li>
+    </ol>
+    <div class="callout">
+        <span class="ico"><i class="fas fa-circle-info" aria-hidden="true"></i></span>
+        <div><span class="label">Applications</span>
+        <p>Le PC étant inscrit dans Intune, les applications et logiciels s'installent automatiquement. Pour tout nouveau logiciel, demander au super administrateur une exception sur ce poste&nbsp;: sans elle, le téléchargement reste possible mais l'installation est bloquée.</p></div>
+    </div>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">06</span>Réattribution</div>
+    <h2>Réattribuer un PC d'entreprise</h2>
+    <p>Si le PC a déjà servi et doit être attribué à un nouveau collaborateur, supprimer d'abord l'ancien compte enregistré sur l'ordinateur. Sinon, un doublon apparaît dans Intune&nbsp;: le PC est associé à la fois à l'ancien et au nouvel utilisateur.</p>
+    <div class="callout warn">
+        <span class="ico"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i></span>
+        <div><span class="label">Bonne pratique</span>
+        <p>À chaque départ d'un collaborateur, déconnecter et supprimer son compte du PC avant de le réattribuer.</p></div>
+    </div>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">+</span>Pour aller plus loin</div>
+    <h2>Axes d'amélioration proposés</h2>
+    <div class="grid-2 tips">
+        <div class="card">
+            <div class="card-head"><span class="ico dark"><i class="fas fa-key" aria-hidden="true"></i></span><div><h3>Windows LAPS</h3><span class="sub">Mot de passe admin unique par poste</span></div></div>
+            <p>Un compte administrateur commun est pratique, mais si son mot de passe fuit, tous les PC sont exposés. Avec Windows LAPS piloté par Intune, chaque PC a son propre mot de passe administrateur, renouvelé automatiquement et sauvegardé dans Microsoft Entra ID.</p>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico cyan"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></span><div><h3>Windows Autopilot</h3><span class="sub">Enrôlement dès le premier démarrage</span></div></div>
+            <p>En enregistrant l'empreinte matérielle des PC dans Intune, la jonction à Entra ID et l'inscription se font directement pendant l'assistant de configuration, avec le compte du collaborateur&nbsp;: plus de compte local ni de contournement réseau.</p>
+        </div>
+    </div>
+    <div class="end single">
+        <i class="fas fa-shield-halved" aria-hidden="true"></i><span><b>Version publique</b>&nbsp;: identifiants, adresses, noms de postes et d'organisation masqués. Mise à jour de la procédure interne (mars 2026), complétée des étapes 01 à 03.</span>
+    </div>
+</section>
+
+</body>
+</html>

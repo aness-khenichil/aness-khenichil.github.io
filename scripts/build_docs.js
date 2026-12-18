@@ -1,6 +1,8 @@
 // Génère les documents PDF à partir de leurs sources HTML (documents/sources/), avec l'identité du site :
 //   documents/sources/teams-rooms/procedure.html -> documents/projets/teams-rooms-procedure-deploiement.pdf
 //   documents/sources/teams-rooms/guide.html     -> documents/projets/teams-rooms-guide-utilisateur.pdf
+//   documents/sources/intune/procedure.html      -> documents/projets/intune-procedure-enrolement.pdf
+//   documents/sources/uniflow/procedure.html     -> documents/projets/uniflow-procedure-deploiement.pdf
 // Avant d'écrire chaque PDF, vérifie que les polices et les images sont chargées et qu'aucune donnée
 // sensible n'apparaît dans le texte (adresse e-mail, mot de passe en clair, identifiant de réunion).
 // Les photos de documents/sources/*/img/ doivent déjà être anonymisées (zones masquées dans l'image).
@@ -10,12 +12,16 @@ const { chromium } = require('playwright');
 const DOCS = [
     ['teams-rooms/procedure.html', 'teams-rooms-procedure-deploiement.pdf'],
     ['teams-rooms/guide.html', 'teams-rooms-guide-utilisateur.pdf'],
+    ['intune/procedure.html', 'intune-procedure-enrolement.pdf'],
+    ['uniflow/procedure.html', 'uniflow-procedure-deploiement.pdf'],
 ];
 // Ce qui ne doit jamais apparaître dans un document publié
 const SENSITIVE = [
     [/[\w.+-]+@[\w-]+\.[a-z]{2,}/i, 'adresse e-mail'],
     [/\b[A-Za-z]+20\d\d[!@#$%&*?]/, 'mot de passe du type Mot2026!'],
     [/\b\d{3}(?: \d{3}){4}\b/, 'identifiant de réunion Teams'],
+    [/\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b/i, "identifiant (GUID) d'application ou de tenant"],
+    [/\b[\w-]+\.onmicrosoft\.com\b/i, 'nom de tenant Microsoft 365'],
 ];
 const FONTS = ['Inter', 'Syncopate', 'JetBrains Mono'];
 (async () => {
