@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:46+00:00",
+ "updated": "2026-12-18T21:07+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "date": "2026-12-18T20:12:09+00:00",
+   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "date": "2026-12-18T19:54:51+00:00",
+   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "theme": false
+  },
   {
    "source": "Zataz",
    "title": "Booking.com : alerte sur les données d’identité",
@@ -34,11 +50,35 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+   "link": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+   "date": "2026-12-18T14:55:00+00:00",
+   "summary": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère pouvoir la maîtriser en 2027 après des…",
+   "theme": false
+  },
+  {
    "source": "Zataz",
    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
    "link": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
    "date": "2026-12-18T13:31:00+00:00",
    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+   "link": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
+   "date": "2026-12-18T12:24:00+00:00",
+   "summary": "Encore à l’état de projet personnel, CetraFS est un système de fichiers partagé Open source. Il permet à des clusters Proxmox ou KVM d’utiliser une baie SAN comme le faisait VMFS sous VMware, sans réseau de…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "IAM : 6 tendances à surveiller en 2027",
+   "link": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
+   "date": "2026-12-18T11:59:00+00:00",
+   "summary": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des identités non humaines.",
    "theme": false
   },
   {
@@ -51,7 +91,7 @@
   },
   {
    "source": "LeMagIT",
-   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l'énergie polonais dans la tourmente",
+   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
    "link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
    "date": "2026-12-18T11:15:00+00:00",
    "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
@@ -111,22 +151,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
    "date": "2026-12-17T20:19:23+00:00",
    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "date": "2026-12-17T19:24:00+00:00",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "date": "2026-12-17T17:32:37+00:00",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
    "theme": false
   },
   {
@@ -191,30 +215,6 @@
    "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
    "date": "2026-12-17T11:40:00+00:00",
    "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "GIPHAR ou les surprises d’un déploiement S/4",
-   "link": "https://www.lemagit.fr/etude/GIPHAR-ou-les-surprises-dun-deploiement-S-4",
-   "date": "2026-12-17T11:33:00+00:00",
-   "summary": "La coopérative pharmaceutique a basculé sur S/4HANA sans heurt et dans son budget. Mais entre un OMS à remplacer, une BI à déménager et des licences à optimiser, le projet s’est révélé plus « costaud » que prévu. Retour…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Databricks lève 4 milliards de dollars et libère son ontologie",
-   "link": "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie",
-   "date": "2026-12-17T11:09:00+00:00",
-   "summary": "Le 16 décembre, l’éditeur californien a dévoilé une énième collecte de fonds et repousse à nouveau son introduction en bourse. La somme récoltée doit financer la recherche et le développement consacrés à Unity Ontology,…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Comment une architecture cloud native gère le stockage persistant",
-   "link": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
-   "date": "2026-12-17T10:25:00+00:00",
-   "summary": "Une compréhension approfondie du fonctionnement des applications containerisées en matière de stockage des données est nécessaire pour faire évoluer l’infrastructure informatique d’une entreprise vers une architecture…",
    "theme": false
   },
   {
