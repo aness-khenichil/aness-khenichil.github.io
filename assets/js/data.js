@@ -377,15 +377,18 @@ window.REALISATIONS = [
         title: { fr: 'Déploiement de 3 salles de réunion Microsoft Teams Rooms', en: 'Deploying 3 Microsoft Teams Rooms meeting rooms' },
         period: { fr: '09/26', en: 'Sep 2026' },
         comps: ['C1', 'C4', 'C5'],
-        techs: ['Microsoft Teams Rooms', { fr: 'Logitech (caméra + Tap IP)', en: 'Logitech (camera + Tap IP)' }, 'Microsoft 365', 'Teams Rooms Pro'],
-        summary: { fr: 'Équipement de trois salles de réunion en visioconférence Teams : installation du matériel Logitech, création des comptes et attribution des licences.', en: 'Equipped three meeting rooms for Teams video conferencing: installed the Logitech hardware, created the accounts and assigned the licenses.' },
+        techs: ['Microsoft Teams Rooms', 'Logitech Rally Bar Huddle', 'Logitech Tap IP', 'Microsoft 365', 'Teams Rooms Pro'],
+        summary: { fr: 'Équipement de trois salles de réunion en visioconférence Teams : installation du matériel Logitech, création des comptes, attribution des licences, puis rédaction de la procédure de déploiement et du guide utilisateur.', en: 'Equipped three meeting rooms for Teams video conferencing: installed the Logitech hardware, created the accounts, assigned the licenses, then wrote the deployment procedure and the user guide.' },
         context: { fr: 'Chez QSRP : les salles de réunion devaient permettre de lancer une réunion Teams directement depuis la salle, sans ordinateur portable.', en: 'At QSRP: the meeting rooms needed to start a Teams meeting directly from the room, without a laptop.' },
         goals: { fr: 'Rendre les 3 salles opérationnelles pour la visioconférence et simples à utiliser pour les collaborateurs.', en: 'Make the 3 rooms ready for video conferencing and easy for staff to use.' },
         done: {
-            fr: ["Installation et raccordement de la caméra Logitech et de l'écran tactile Logitech Tap IP dans chaque salle", 'Création d’un compte de ressource Microsoft 365 par salle', 'Attribution de la licence Microsoft Teams Rooms Pro', "Tests d'appel et de partage d'écran avant la mise en service"],
-            en: ['Installed and connected the Logitech camera and the Logitech Tap IP touch controller in each room', 'Created one Microsoft 365 resource account per room', 'Assigned the Microsoft Teams Rooms Pro license', 'Tested calls and screen sharing before go-live']
+            fr: ["Installation et raccordement de la barre vidéo Logitech Rally Bar Huddle (HDMI, réseau) et de la console tactile Logitech Tap IP alimentée en PoE, dans chaque salle", 'Création d’un compte de ressource Microsoft 365 par salle', 'Attribution de la licence Microsoft Teams Rooms Pro', "Initialisation de la caméra par son portail web local (LNA) : mot de passe d'administration, mise à jour CollabOS, choix de la plateforme Microsoft Teams", 'Appairage de la console Tap IP avec la barre vidéo, sur le même réseau (VLAN)', "Tests d'appel et de partage d'écran avant la mise en service", 'Rédaction de la procédure technique de déploiement et d’un guide utilisateur illustré pour les collaborateurs'],
+            en: ['Installed and connected the Logitech Rally Bar Huddle video bar (HDMI, network) and the PoE-powered Logitech Tap IP touch console in each room', 'Created one Microsoft 365 resource account per room', 'Assigned the Microsoft Teams Rooms Pro license', 'Set up the camera through its local web portal (LNA): admin password, CollabOS update, Microsoft Teams as the platform', 'Paired the Tap IP console with the video bar on the same network (VLAN)', 'Tested calls and screen sharing before go-live', 'Wrote the technical deployment procedure and an illustrated user guide for staff']
         },
-        links: []
+        links: [
+            { kind: 'doc', label: { fr: 'Procédure de déploiement (PDF)', en: 'Deployment procedure (PDF, French)' }, href: 'documents/projets/teams-rooms-procedure-deploiement.pdf' },
+            { kind: 'doc', label: { fr: 'Guide utilisateur (PDF)', en: 'User guide (PDF, French)' }, href: 'documents/projets/teams-rooms-guide-utilisateur.pdf' }
+        ]
     },
     {
         slug: 'comptes-microsoft-365',
