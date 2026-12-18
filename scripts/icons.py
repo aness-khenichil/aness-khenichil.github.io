@@ -1,9 +1,12 @@
-"""Génère assets/css/icons.css : seulement les icônes Font Awesome utilisées par le site.
+"""Génère les feuilles d'icônes : seulement les icônes Font Awesome réellement utilisées.
+
+- assets/css/icons.css : icônes du site ;
+- documents/sources/icons.css : icônes des sources HTML des documents PDF (scripts/build_docs.js).
 
 Chaque icône est dessinée en CSS avec un masque SVG intégré : plus de police d'icônes ni de CDN
 à télécharger, et le balisage reste le même (<i class="fas fa-globe" aria-hidden="true"></i>).
 
-Usage, après avoir ajouté ou retiré une icône dans le site :
+Usage, après avoir ajouté ou retiré une icône dans le site ou dans un document :
     npm install @fortawesome/fontawesome-free@6.4.0
     python3 scripts/icons.py node_modules/@fortawesome/fontawesome-free
 """
@@ -17,6 +20,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES = [ROOT / 'index.html', ROOT / '404.html', *sorted(ROOT.glob('projets/*.html')),
            *sorted(ROOT.glob('assets/js/*.js')), ROOT / 'projets/slides.js']
 OUT = ROOT / 'assets/css/icons.css'
+DOC_SOURCES = sorted(ROOT.glob('documents/sources/**/*.html'))
+DOC_OUT = ROOT / 'documents/sources/icons.css'
 # Classes de Font Awesome qui modifient une icône au lieu d'en désigner une
 MODIFIERS = {
     'fa-rotate-90': 'transform:rotate(90deg)',
@@ -33,8 +38,13 @@ def main(package):
     meta = json.loads((pathlib.Path(package) / 'metadata/icon-families.json').read_text(encoding='utf-8'))
     version = json.loads((pathlib.Path(package) / 'package.json').read_text(encoding='utf-8'))['version']
     alias = {a: name for name, v in meta.items() for a in ((v.get('aliases') or {}).get('names') or [])}
+    build(meta, version, alias, SOURCES, OUT, 'le site')
+    if DOC_SOURCES:
+        build(meta, version, alias, DOC_SOURCES, DOC_OUT, 'les documents PDF')
 
-    text = '\n'.join(p.read_text(encoding='utf-8') for p in SOURCES if p.exists())
+
+def build(meta, version, alias, sources, out, label):
+    text = '\n'.join(p.read_text(encoding='utf-8') for p in sources if p.exists())
     names = sorted(set(re.findall(r'\bfa-[a-z0-9]+(?:-[a-z0-9]+)*', text)) - set(MODIFIERS) - IGNORED)
     used_regular = set(re.findall(r'\bfar\s+(fa-[a-z0-9-]+)', text))
     used_brands = set(re.findall(r'\bfab\s+(fa-[a-z0-9-]+)', text))
@@ -68,7 +78,7 @@ def main(package):
     css = [
         f'/* Font Awesome Free {version} by @fontawesome - https://fontawesome.com',
         ' * Icônes sous licence CC BY 4.0 (https://fontawesome.com/license/free).',
-        ' * Fichier généré par scripts/icons.py : seulement les icônes utilisées par le site, dessinées par un masque SVG. */',
+        f' * Fichier généré par scripts/icons.py : seulement les icônes utilisées par {label}, dessinées par un masque SVG. */',
         '.fas,.far,.fab{display:inline-block;width:calc(var(--fa-w,1)*1em);height:1em;vertical-align:-.125em;flex-shrink:0;font-style:normal;'
         'background-color:currentColor;-webkit-mask:var(--fa-i) center/contain no-repeat;mask:var(--fa-i) center/contain no-repeat;'
         '-webkit-print-color-adjust:exact;print-color-adjust:exact}',
@@ -76,8 +86,8 @@ def main(package):
         *[f'.{m}{{{MODIFIERS[m]}}}' for m in used_modifiers],
         *rules,
     ]
-    OUT.write_text('\n'.join(css) + '\n', encoding='utf-8')
-    print(f'{OUT.relative_to(ROOT)} : {len(names)} icônes, {len(used_modifiers)} modificateur(s), {OUT.stat().st_size // 1024} Ko')
+    out.write_text('\n'.join(css) + '\n', encoding='utf-8')
+    print(f'{out.relative_to(ROOT)} : {len(names)} icônes, {len(used_modifiers)} modificateur(s), {out.stat().st_size // 1024} Ko')
 
 
 if __name__ == '__main__':

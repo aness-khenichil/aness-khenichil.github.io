@@ -32,15 +32,17 @@ Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais 
 | `assets/js/boot.js` | Langue, thème et écran de démarrage appliqués avant l'affichage |
 | `sw.js`, `manifest.webmanifest` | Mode hors ligne (service worker) et application installable |
 | `projets/` | Présentations des projets (salle de formation, plateforme d'examen, Active Directory, StratAdvise), en français et en anglais ; `projets/vendor/reveal/` contient reveal.js 4.3.1 |
-| `documents/` | CV (français et anglais), tableau de synthèse E5, dossiers des projets E6, certificats Cisco |
+| `documents/` | CV (français et anglais), tableau de synthèse E5, dossiers des projets E6, procédure et guide utilisateur des salles Teams Rooms (versions publiques anonymisées), certificats Cisco |
+| `documents/sources/` | Sources HTML des documents PDF aux couleurs du site (procédure et guide Teams Rooms, photos déjà anonymisées) ; `docs.css` commun, `icons.css` généré par `scripts/icons.py` |
 | `images/` | Captures des projets, certificats, icône et image de partage |
 | `veille.json` | Articles du fil de veille, mis à jour automatiquement |
 | `scripts/veille.py` | Récupère les flux RSS de veille (lancé par GitHub Actions) |
 | `scripts/tableau.py` | Remplit le tableau de synthèse et génère le PDF |
 | `scripts/build_pdf.js` | Génère les deux CV en PDF à partir de `documents/cv.html` et `documents/cv-en.html` |
+| `scripts/build_docs.js` | Génère les PDF de `documents/projets/` à partir de `documents/sources/`, après avoir vérifié polices, images et absence de données sensibles |
 | `scripts/qr.py` | Place dans les CV le QR code qui mène au portfolio |
 | `scripts/domaine.py` | Change l'adresse du site partout en une seule commande |
-| `scripts/icons.py` | Régénère `assets/css/icons.css` avec les icônes utilisées |
+| `scripts/icons.py` | Régénère `assets/css/icons.css` (site) et `documents/sources/icons.css` (documents PDF) avec les icônes utilisées |
 | `scripts/offline.py` | Met à jour la liste des fichiers gardés pour le mode hors ligne (`sw.js`) |
 
 ## Modifier le contenu
@@ -66,6 +68,14 @@ node scripts/build_pdf.js
 ```
 
 Le script vérifie que chaque CV tient sur une page, régénère les deux PDF et met à jour le numéro de version des liens vers le CV (`…pdf?v=…` dans `index.html`, `assets/js/404.js` et `assets/js/main.js`) : les visiteurs voient tout de suite le nouveau CV au lieu de l'ancien gardé en cache par leur navigateur.
+
+**Les guides des salles Teams Rooms** : modifier `documents/sources/teams-rooms/procedure.html` ou `guide.html`, puis lancer :
+
+```bash
+node scripts/build_docs.js
+```
+
+Le script vérifie que les polices et les images sont chargées, et refuse de générer un PDF dont le texte contient une adresse e-mail, un mot de passe du type `Mot2026!` ou un identifiant de réunion Teams. Les photos de `documents/sources/teams-rooms/img/` sont déjà anonymisées (zones peintes dans l'image elle-même) : une nouvelle capture doit l'être avant d'être ajoutée.
 
 **Le lab E6** : les machines, les captures et les scénarios sont décrits en haut de `assets/js/lab.js` (valeurs `fr` et `en`). Chaque information vient des dossiers de réalisation des projets.
 

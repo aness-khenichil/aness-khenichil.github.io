@@ -20,7 +20,7 @@ CORE = ['./', 'index.html', 'manifest.webmanifest', 'favicon.svg', 'veille.json'
 
 # Tout ce que le site affiche ou propose au téléchargement, sauf les sources et les fichiers de travail
 EXTENSIONS = {'.html', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.webp', '.svg', '.woff2', '.pdf', '.xlsx', '.webmanifest'}
-EXCLUDED_DIRS = {'.git', '.github', 'scripts', 'node_modules', '__pycache__'}
+EXCLUDED_DIRS = {'.git', '.github', 'scripts', 'sources', 'node_modules', '__pycache__'}  # sources : HTML des documents PDF
 EXCLUDED = {'sw.js', 'documents/cv.html', 'documents/cv-en.html', 'images/og-image.jpg',
             'StratAdvise Infrastructure.html', 'adlivrable.html'}
 

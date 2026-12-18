@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide utilisateur · Salle de réunion Microsoft Teams</title>
+<!-- Source du PDF documents/projets/teams-rooms-guide-utilisateur.pdf : modifier ce fichier puis lancer
+     node scripts/build_docs.js (voir README). Les photos de img/ sont déjà anonymisées (zones masquées dans l'image). -->
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../icons.css">
+<link rel="stylesheet" href="../docs.css">
+<style>
+    @page {
+        size: A4; margin: 13mm 13mm 15mm;
+        @bottom-left { content: "Guide utilisateur · Salle de réunion Microsoft Teams · version publique"; font: 600 6.4pt 'JetBrains Mono', monospace; letter-spacing: .05em; color: #64748b; }
+        @bottom-right { content: counter(page) " / " counter(pages); font: 700 6.8pt 'JetBrains Mono', monospace; color: #c2410c; }
+    }
+    .hero .lead { max-width: 150mm; }
+    .hero .meta { gap: 2mm 6mm; }
+    .hero .meta dd { font-size: 8.2pt; }
+    ol.steps > li { padding-bottom: 2.3mm; line-height: 1.47; }
+    .sec { margin-top: 4.6mm; }
+    .points .card { padding: 3.2mm 3.8mm; }
+    .points .card-head { margin-bottom: 1.6mm; }
+    .points p { color: var(--muted); font-size: 8.8pt; }
+    .toc { margin-top: 4.5mm; }
+    .step { display: grid; grid-template-columns: 1fr 88mm; gap: 6mm; align-items: start; }
+    .step.narrow-img { grid-template-columns: 1fr 70mm; }
+    .step.photo-sm { grid-template-columns: 1fr 80mm; }
+    .warn-inline { display: block; padding: 1.7mm 2.8mm; border-radius: 2.4mm; border: 1px solid var(--accent-line); background: var(--accent-soft); }
+    .warn-inline b { color: var(--accent-ink); }
+    .end.single { justify-content: flex-start; align-items: center; gap: 2mm; }
+    .end.single .fas { color: var(--accent-ink); }
+    .step .intro { margin-bottom: 3.2mm; }
+    .result { display: flex; gap: 2mm; align-items: flex-start; margin-top: 1.2mm; padding: 2.4mm 3mm; border-radius: 2.6mm; background: #ecfdf3; color: #14532d; font-size: 8.6pt; }
+    .result .fas { color: var(--ok); margin-top: .7mm; }
+    .legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.2mm; }
+    .legend li { display: grid; grid-template-columns: 6.2mm 1fr; gap: 2.8mm; align-items: start; }
+    .legend .pin { position: static; transform: none; box-shadow: none; border-color: var(--accent-soft); }
+    .legend p { margin: .4mm 0 0; color: var(--muted); font-size: 8.8pt; line-height: 1.47; }
+    .legend p b { color: var(--ink); }
+    .legend p .fas { color: var(--accent-ink); font-size: 8pt; margin-right: 1mm; }
+    .tips .card { padding: 3.2mm 3.8mm; }
+    .tips .card p { color: var(--muted); font-size: 8.6pt; line-height: 1.45; }
+    .end { margin-top: 4.5mm; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <svg class="net" viewBox="0 0 340 250" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+        <g stroke="rgba(255,255,255,.13)" stroke-width="1">
+            <line x1="84" y1="58" x2="176" y2="30"/><line x1="176" y1="30" x2="262" y2="96"/><line x1="84" y1="58" x2="150" y2="150"/>
+            <line x1="150" y1="150" x2="262" y2="96"/><line x1="262" y1="96" x2="322" y2="40"/><line x1="262" y1="96" x2="306" y2="196"/>
+        </g>
+        <g fill="#ff6b00"><circle cx="262" cy="96" r="3.4"/><circle cx="84" cy="58" r="2.4"/><circle cx="306" cy="196" r="2.2"/></g>
+        <g fill="#00d4ff"><circle cx="176" cy="30" r="3"/><circle cx="150" cy="150" r="3"/><circle cx="322" cy="40" r="2.2"/></g>
+        <g fill="none" stroke-width="1"><circle cx="262" cy="96" r="8" stroke="rgba(255,107,0,.35)"/><circle cx="150" cy="150" r="8" stroke="rgba(0,212,255,.35)"/></g>
+    </svg>
+    <div class="brand">
+        <span class="monogram" aria-hidden="true">A<span>K</span></span>
+        <span class="brand-name">Aness <span>Khenichil</span></span>
+        <span class="doc-type">Guide utilisateur</span>
+    </div>
+    <p class="status"><span class="dot"></span>Salles de réunion · Microsoft Teams Rooms</p>
+    <h1>Salle de réunion<br><span class="accent">Microsoft Teams</span></h1>
+    <p class="lead">Barre vidéo <strong>Logitech Rally Bar Huddle</strong> et console tactile <strong>Logitech Tap IP</strong> : réserver, rejoindre une réunion, partager son écran sans fil et piloter l'appel.</p>
+    <dl class="meta">
+        <div><dt>Rédaction</dt><dd><i class="fas fa-user-pen" aria-hidden="true"></i>Aness Khenichil, alternant IT</dd></div>
+        <div><dt>Date</dt><dd><i class="fas fa-calendar" aria-hidden="true"></i>Septembre 2026</dd></div>
+        <div><dt>Public</dt><dd><i class="fas fa-users" aria-hidden="true"></i>Tous les collaborateurs</dd></div>
+        <div><dt>Version</dt><dd><i class="fas fa-shield-halved" aria-hidden="true"></i>Publique, anonymisée</dd></div>
+    </dl>
+</header>
+
+<section>
+    <div class="kicker"><span class="num">Intro</span>Bienvenue</div>
+    <h2>Votre salle en 3 points</h2>
+    <p class="intro">Votre salle de réunion est équipée de Microsoft Teams Rooms. Le système est pensé pour être le plus simple possible :</p>
+    <div class="grid-3 points">
+        <div class="card">
+            <div class="card-head"><span class="ico dark"><i class="fas fa-video" aria-hidden="true"></i></span><h3>La barre vidéo</h3></div>
+            <p>Caméra intelligente, microphones et haut-parleurs, installés directement sous la télévision.</p>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico cyan"><i class="fas fa-tablet-screen-button" aria-hidden="true"></i></span><h3>La console tactile</h3></div>
+            <p>Toutes les actions se font depuis l'écran tactile posé sur la table (Logitech Tap IP).</p>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico"><i class="fas fa-wifi" aria-hidden="true"></i></span><h3>Zéro câble sur la table</h3></div>
+            <p>Aucun câble HDMI n'est nécessaire : le partage d'écran se fait à 100 % sans fil depuis votre ordinateur portable.</p>
+        </div>
+    </div>
+    <div class="chips toc">
+        <span class="chip"><span class="n">1</span>Réserver</span>
+        <span class="chip"><span class="n">2</span>Rejoindre</span>
+        <span class="chip"><span class="n">3</span>Réunion immédiate</span>
+        <span class="chip"><span class="n">4</span>Partager son écran</span>
+        <span class="chip"><span class="n">5</span>Pendant la réunion</span>
+        <span class="chip"><span class="n">+</span>Astuces</span>
+    </div>
+</section>
+
+<section class="sec">
+    <div class="kicker"><span class="num">Étape 1</span>Sur votre ordinateur</div>
+    <h2>Réserver la salle</h2>
+    <div class="step">
+        <div>
+            <p class="intro">Depuis Outlook ou Teams, pour que votre réunion apparaisse automatiquement sur l'écran tactile à votre arrivée :</p>
+            <ol class="steps accent">
+                <li>Ouvrez votre calendrier Outlook ou Microsoft Teams et cliquez sur « Nouvel événement » ou « Nouvelle réunion ».</li>
+                <li>Renseignez le titre, la date et l'horaire souhaités.</li>
+                <li>Ajoutez vos collègues puis, dans le champ « Salle » ou « Lieu », choisissez une salle dont le nom commence par « Paris » (par exemple « Paris O'Boss »).</li>
+                <li>Envoyez l'invitation : la salle accepte automatiquement votre créneau.</li>
+            </ol>
+        </div>
+        <figure>
+            <div class="shot">
+                <img src="img/outlook-reservation.png" alt="Nouvelle réunion dans Outlook : la saisie de « paris » dans le champ Lieu propose les salles disponibles.">
+                <span class="pin" style="left: 26.3%; top: 43.7%">2</span>
+                <span class="pin" style="left: 21.4%; top: 62.5%">3</span>
+                <span class="pin" style="left: 14.1%; top: 8.7%">4</span>
+            </div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Dans le champ « Lieu », tapez « Paris » puis choisissez la salle parmi les suggestions.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec page-break">
+    <div class="kicker"><span class="num">Étape 2</span>Sur la console · en 1 clic</div>
+    <h2>Rejoindre une réunion planifiée</h2>
+    <div class="step">
+        <div>
+            <p class="intro">Lorsque vous arrivez dans la salle :</p>
+            <ol class="steps accent">
+                <li>Regardez la console tactile Logitech Tap IP posée sur la table.</li>
+                <li>Votre réunion s'affiche automatiquement, avec le nom de l'organisateur et l'horaire.</li>
+                <li>Appuyez simplement sur le gros bouton bleu « Rejoindre ».</li>
+                <li>La caméra et les micros s'activent instantanément : vous êtes en ligne avec vos collègues !</li>
+            </ol>
+        </div>
+        <figure>
+            <div class="shot">
+                <img src="img/tap-accueil-reservee.jpg" alt="Écran d'accueil de la console Tap IP : la réunion réservée s'affiche à droite avec le bouton bleu Rejoindre.">
+                <span class="pin" style="left: 53.8%; top: 20.1%">2</span>
+                <span class="pin" style="left: 76%; top: 40.5%">3</span>
+            </div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Écran d'accueil de la console : la réunion réservée et le bouton « Rejoindre ».</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec">
+    <div class="kicker"><span class="num">Étape 3</span>Sur la console · sans réservation</div>
+    <h2>Lancer une réunion immédiate</h2>
+    <div class="step">
+        <div>
+            <p class="intro">Si la salle est libre et que vous voulez passer un appel imprévu :</p>
+            <ol class="steps accent">
+                <li>Sur l'écran d'accueil de la console, appuyez sur « Réunion instantanée » (icône caméra) ou sur « Appeler ».</li>
+                <li>Tapez le nom ou l'adresse e-mail de votre contact dans la barre de recherche.</li>
+                <li>Appuyez sur son nom pour lancer l'appel vidéo.</li>
+                <li>Vous pouvez aussi réserver la salle sur place avec le bouton vert « Réserver ».</li>
+            </ol>
+        </div>
+        <figure>
+            <div class="shot">
+                <img src="img/tap-accueil-disponible.jpg" alt="Écran d'accueil de la console Tap IP quand la salle est libre : boutons Réunion instantanée, Appeler et bouton vert Réserver.">
+                <span class="pin" style="left: 23%; top: 42.7%">1</span>
+                <span class="pin" style="left: 34%; top: 42%">1</span>
+                <span class="pin" style="left: 86.6%; top: 36.1%">4</span>
+            </div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Salle libre : le créneau en cours est « Disponible » et le bouton vert « Réserver » apparaît.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec page-break">
+    <div class="kicker"><span class="num">Étape 4</span>Sur votre ordinateur</div>
+    <h2>Partager son écran sans fil</h2>
+    <div class="step narrow-img">
+        <div>
+            <p class="intro">Aucun câble n'est nécessaire sur la table : tout passe par l'application Teams de votre ordinateur.</p>
+            <ol class="steps accent">
+                <li>Sur votre PC portable, ouvrez Microsoft Teams et rejoignez la même réunion.</li>
+                <li><span class="warn-inline"><b>Très important : coupez le micro et le son des haut-parleurs de votre ordinateur.</b> Le son et la voix doivent passer uniquement par les équipements de la salle, pour éviter tout sifflement ou effet d'écho (effet Larsen).</span></li>
+                <li>Dans la barre d'outils Teams, cliquez sur « Partager » (le rectangle avec une flèche vers le haut).</li>
+                <li>Choisissez de partager tout votre écran ou seulement une fenêtre (présentation PowerPoint, page web, document).</li>
+                <li>Votre affichage apparaît immédiatement sur la télévision de la salle et sur les écrans des participants à distance.</li>
+            </ol>
+        </div>
+        <figure>
+            <div class="shot">
+                <img src="img/teams-partage.png" alt="Barre d'outils de Teams sur le PC : menu Partager ouvert sur l'option Écran, fenêtre ou onglet ; caméra et micro du PC coupés.">
+                <span class="pin" style="left: 92%; top: 33%">3</span>
+                <span class="pin" style="left: 6.5%; top: 52.5%">4</span>
+            </div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Dans Teams sur le PC : « Partager », puis « Écran, fenêtre ou onglet ». Ici, la caméra et le micro du PC sont bien coupés.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec">
+    <div class="kicker"><span class="num">Étape 5</span>Sur la console</div>
+    <h2>Les commandes pendant la réunion</h2>
+    <div class="step photo-sm">
+        <div>
+        <p class="intro">Pendant toute la réunion, l'écran tactile posé sur la table sert de télécommande :</p>
+        <ul class="legend">
+            <li><span class="pin">1</span><p><b><i class="fas fa-microphone-slash" aria-hidden="true"></i>Microphone :</b> appuyez sur l'icône micro pour couper votre voix (l'icône devient rouge). Réappuyez pour parler.</p></li>
+            <li><span class="pin">2</span><p><b><i class="fas fa-video" aria-hidden="true"></i>Caméra :</b> allume ou éteint la caméra de la salle.</p></li>
+            <li><span class="pin">3</span><p><b><i class="fas fa-volume-high" aria-hidden="true"></i>Volume (+ et −) :</b> monte ou baisse le son des haut-parleurs situés sous l'écran.</p></li>
+            <li><span class="pin">4</span><p><b><i class="fas fa-phone-slash" aria-hidden="true"></i>Raccrocher :</b> le bouton rouge, à appuyer à la fin pour couper l'appel et libérer la salle.</p></li>
+        </ul>
+        </div>
+        <figure>
+            <div class="shot">
+                <img src="img/tap-en-reunion.jpg" alt="Console Tap IP pendant une réunion : liste des participants et barre de commandes en bas (volume, caméra, micro, raccrocher).">
+                <span class="pin" style="left: 82.9%; top: 72.5%">1</span>
+                <span class="pin" style="left: 73.3%; top: 72.5%">2</span>
+                <span class="pin" style="left: 63%; top: 72.5%">3</span>
+                <span class="pin" style="left: 95.6%; top: 82.9%">4</span>
+            </div>
+            <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Console pendant une réunion : la barre de commandes se trouve en bas de l'écran.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">+</span>Bonnes pratiques</div>
+    <h2>Astuces</h2>
+    <div class="grid-3 tips">
+        <div class="card">
+            <div class="card-head"><span class="ico dark"><i class="fas fa-door-open" aria-hidden="true"></i></span><h3>Libérez la salle</h3></div>
+            <p>En quittant la pièce, appuyez toujours sur le bouton rouge « Raccrocher » : la salle est de nouveau indiquée comme disponible.</p>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico cyan"><i class="fas fa-qrcode" aria-hidden="true"></i></span><h3>Avec votre smartphone</h3></div>
+            <p>Scannez avec votre téléphone le QR code de l'écran d'accueil pour transférer une réunion mobile en cours vers les écrans et les micros de la salle.</p>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico"><i class="fas fa-ban" aria-hidden="true"></i></span><h3>Ne débranchez rien</h3></div>
+            <p>Ne débranchez ni la barre vidéo ni le câble HDMI.</p>
+        </div>
+    </div>
+    <div class="end single">
+        <i class="fas fa-shield-halved" aria-hidden="true"></i><span><b>Version publique</b> : adresses, noms, QR codes et codes de réunion sont masqués sur les captures.</span>
+    </div>
+</section>
+
+</body>
+</html>

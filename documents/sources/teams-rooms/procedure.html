@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procédure de déploiement · Logitech Rally Bar Huddle et Tap IP</title>
+<!-- Source du PDF documents/projets/teams-rooms-procedure-deploiement.pdf : modifier ce fichier puis lancer
+     node scripts/build_docs.js (voir README). Version publique : le mot de passe administrateur n'y figure pas. -->
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../icons.css">
+<link rel="stylesheet" href="../docs.css">
+<style>
+    @page {
+        size: A4; margin: 13mm 13mm 15mm;
+        @bottom-left { content: "Procédure de déploiement · Rally Bar Huddle et Tap IP · version publique"; font: 600 6.4pt 'JetBrains Mono', monospace; letter-spacing: .05em; color: #64748b; }
+        @bottom-right { content: counter(page) " / " counter(pages); font: 700 6.8pt 'JetBrains Mono', monospace; color: #c2410c; }
+    }
+    .diagram { margin: 0 0 3.5mm; padding: 3mm 4mm 2mm; border: 1px solid var(--line); border-radius: 3.5mm; background: var(--surface); }
+    .diagram svg { display: block; width: 100%; max-width: 150mm; height: auto; margin: 0 auto; }
+    .diagram .box { fill: #fff; stroke: var(--line-2); stroke-width: 1.2; }
+    .diagram .box.dark { fill: var(--dark); stroke: var(--dark); }
+    .diagram .t { font: 700 13px var(--font); fill: var(--ink); }
+    .diagram .s { font: 600 9.5px var(--mono); letter-spacing: .06em; fill: var(--faint); text-transform: uppercase; }
+    .diagram .dark-t { fill: #fff; }
+    .diagram .dark-s { fill: var(--dark-muted); }
+    .diagram .wire { stroke: var(--ink); stroke-width: 2; fill: none; }
+    .diagram .poe { stroke: var(--accent); stroke-width: 2.6; fill: none; }
+    .diagram .pair { stroke: var(--cyan-ink); stroke-width: 1.6; stroke-dasharray: 5 4; fill: none; }
+    .diagram .lab { font: 700 9.5px var(--mono); fill: var(--ink); letter-spacing: .04em; }
+    .diagram .lab.o { fill: var(--accent-ink); }
+    .diagram .lab.c { fill: var(--cyan-ink); }
+    .diagram .chipbg { fill: #fff; stroke: var(--line-2); stroke-width: 1; }
+    .cases { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 2mm; }
+    .cases .card { padding: 3.2mm 3.6mm; }
+    .cases .card-head { margin-bottom: 1.6mm; }
+    .cases .ico { width: 6.6mm; height: 6.6mm; font-size: 8.5pt; }
+    td .fas, td .fab { color: var(--accent-ink); margin-right: 1.4mm; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <svg class="net" viewBox="0 0 340 250" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+        <g stroke="rgba(255,255,255,.13)" stroke-width="1">
+            <line x1="70" y1="38" x2="168" y2="92"/><line x1="168" y1="92" x2="262" y2="48"/><line x1="168" y1="92" x2="214" y2="176"/>
+            <line x1="262" y1="48" x2="318" y2="122"/><line x1="214" y1="176" x2="318" y2="122"/><line x1="214" y1="176" x2="120" y2="214"/>
+            <line x1="318" y1="122" x2="300" y2="228"/>
+        </g>
+        <g fill="#ff6b00"><circle cx="168" cy="92" r="3.4"/><circle cx="318" cy="122" r="2.6"/><circle cx="120" cy="214" r="2.2"/></g>
+        <g fill="#00d4ff"><circle cx="262" cy="48" r="3"/><circle cx="214" cy="176" r="3.2"/><circle cx="70" cy="38" r="2"/><circle cx="300" cy="228" r="2.4"/></g>
+        <g fill="none" stroke-width="1"><circle cx="168" cy="92" r="8" stroke="rgba(255,107,0,.35)"/><circle cx="214" cy="176" r="8" stroke="rgba(0,212,255,.35)"/></g>
+    </svg>
+    <div class="brand">
+        <span class="monogram" aria-hidden="true">A<span>K</span></span>
+        <span class="brand-name">Aness <span>Khenichil</span></span>
+        <span class="doc-type">Standard d'exploitation informatique</span>
+    </div>
+    <p class="status"><span class="dot"></span>Procédure technique · Visioconférence</p>
+    <h1>Déploiement<br><span class="accent">Teams Rooms</span></h1>
+    <p class="lead"><strong>Logitech Rally Bar Huddle et Tap IP</strong> : installation matérielle, configuration par le portail web local (LNA) et intégration Microsoft Teams Rooms.</p>
+    <dl class="meta">
+        <div><dt>Rédaction</dt><dd><i class="fas fa-user-pen" aria-hidden="true"></i>Aness Khenichil, alternant IT</dd></div>
+        <div><dt>Date</dt><dd><i class="fas fa-calendar" aria-hidden="true"></i>Septembre 2026</dd></div>
+        <div><dt>Public</dt><dd><i class="fas fa-users" aria-hidden="true"></i>Équipe informatique</dd></div>
+        <div><dt>Version</dt><dd><i class="fas fa-shield-halved" aria-hidden="true"></i>Publique, anonymisée</dd></div>
+    </dl>
+</header>
+
+<div class="flow">
+    <div class="phase"><i class="fas fa-plug" aria-hidden="true"></i><span class="n">01</span><b>Matériel</b><span>Câblage de la barre vidéo et de la console</span></div>
+    <div class="phase"><i class="fas fa-user-gear" aria-hidden="true"></i><span class="n">02</span><b>Compte Teams</b><span>Salle et licence Teams Rooms Pro</span></div>
+    <div class="phase"><i class="fas fa-video" aria-hidden="true"></i><span class="n">03</span><b>Caméra</b><span>Portail web local (LNA) et CollabOS</span></div>
+    <div class="phase"><i class="fas fa-tablet-screen-button" aria-hidden="true"></i><span class="n">04</span><b>Tap IP</b><span>Appairage avec la barre vidéo</span></div>
+    <div class="phase"><i class="fas fa-list-check" aria-hidden="true"></i><span class="n">05</span><b>Recette</b><span>Contrôle de la salle avant mise en service</span></div>
+</div>
+
+<section class="sec">
+    <div class="kicker"><span class="num">01</span>Prérequis</div>
+    <h2>Architecture matérielle</h2>
+    <figure class="diagram">
+        <svg viewBox="0 0 700 236" role="img" aria-label="Schéma de raccordement : écran TV relié en HDMI à la Rally Bar Huddle ; Rally Bar Huddle et Tap IP reliés en RJ45 au switch de la salle, le Tap IP étant alimenté en PoE ; appairage CollabOS Relay sur le même VLAN.">
+            <!-- Liaisons -->
+            <line class="wire" x1="105" y1="64" x2="105" y2="104"/>
+            <line class="wire" x1="190" y1="134" x2="275" y2="134"/>
+            <line class="poe" x1="435" y1="134" x2="520" y2="134"/>
+            <line class="wire" x1="55" y1="164" x2="55" y2="186"/>
+            <path class="pair" d="M160 164 C 160 222, 600 222, 600 164"/>
+            <!-- Étiquettes des liaisons -->
+            <text class="lab" x="117" y="89">HDMI · port HDMI Out 1</text>
+            <text class="lab" x="232" y="125" text-anchor="middle">RJ45</text>
+            <text class="lab o" x="477" y="125" text-anchor="middle">RJ45 · PoE</text>
+            <text class="lab o" x="477" y="151" text-anchor="middle">802.3af/at</text>
+            <text class="lab c" x="380" y="229" text-anchor="middle">Appairage CollabOS Relay · même VLAN / sous-réseau</text>
+            <!-- Équipements -->
+            <rect class="box" x="20" y="10" width="170" height="54" rx="10"/>
+            <text class="t" x="36" y="34">Écran TV</text><text class="s" x="36" y="51">Affichage principal</text>
+            <rect class="box dark" x="20" y="104" width="170" height="60" rx="10"/>
+            <text class="t dark-t" x="36" y="130">Rally Bar Huddle</text><text class="s dark-s" x="36" y="148">Caméra · micros · HP</text>
+            <rect class="box" x="275" y="104" width="160" height="60" rx="10"/>
+            <text class="t" x="291" y="130">Switch d'entreprise</text><text class="s" x="291" y="148">VLAN de la salle</text>
+            <rect class="box dark" x="520" y="104" width="160" height="60" rx="10"/>
+            <text class="t dark-t" x="536" y="130">Tap IP</text><text class="s dark-s" x="536" y="148">Console de table</text>
+            <rect class="chipbg" x="20" y="186" width="128" height="24" rx="12"/>
+            <text class="lab" x="84" y="202" text-anchor="middle">Alimentation secteur</text>
+        </svg>
+        <figcaption><i class="fas fa-circle-info" aria-hidden="true"></i>Raccordement d'une salle. Le Tap IP n'a qu'un câble : le RJ45 lui apporte à la fois le réseau et l'alimentation (PoE).</figcaption>
+    </figure>
+    <div class="grid-2">
+        <div class="card">
+            <div class="card-head"><span class="ico dark"><i class="fas fa-video" aria-hidden="true"></i></span><div><h3>Rally Bar Huddle</h3><span class="sub">Caméra · barre tout-en-un</span></div></div>
+            <ul class="dots">
+                <li>Alimentation secteur via l'adaptateur dédié.</li>
+                <li>Câble HDMI vers l'écran d'affichage principal (TV).</li>
+                <li>Câble Ethernet RJ45 vers le switch d'entreprise.</li>
+                <li><strong>Outil indispensable :</strong> souris USB filaire branchée sur le port USB arrière.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico cyan"><i class="fas fa-tablet-screen-button" aria-hidden="true"></i></span><div><h3>Tap IP</h3><span class="sub">Contrôleur tactile · console de table</span></div></div>
+            <ul class="dots cyan">
+                <li><strong>Port RJ45 unique :</strong> il assure à la fois l'alimentation <strong>PoE (802.3af/at)</strong> et le réseau.</li>
+                <li>Doit impérativement être connecté sur le <strong>même VLAN / sous-réseau</strong> que la caméra.</li>
+                <li>Aucun câble USB nécessaire vers la caméra : la liaison se fait en IP.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="callout">
+        <span class="ico"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+        <div><span class="label">Astuce pratique de déploiement</span>
+        <p>Une <strong>souris USB branchée directement au dos de la Rally Bar Huddle</strong> est vivement conseillée : elle permet d'agir tout de suite sur l'écran TV lors de la première initialisation (écrans de bienvenue, validation des CGU, sélection du réseau) sans dépendre d'une télécommande.</p></div>
+    </div>
+</section>
+
+<section class="sec page-break">
+    <div class="kicker"><span class="num">02</span>Provisioning</div>
+    <h2>Compte Microsoft Teams (M365)</h2>
+    <p class="intro">Le système fonctionne en mode autonome (appliance CollabOS). Chaque salle doit être associée à une boîte aux lettres de salle et à une licence spécifique.</p>
+    <ol class="steps">
+        <li><b>Ouvrir le centre d'administration Microsoft 365</b><code>admin.microsoft.com</code>, avec un compte administrateur.</li>
+        <li><b>Ouvrir la liste des salles</b><span class="path">Ressources › Salles et équipements</span></li>
+        <li><b>Préparer la salle, selon le cas</b>
+            <div class="cases">
+                <div class="card soft">
+                    <div class="card-head"><span class="ico ok"><i class="fas fa-circle-check" aria-hidden="true"></i></span><h3>La salle existe déjà</h3></div>
+                    <p>Sélectionner la salle, ouvrir l'onglet <strong>Licences et applications</strong>, puis assigner la licence <strong>Microsoft Teams Rooms Pro</strong>.</p>
+                </div>
+                <div class="card soft">
+                    <div class="card-head"><span class="ico"><i class="fas fa-plus" aria-hidden="true"></i></span><h3>La salle n'existe pas</h3></div>
+                    <p>Cliquer sur <strong>Ajouter une salle de réunion</strong>, définir le nom usuel (par exemple « Salle Berlin ») et l'adresse de messagerie, générer un <strong>mot de passe fort</strong>, puis affecter la licence <strong>Teams Rooms Pro</strong>.</p>
+                </div>
+            </div>
+        </li>
+    </ol>
+</section>
+
+<section class="sec">
+    <div class="kicker"><span class="num">03</span>Caméra</div>
+    <h2>Initialisation et accès web local (LNA)</h2>
+    <p class="intro">Pour des raisons de sécurité et de conformité, la caméra s'initialise via son portail web intégré (Local Network Access).</p>
+    <table>
+        <thead><tr><th>Étape</th><th>Action</th><th>Détail · identifiants</th></tr></thead>
+        <tbody>
+            <tr><td class="k"><span class="n">1</span>Démarrage</td><td>Mettre sous tension la Rally Bar Huddle</td><td>La caméra démarre et affiche sur la TV son adresse IP locale, attribuée par DHCP.</td></tr>
+            <tr><td class="k"><span class="n">2</span>Connexion LNA</td><td>Ouvrir un navigateur sur le même réseau</td><td>Saisir <code>https://&lt;IP_DE_LA_CAMERA&gt;</code> et ignorer l'alerte de certificat SSL.</td></tr>
+            <tr><td class="k"><span class="n">3</span>Authentification</td><td>Identifiants d'usine</td><td>Utilisateur <code>admin</code> · mot de passe : les 5 derniers chiffres de l'adresse MAC / du nom d'hôte, affichés sur l'écran TV.</td></tr>
+            <tr><td class="k"><span class="n">4</span>Standardisation</td><td>Changement de mot de passe obligatoire</td><td>Définir le mot de passe administrateur standardisé : <span class="masked"><i class="fas fa-lock" aria-hidden="true"></i>masqué · version publique</span></td></tr>
+            <tr><td class="k"><span class="n">5</span>Paramétrage</td><td>Plateforme et mises à jour</td><td>Régler le fuseau horaire, lancer la mise à jour <strong>CollabOS</strong> et choisir le fournisseur <strong>Microsoft Teams</strong>.</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<section class="sec page-break">
+    <div class="kicker"><span class="num">04</span>Appairage</div>
+    <h2>Configuration du contrôleur Tap IP</h2>
+    <p class="intro">Une fois la Rally Bar Huddle à jour et sur l'écran d'accueil Teams, démarrer le Tap IP sur la table de réunion :</p>
+    <ol class="steps accent">
+        <li><b>Connexion Ethernet PoE</b>Relier le câble RJ45 : l'écran s'initialise automatiquement. Choisir la langue (français) et le fuseau horaire (Europe/Paris).</li>
+        <li><b>Sélection de la plateforme</b>Choisir l'environnement Microsoft Teams Rooms et accepter les éventuelles mises à jour du firmware CollabOS demandées par le contrôleur.</li>
+        <li><b>Mode appairage de la caméra (action physique)</b>Quand le Tap IP lance la recherche de périphériques, aller derrière la Rally Bar Huddle et maintenir le bouton Bluetooth / Reset enfoncé 5 secondes, jusqu'à ce que la LED bleue clignote.</li>
+        <li><b>Validation du jumelage</b>La caméra apparaît sur l'écran tactile du Tap IP : la sélectionner, puis confirmer le code d'association à 4 chiffres affiché sur l'écran TV.</li>
+        <li><b>Connexion au compte Microsoft Teams</b>Saisir l'adresse e-mail de la salle et son mot de passe, ou aller depuis un PC sur <code>microsoft.com/devicelogin</code> pour saisir le code d'authentification à 9 caractères.</li>
+    </ol>
+    <div class="callout warn">
+        <span class="ico"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i></span>
+        <div><span class="label">Attention · cohérence réseau et découverte IP</span>
+        <p>L'appairage entre le Tap IP et la Rally Bar Huddle passe par le protocole réseau <strong>CollabOS Relay</strong>. Si les deux équipements sont sur des VLAN séparés sans routage UDP multidiffusion ouvert, le Tap IP ne verra jamais la caméra, même après un appui sur le bouton Bluetooth.</p></div>
+    </div>
+</section>
+
+<section class="sec keep">
+    <div class="kicker"><span class="num">05</span>Recette</div>
+    <h2>État nominal et recette finale</h2>
+    <p class="intro">La salle est opérationnelle lorsque l'environnement de réunion présente les éléments suivants (à cocher avant la mise en service) :</p>
+    <div class="grid-2">
+        <div class="card">
+            <div class="card-head"><span class="ico dark"><i class="fas fa-tv" aria-hidden="true"></i></span><div><h3>Affichage TV</h3><span class="sub">Sortie HDMI</span></div></div>
+            <ul class="checklist">
+                <li>Nom officiel de la salle affiché en haut à gauche.</li>
+                <li>Heure exacte et calendrier des réunions du jour.</li>
+                <li>QR code Teams en bas de l'écran (connexion rapide depuis un smartphone, Cast sans fil).</li>
+            </ul>
+        </div>
+        <div class="card">
+            <div class="card-head"><span class="ico cyan"><i class="fas fa-tablet-screen-button" aria-hidden="true"></i></span><div><h3>Console tactile Tap IP</h3><span class="sub">Table de réunion</span></div></div>
+            <ul class="checklist">
+                <li>Boutons d'action rapide : Rejoindre, Appel, Partager.</li>
+                <li>Bouton tactile pour couper les micros et régler le volume.</li>
+                <li>Menu de contrôle du cadrage automatique RightSight.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="sec page-break keep">
+    <div class="kicker"><span class="num">06</span>Aide-mémoire</div>
+    <h2>Fiche synthétique et diagnostic</h2>
+    <table>
+        <thead><tr><th>Paramètre · problème</th><th>Valeur de référence · résolution</th></tr></thead>
+        <tbody>
+            <tr><td class="k"><i class="fas fa-key" aria-hidden="true"></i>Mot de passe admin standard</td><td><span class="masked"><i class="fas fa-lock" aria-hidden="true"></i>masqué · version publique</span> utilisé pour le portail LNA, les paramètres CollabOS et l'accès local.</td></tr>
+            <tr><td class="k"><i class="fab fa-microsoft" aria-hidden="true"></i>Licence requise (M365)</td><td><strong>Microsoft Teams Rooms Pro</strong> : la licence Basic ne prend pas en charge l'ensemble des fonctionnalités Android.</td></tr>
+            <tr><td class="k"><i class="fas fa-link" aria-hidden="true"></i>Bouton d'appairage</td><td>À l'arrière de la caméra : maintenir 5 secondes pour appairer le Tap IP.</td></tr>
+            <tr><td class="k"><i class="fas fa-plug-circle-xmark" aria-hidden="true"></i>Le Tap IP ne s'allume pas</td><td>Vérifier que le port du switch est bien configuré en PoE actif (802.3af, 15,4 W).</td></tr>
+            <tr><td class="k"><i class="fas fa-tv" aria-hidden="true"></i>Écran noir sur la TV</td><td>Vérifier le branchement sur le port <strong>HDMI Out 1</strong> de la caméra et la source active du téléviseur.</td></tr>
+        </tbody>
+    </table>
+    <div class="end">
+        <span><b>Documentation d'exploitation</b> · Visioconférence · Microsoft Teams Rooms</span>
+        <span>Version publique : le mot de passe administrateur a été retiré.</span>
+    </div>
+</section>
+
+</body>
+</html>
