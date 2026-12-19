@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:43+00:00",
+ "updated": "2026-12-19T15:52+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,70 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "date": "2026-12-19T15:26:32+00:00",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "date": "2026-12-19T15:17:34+00:00",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Leocare piraté : les données d’assurés dérobées",
+   "link": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+   "date": "2026-12-19T13:38:13+00:00",
+   "summary": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Jacquie et Michel : deux fuites affichées !",
+   "link": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+   "date": "2026-12-19T13:05:38+00:00",
+   "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+   "link": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+   "date": "2026-12-19T12:51:40+00:00",
+   "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+   "link": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+   "date": "2026-12-19T12:29:11+00:00",
+   "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Banque alimentaire : une fuite de données revendiquée",
+   "link": "https://www.zataz.com/banque-alimentaire-pirate/",
+   "date": "2026-12-19T11:42:24+00:00",
+   "summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Manifestations : les réseaux sociaux sous surveillance",
+   "link": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+   "date": "2026-12-19T11:19:45+00:00",
+   "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -74,14 +138,6 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-   "link": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-   "date": "2026-12-18T13:31:00+00:00",
-   "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
    "link": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
@@ -122,30 +178,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "date": "2026-12-18T10:20:40+00:00",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-   "link": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-   "date": "2026-12-18T10:06:09+00:00",
-   "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "date": "2026-12-18T09:16:32+00:00",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
    "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
@@ -154,51 +186,11 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-   "link": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-   "date": "2026-12-17T17:08:28+00:00",
-   "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-   "link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-   "date": "2026-12-17T16:28:19+00:00",
-   "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
    "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
    "date": "2026-12-17T15:08:21+00:00",
    "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "date": "2026-12-17T15:01:11+00:00",
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential…",
-   "theme": true
-  },
-  {
-   "source": "Zataz",
-   "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-   "link": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-   "date": "2026-12-17T15:00:09+00:00",
-   "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Vestiaire Collective : fuite de données d’anciens clients",
-   "link": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-   "date": "2026-12-17T13:34:28+00:00",
-   "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
    "theme": false
   },
   {
