@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:07+00:00",
+ "updated": "2026-12-19T10:43+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,22 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "date": "2026-12-18T22:41:27+00:00",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "date": "2026-12-18T21:11:31+00:00",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -130,27 +146,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "1Password links November security breach to fake job interview",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "date": "2026-12-18T08:13:51+00:00",
-   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
    "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
    "date": "2026-12-18T04:25:00+00:00",
    "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "date": "2026-12-17T20:19:23+00:00",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
    "theme": false
   },
   {
