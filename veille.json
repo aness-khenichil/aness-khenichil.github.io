@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:46+00:00",
+ "updated": "2026-12-20T16:06+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,14 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "date": "2026-12-20T15:26:44+00:00",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "theme": false
+  },
   {
    "source": "Zataz",
    "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
@@ -151,14 +159,6 @@
    "link": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
    "date": "2026-12-18T11:59:00+00:00",
    "summary": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des identités non humaines.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "date": "2026-12-18T11:24:48+00:00",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
    "theme": false
   },
   {
