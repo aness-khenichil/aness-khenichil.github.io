@@ -1,14 +1,152 @@
 {
- "updated": "2026-12-21T12:54+00:00",
+ "updated": "2026-12-21T23:33+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
   "IT-Connect",
-  "LeMagIT",
-  "Zataz"
+  "LeMagIT"
  ],
- "errors": [],
+ "errors": [
+  "Zataz (https://www.zataz.com/feed/): HTTP Error 403: Forbidden",
+  "Zataz (https://www.zataz.com/rss/): HTTP Error 403: Forbidden"
+ ],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+   "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
+   "date": "2026-12-21T23:32:52+00:00",
+   "summary": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "date": "2026-12-21T23:00:16+00:00",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "date": "2026-12-21T22:34:02+00:00",
+   "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+   "link": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+   "date": "2026-12-21T21:19:00+00:00",
+   "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012……",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "date": "2026-12-21T21:02:55+00:00",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+   "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+   "date": "2026-12-21T20:28:07+00:00",
+   "summary": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+   "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+   "date": "2026-12-21T19:07:00+00:00",
+   "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "date": "2026-12-21T19:02:59+00:00",
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+   "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+   "date": "2026-12-21T18:10:00+00:00",
+   "summary": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google. Le post Proton Translate : le traducteur gratuit et sans…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+   "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+   "date": "2026-12-21T17:30:53+00:00",
+   "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
+   "link": "https://www.it-connect.fr/netbird-synology-client-docker/",
+   "date": "2026-12-21T17:01:35+00:00",
+   "summary": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer. Le post NAS Synology : comment le connecter à un réseau NetBird avec Docker ? a…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "date": "2026-12-21T16:01:21+00:00",
+   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "date": "2026-12-21T15:26:55+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "date": "2026-12-21T15:01:11+00:00",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Le jeudi où la Pologne a frôlé la panne sèche",
+   "link": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
+   "date": "2026-12-21T13:25:00+00:00",
+   "summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes. Mais la reprise a été rapide.",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "date": "2026-12-21T12:56:24+00:00",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
+   "link": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
+   "date": "2026-12-21T12:44:00+00:00",
+   "summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "European railway operator Eurostar discloses data breach",
@@ -19,130 +157,26 @@
   },
   {
    "source": "LeMagIT",
+   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+   "link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+   "date": "2026-12-21T09:55:00+00:00",
+   "summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation. Un incident à la fois drôle et effrayant qui pointe…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Pernod Ricard passe ses agents IA à l’alambic",
+   "link": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
+   "date": "2026-12-21T09:22:00+00:00",
+   "summary": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation obligatoire. Aujourd’hui, Pernod Ricard constate…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
    "title": "Serveurs : la virtualisation de la RAM sur SSD s’impose",
    "link": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose",
    "date": "2026-12-21T05:46:00+00:00",
    "summary": "Les analystes constatent que les entreprises préfèrent se lancer dans l’utilisation de stockage NVMe en guise de mémoire de travail, plutôt qu’acheter des barrettes cinq fois plus chères qu’il y a deux ans. Une pratique…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "date": "2026-12-21T03:53:54+00:00",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "date": "2026-12-20T15:26:44+00:00",
-   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
-   "link": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
-   "date": "2026-12-20T09:28:51+00:00",
-   "summary": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
-   "link": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
-   "date": "2026-12-20T09:19:00+00:00",
-   "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Leboncoin : pourquoi changer votre mot de passe ?",
-   "link": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
-   "date": "2026-12-20T09:17:55+00:00",
-   "summary": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Fuites de données : la NBA et la LNB dans le viseur",
-   "link": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
-   "date": "2026-12-20T08:54:02+00:00",
-   "summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "date": "2026-12-19T15:26:32+00:00",
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "date": "2026-12-19T15:17:34+00:00",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Leocare piraté : les données d’assurés dérobées",
-   "link": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
-   "date": "2026-12-19T13:38:13+00:00",
-   "summary": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Jacquie et Michel : deux fuites affichées !",
-   "link": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
-   "date": "2026-12-19T13:05:38+00:00",
-   "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
-   "link": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-   "date": "2026-12-19T12:51:40+00:00",
-   "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Magic Box : quand les pirates jouent à la boîte mystère",
-   "link": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
-   "date": "2026-12-19T12:29:11+00:00",
-   "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "date": "2026-12-18T22:41:27+00:00",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "date": "2026-12-18T21:11:31+00:00",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "date": "2026-12-18T20:12:09+00:00",
-   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
    "theme": false
   },
   {
@@ -170,108 +204,12 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
-   "link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
-   "date": "2026-12-18T11:15:00+00:00",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
-   "link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
-   "date": "2026-12-18T10:55:00+00:00",
-   "summary": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de Nvidia, la startup optimise son architecture pour…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-   "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
-   "date": "2026-12-18T04:25:00+00:00",
-   "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-   "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-   "date": "2026-12-17T15:08:21+00:00",
-   "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
-   "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
-   "date": "2026-12-17T12:39:00+00:00",
-   "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-   "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-   "date": "2026-12-17T08:15:00+00:00",
-   "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-   "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-   "date": "2026-12-17T08:10:28+00:00",
-   "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-   "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-   "date": "2026-12-17T05:58:15+00:00",
-   "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
-   "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
-   "date": "2026-12-16T17:49:00+00:00",
-   "summary": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer le PDF a…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
-   "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
-   "date": "2026-12-16T16:57:00+00:00",
-   "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Oracle a-t-il…",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
    "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
    "date": "2026-12-16T16:24:13+00:00",
    "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour…",
    "theme": true
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
-   "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
-   "date": "2026-12-16T16:00:00+00:00",
-   "summary": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix. Le post Bon plan Noël 2026 : jusqu’à 60 € de remise sur les…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-   "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
-   "date": "2026-12-16T15:17:26+00:00",
-   "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust…",
-   "theme": false
   },
   {
    "source": "CERT-FR",
