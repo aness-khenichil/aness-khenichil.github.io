@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:34+00:00",
+ "updated": "2026-12-21T12:54+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,30 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "European railway operator Eurostar discloses data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "date": "2026-12-21T11:38:02+00:00",
+   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Serveurs : la virtualisation de la RAM sur SSD s’impose",
+   "link": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose",
+   "date": "2026-12-21T05:46:00+00:00",
+   "summary": "Les analystes constatent que les entreprises préfèrent se lancer dans l’utilisation de stockage NVMe en guise de mémoire de travail, plutôt qu’acheter des barrettes cinq fois plus chères qu’il y a deux ans. Une pratique…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "date": "2026-12-21T03:53:54+00:00",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -122,22 +146,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "date": "2026-12-18T19:54:51+00:00",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "date": "2026-12-18T15:00:10+00:00",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
    "link": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
@@ -199,14 +207,6 @@
    "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
    "date": "2026-12-17T12:39:00+00:00",
    "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
-   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
-   "date": "2026-12-17T11:40:00+00:00",
-   "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
    "theme": false
   },
   {
@@ -272,14 +272,6 @@
    "date": "2026-12-16T15:17:26+00:00",
    "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation en Rust…",
    "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "NemesIIS : après les rançongiciels, place au ver",
-   "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
-   "date": "2026-12-15T12:26:00+00:00",
-   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
-   "theme": true
   },
   {
    "source": "CERT-FR",
