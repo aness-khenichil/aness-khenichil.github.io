@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:38+00:00",
+ "updated": "2026-12-22T21:55+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,94 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "date": "2026-12-22T21:25:12+00:00",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
+   "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
+   "date": "2026-12-22T20:00:00+00:00",
+   "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
+   "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
+   "date": "2026-12-22T19:32:00+00:00",
+   "summary": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
+   "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
+   "date": "2026-12-22T19:00:00+00:00",
+   "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post Licence Microsoft 365 Copilot : ce qui est inclus et…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "date": "2026-12-22T18:50:58+00:00",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "date": "2026-12-22T16:32:08+00:00",
+   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+   "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+   "date": "2026-12-22T16:15:00+00:00",
+   "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+   "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
+   "date": "2026-12-22T15:52:17+00:00",
+   "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC. Le post Offres de Noël chez GoDeal24 : Office 2024 Standard à…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "date": "2026-12-22T15:36:47+00:00",
+   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+   "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+   "date": "2026-12-22T15:30:27+00:00",
+   "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
+   "link": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
+   "date": "2026-12-22T13:21:00+00:00",
+   "summary": "Pour étendre l’accès à ses instances qualifiées SecNumCloud, la filiale cloud de Dassault Systèmes s’associe à AWS pour les vendre depuis la fameuse Marketplace. OUTSCALE assure qu’AWS n’aura aucun accès technique à ses…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -26,6 +114,14 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "SAP rachète le français Pigment pour en faire sa future plateforme de planification de référence",
+   "link": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference",
+   "date": "2026-12-22T10:27:00+00:00",
+   "summary": "SAP est entré en négociations exclusives pour racheter le français Pigment. SAP Analytics Cloud et Integrated Business Planning resteront « centraux » dans l’offre de l’éditeur allemand, mais SAP évoque déjà un chemin…",
+   "theme": false
+  },
+  {
    "source": "BleepingComputer",
    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
@@ -34,8 +130,16 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
+   "link": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
+   "date": "2026-12-22T09:23:00+00:00",
+   "summary": "Pour mieux se protéger contre le détournement des technologies d’IA par la Chine, la loi Exports Controls Modernization Act interdit l’export de GPU aux adversaires, les équipe de mouchards pour savoir ce que les…",
+   "theme": false
+  },
+  {
    "source": "BleepingComputer",
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
    "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "date": "2026-12-22T09:01:11+00:00",
    "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
@@ -58,27 +162,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
-   "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
-   "date": "2026-12-22T07:13:00+00:00",
-   "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
-   "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
-   "date": "2026-12-22T06:00:00+00:00",
-   "summary": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstituer les…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
-   "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
-   "date": "2026-12-22T00:39:00+00:00",
-   "summary": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol…",
+   "source": "LeMagIT",
+   "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
+   "link": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
+   "date": "2026-12-22T08:41:00+00:00",
+   "summary": "Si la communauté scientifique est vent debout contre Anthropic, le fournisseur a quelques arguments pour convaincre ses clients d’utiliser Claude Opus et Sonnet 5.6. À commencer par une meilleure maîtrise des coûts.",
    "theme": false
   },
   {
@@ -98,35 +186,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
-   "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
-   "date": "2026-12-21T23:32:52+00:00",
-   "summary": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Cyberattaque : les données d’AlphaTango dérobées",
    "link": "https://www.zataz.com/alphatango/",
    "date": "2026-12-21T23:11:33+00:00",
    "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "date": "2026-12-21T23:00:16+00:00",
-   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
-   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-   "date": "2026-12-21T22:34:02+00:00",
-   "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le…",
    "theme": false
   },
   {
@@ -138,30 +202,6 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
-   "link": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
-   "date": "2026-12-21T21:19:00+00:00",
-   "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012……",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "date": "2026-12-21T21:02:55+00:00",
-   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "date": "2026-12-21T19:02:59+00:00",
-   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
    "link": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
@@ -170,19 +210,43 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "date": "2026-12-21T16:01:21+00:00",
-   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Carte de presse : une fuite menace les journalistes",
    "link": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
    "date": "2026-12-21T15:45:30+00:00",
    "summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Le jeudi où la Pologne a frôlé la panne sèche",
+   "link": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
+   "date": "2026-12-21T13:25:00+00:00",
+   "summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes. Mais la reprise a été rapide.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
+   "link": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
+   "date": "2026-12-21T12:44:00+00:00",
+   "summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+   "link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+   "date": "2026-12-21T09:55:00+00:00",
+   "summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation. Un incident à la fois drôle et effrayant qui pointe…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Pernod Ricard passe ses agents IA à l’alambic",
+   "link": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
+   "date": "2026-12-21T09:22:00+00:00",
+   "summary": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation obligatoire. Aujourd’hui, Pernod Ricard constate…",
    "theme": false
   },
   {
@@ -200,78 +264,6 @@
    "date": "2026-12-20T09:19:00+00:00",
    "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur…",
    "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
-   "link": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
-   "date": "2026-12-18T14:55:00+00:00",
-   "summary": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère pouvoir la maîtriser en 2027 après des…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
-   "link": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
-   "date": "2026-12-18T12:24:00+00:00",
-   "summary": "Encore à l’état de projet personnel, CetraFS est un système de fichiers partagé Open source. Il permet à des clusters Proxmox ou KVM d’utiliser une baie SAN comme le faisait VMFS sous VMware, sans réseau de…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "IAM : 6 tendances à surveiller en 2027",
-   "link": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
-   "date": "2026-12-18T11:59:00+00:00",
-   "summary": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des identités non humaines.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
-   "link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
-   "date": "2026-12-18T11:15:00+00:00",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
-   "link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
-   "date": "2026-12-18T10:55:00+00:00",
-   "summary": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de Nvidia, la startup optimise son architecture pour…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-   "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
-   "date": "2026-12-18T04:25:00+00:00",
-   "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
-   "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
-   "date": "2026-12-17T12:39:00+00:00",
-   "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
-   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
-   "date": "2026-12-17T11:40:00+00:00",
-   "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "NemesIIS : après les rançongiciels, place au ver",
-   "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
-   "date": "2026-12-15T12:26:00+00:00",
-   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
-   "theme": true
   },
   {
    "source": "CERT-FR",
