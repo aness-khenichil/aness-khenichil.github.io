@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:14+00:00",
+ "updated": "2026-12-23T21:54+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,102 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+   "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+   "date": "2026-12-23T21:17:24+00:00",
+   "summary": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post Microsoft Edge pourra synchroniser vos mots de passe…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "date": "2026-12-23T20:56:29+00:00",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "date": "2026-12-23T20:19:22+00:00",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "date": "2026-12-23T18:33:14+00:00",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+   "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+   "date": "2026-12-23T18:20:00+00:00",
+   "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "date": "2026-12-23T17:40:49+00:00",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
+   "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+   "date": "2026-12-23T17:00:00+00:00",
+   "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publié sur…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "date": "2026-12-23T15:00:10+00:00",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "date": "2026-12-23T13:54:39+00:00",
+   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
+   "link": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
+   "date": "2026-12-23T13:51:00+00:00",
+   "summary": "Le système mis au point par la startup belge stocke sur SSD la mémoire brute d’un GPU. Au-delà du KV cache qui sauvegardait déjà l’historique d’une conversation, Galahad permet de recharger plus rapidement les documents…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
+   "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
+   "date": "2026-12-23T11:47:00+00:00",
+   "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Comment Back Market analyse l’empreinte environnementale de l’IA",
+   "link": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
+   "date": "2026-12-23T11:24:00+00:00",
+   "summary": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du village ». À défaut de certitudes absolues, la…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -39,14 +135,6 @@
    "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
    "date": "2026-12-23T08:55:00+00:00",
    "summary": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir. Le post Magnolia : une future alternative européenne à Let’s Encrypt, avec…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "date": "2026-12-23T08:30:49+00:00",
-   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
    "theme": false
   },
   {
@@ -87,70 +175,6 @@
    "link": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
    "date": "2026-12-23T03:57:00+00:00",
    "summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing). Mais les données de facturation et la dépendance au compte…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-   "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-   "date": "2026-12-22T23:15:02+00:00",
-   "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "date": "2026-12-22T22:32:06+00:00",
-   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
-   "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
-   "date": "2026-12-22T21:59:00+00:00",
-   "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "date": "2026-12-22T21:25:12+00:00",
-   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
-   "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
-   "date": "2026-12-22T20:00:00+00:00",
-   "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "date": "2026-12-22T18:50:58+00:00",
-   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "date": "2026-12-22T16:32:08+00:00",
-   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "date": "2026-12-22T15:36:47+00:00",
-   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
    "theme": false
   },
   {
@@ -234,30 +258,6 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Le jeudi où la Pologne a frôlé la panne sèche",
-   "link": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
-   "date": "2026-12-21T13:25:00+00:00",
-   "summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes. Mais la reprise a été rapide.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
-   "link": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
-   "date": "2026-12-21T12:44:00+00:00",
-   "summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
-   "link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
-   "date": "2026-12-21T09:55:00+00:00",
-   "summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation. Un incident à la fois drôle et effrayant qui pointe…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
    "link": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
@@ -271,6 +271,14 @@
    "link": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
    "date": "2026-12-20T09:19:00+00:00",
    "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
    "theme": false
   },
   {
@@ -299,14 +307,6 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
    "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
    "date": "2026-12-11T00:00:00+00:00",
@@ -331,10 +331,10 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
    "date": "2026-12-11T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement…",
+   "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de…",
    "theme": false
   }
  ]
