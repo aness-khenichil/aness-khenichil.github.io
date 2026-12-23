@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:55+00:00",
+ "updated": "2026-12-23T12:14+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,110 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "date": "2026-12-23T10:40:05+00:00",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
+   "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
+   "date": "2026-12-23T10:25:00+00:00",
+   "summary": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés. Le post PowerToys 0.103 est disponible : Microsoft améliore la stabilité et…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "date": "2026-12-23T09:34:17+00:00",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
+   "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
+   "date": "2026-12-23T08:55:00+00:00",
+   "summary": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir. Le post Magnolia : une future alternative européenne à Let’s Encrypt, avec…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "date": "2026-12-23T08:30:49+00:00",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
+   "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
+   "date": "2026-12-23T07:50:00+00:00",
+   "summary": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître. Le post immich 4.0 est là : connexion par passkey, photos HDR… Quelles…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+   "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+   "date": "2026-12-23T06:00:00+00:00",
+   "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy,…",
+   "theme": true
+  },
+  {
+   "source": "IT-Connect",
+   "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+   "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+   "date": "2026-12-23T05:00:00+00:00",
+   "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+   "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+   "date": "2026-12-23T04:25:00+00:00",
+   "summary": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
+   "link": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
+   "date": "2026-12-23T03:57:00+00:00",
+   "summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing). Mais les données de facturation et la dépendance au compte…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+   "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+   "date": "2026-12-22T23:15:02+00:00",
+   "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "date": "2026-12-22T22:32:06+00:00",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+   "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+   "date": "2026-12-22T21:59:00+00:00",
+   "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -23,22 +127,6 @@
    "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
    "date": "2026-12-22T20:00:00+00:00",
    "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
-   "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
-   "date": "2026-12-22T19:32:00+00:00",
-   "summary": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
-   "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
-   "date": "2026-12-22T19:00:00+00:00",
-   "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post Licence Microsoft 365 Copilot : ce qui est inclus et…",
    "theme": false
   },
   {
@@ -58,35 +146,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-   "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-   "date": "2026-12-22T16:15:00+00:00",
-   "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-   "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
-   "date": "2026-12-22T15:52:17+00:00",
-   "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC. Le post Offres de Noël chez GoDeal24 : Office 2024 Standard à…",
-   "theme": false
-  },
-  {
    "source": "BleepingComputer",
    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
    "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
    "date": "2026-12-22T15:36:47+00:00",
    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
-   "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
-   "date": "2026-12-22T15:30:27+00:00",
-   "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans…",
    "theme": false
   },
   {
@@ -98,22 +162,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "date": "2026-12-22T12:17:34+00:00",
-   "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "date": "2026-12-22T11:11:31+00:00",
-   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "SAP rachète le français Pigment pour en faire sa future plateforme de planification de référence",
    "link": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference",
@@ -122,43 +170,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "date": "2026-12-22T10:05:05+00:00",
-   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
    "link": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
    "date": "2026-12-22T09:23:00+00:00",
    "summary": "Pour mieux se protéger contre le détournement des technologies d’IA par la Chine, la loi Exports Controls Modernization Act interdit l’export de GPU aux adversaires, les équipe de mouchards pour savoir ce que les…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "date": "2026-12-22T09:01:11+00:00",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
-   "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
-   "date": "2026-12-22T08:45:00+00:00",
-   "summary": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc. Le post Swaks : le couteau suisse pour tester un serveur SMTP en…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
-   "link": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
-   "date": "2026-12-22T08:45:00+00:00",
-   "summary": "Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point ! Le post Komodo 2.4 passe au post-quantique : où en sont Portainer,…",
    "theme": false
   },
   {
@@ -239,14 +255,6 @@
    "link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
    "date": "2026-12-21T09:55:00+00:00",
    "summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation. Un incident à la fois drôle et effrayant qui pointe…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Pernod Ricard passe ses agents IA à l’alambic",
-   "link": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
-   "date": "2026-12-21T09:22:00+00:00",
-   "summary": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation obligatoire. Aujourd’hui, Pernod Ricard constate…",
    "theme": false
   },
   {
