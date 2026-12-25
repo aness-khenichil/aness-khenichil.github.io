@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:08+00:00",
+ "updated": "2026-12-25T21:56+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,14 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "date": "2026-12-25T15:21:32+00:00",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -127,14 +135,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
    "date": "2026-12-23T20:19:22+00:00",
    "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "date": "2026-12-23T18:33:14+00:00",
-   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
    "theme": false
   },
   {
