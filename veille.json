@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:44+00:00",
+ "updated": "2026-12-27T21:26+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,62 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+   "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+   "date": "2026-12-27T18:39:00+00:00",
+   "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un langage de…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+   "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+   "date": "2026-12-27T17:16:50+00:00",
+   "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "date": "2026-12-27T16:40:59+00:00",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+   "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+   "date": "2026-12-27T16:00:00+00:00",
+   "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "date": "2026-12-27T15:37:46+00:00",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+   "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+   "date": "2026-12-27T13:28:00+00:00",
+   "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+   "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+   "date": "2026-12-27T12:00:00+00:00",
+   "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de…",
+   "theme": true
+  },
   {
    "source": "IT-Connect",
    "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
@@ -114,27 +170,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "date": "2026-12-24T13:02:50+00:00",
-   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
    "link": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
    "date": "2026-12-24T11:20:00+00:00",
    "summary": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger leurs modèles chez les neoclouds. Les clients finaux,…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "date": "2026-12-24T10:50:25+00:00",
-   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
    "theme": false
   },
   {
@@ -151,38 +191,6 @@
    "link": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
    "date": "2026-12-24T06:33:00+00:00",
    "summary": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont certains analystes pensaient qu’ils pouvaient les…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
-   "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
-   "date": "2026-12-24T06:00:00+00:00",
-   "summary": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K. Le post Windows XP : Microsoft remixe le fond d’écran Bliss…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
-   "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
-   "date": "2026-12-23T21:17:24+00:00",
-   "summary": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post Microsoft Edge pourra synchroniser vos mots de passe…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-   "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-   "date": "2026-12-23T18:20:00+00:00",
-   "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
-   "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
-   "date": "2026-12-23T17:00:00+00:00",
-   "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publié sur…",
    "theme": false
   },
   {
@@ -208,14 +216,6 @@
    "date": "2026-12-23T11:24:00+00:00",
    "summary": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du village ». À défaut de certitudes absolues, la…",
    "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-   "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
-   "date": "2026-12-23T06:00:00+00:00",
-   "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy,…",
-   "theme": true
   },
   {
    "source": "LeMagIT",
