@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:09+00:00",
+ "updated": "2026-12-29T01:03+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,134 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+   "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+   "date": "2026-12-28T22:54:00+00:00",
+   "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanner votre…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "date": "2026-12-28T22:51:08+00:00",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+   "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+   "date": "2026-12-28T22:18:00+00:00",
+   "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "date": "2026-12-28T21:37:41+00:00",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+   "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+   "date": "2026-12-28T21:35:52+00:00",
+   "summary": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post Cyberattaque chez Mistral AI : le code et les secrets…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "date": "2026-12-28T19:59:35+00:00",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+   "link": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+   "date": "2026-12-28T17:02:42+00:00",
+   "summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+   "link": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
+   "date": "2026-12-28T17:00:00+00:00",
+   "summary": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration. Le post Proxmox Backup Server (PBS) : le guide complet pour…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Wasp : un nouveau groupe de rançonneurs entre en scène",
+   "link": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+   "date": "2026-12-28T16:45:14+00:00",
+   "summary": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI. Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Coinbase piraté, 45 millions de données à vendre",
+   "link": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+   "date": "2026-12-28T15:58:04+00:00",
+   "summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "date": "2026-12-28T15:45:22+00:00",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+   "link": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+   "date": "2026-12-28T15:36:00+00:00",
+   "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher. Le post Microsoft Teams : vous pouvez enfin choisir les…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+   "link": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+   "date": "2026-12-28T15:28:00+00:00",
+   "summary": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "date": "2026-12-28T15:23:54+00:00",
+   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+   "link": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
+   "date": "2026-12-28T14:57:16+00:00",
+   "summary": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE. Le post CachyOS Server Edition est disponible : des images…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "date": "2026-12-28T14:39:18+00:00",
+   "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft Teams now lets admins block custom file extensions",
@@ -26,11 +154,27 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "2026, l'année des véritables débuts de l'inférence locale",
+   "link": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+   "date": "2026-12-28T12:17:00+00:00",
+   "summary": "L'IA générative pour tous, sur le terminal, sans Cloud ? Depuis le printemps, ce n'est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne fait que s'accélérer.",
+   "theme": false
+  },
+  {
    "source": "IT-Connect",
    "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
    "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
    "date": "2026-12-28T10:00:00+00:00",
    "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+   "link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+   "date": "2026-12-28T08:55:00+00:00",
+   "summary": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data, l’IAM, la cybersécurité et bien sûr l’IA.",
    "theme": false
   },
   {
@@ -43,107 +187,11 @@
   },
   {
    "source": "IT-Connect",
-   "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
-   "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
-   "date": "2026-12-28T06:15:00+00:00",
-   "summary": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir. Le post Home Assistant Installer : l’outil officiel pour créer votre…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
-   "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
-   "date": "2026-12-28T05:00:00+00:00",
-   "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
-   "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
-   "date": "2026-12-27T18:39:00+00:00",
-   "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un langage de…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
-   "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
-   "date": "2026-12-27T17:16:50+00:00",
-   "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "date": "2026-12-27T16:40:59+00:00",
-   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
-   "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
-   "date": "2026-12-27T16:00:00+00:00",
-   "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "date": "2026-12-27T15:37:46+00:00",
-   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
-   "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
-   "date": "2026-12-27T13:28:00+00:00",
-   "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
    "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
    "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
    "date": "2026-12-27T12:00:00+00:00",
    "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de…",
    "theme": true
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "date": "2026-12-26T16:49:38+00:00",
-   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "date": "2026-12-26T15:32:34+00:00",
-   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "date": "2026-12-26T14:31:40+00:00",
-   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "date": "2026-12-25T15:21:32+00:00",
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-   "theme": false
   },
   {
    "source": "Zataz",
@@ -218,22 +266,6 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
-   "link": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
-   "date": "2026-12-23T03:57:00+00:00",
-   "summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing). Mais les données de facturation et la dépendance au compte…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
-   "link": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
-   "date": "2026-12-22T13:21:00+00:00",
-   "summary": "Pour étendre l’accès à ses instances qualifiées SecNumCloud, la filiale cloud de Dassault Systèmes s’associe à AWS pour les vendre depuis la fameuse Marketplace. OUTSCALE assure qu’AWS n’aura aucun accès technique à ses…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
    "link": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
@@ -242,35 +274,27 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "ShinyHunters : les révélations de la justice néerlandaise",
-   "link": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
-   "date": "2026-12-21T23:38:19+00:00",
-   "summary": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+   "source": "CERT-FR",
+   "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+   "date": "2026-12-17T00:00:00+00:00",
+   "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a…",
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Cyberattaque : les données d’AlphaTango dérobées",
-   "link": "https://www.zataz.com/alphatango/",
-   "date": "2026-12-21T23:11:33+00:00",
-   "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+   "source": "CERT-FR",
+   "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+   "date": "2026-12-16T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "ShinyHunters : deux Français inculpés aux États-Unis",
-   "link": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
-   "date": "2026-12-21T21:46:33+00:00",
-   "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
-   "link": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-   "date": "2026-12-21T16:25:33+00:00",
-   "summary": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur…",
+   "source": "CERT-FR",
+   "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+   "date": "2026-12-16T00:00:00+00:00",
+   "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le…",
    "theme": false
   },
   {
@@ -299,14 +323,6 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
    "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
    "date": "2026-12-11T00:00:00+00:00",
@@ -319,22 +335,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
    "date": "2026-12-11T00:00:00+00:00",
    "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
    "theme": false
   }
  ]
