@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:03+00:00",
+ "updated": "2026-12-29T13:28+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,70 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "date": "2026-12-29T12:28:42+00:00",
+   "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaques bancaires : ZATAZ lance son observatoire",
+   "link": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/",
+   "date": "2026-12-29T12:02:00+00:00",
+   "summary": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Grand Orient de France : le pirate présumé face aux juges",
+   "link": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
+   "date": "2026-12-29T10:57:58+00:00",
+   "summary": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier. Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "date": "2026-12-29T10:56:50+00:00",
+   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cadastre piraté : 81 millions de lignes de données en vente",
+   "link": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
+   "date": "2026-12-29T10:23:17+00:00",
+   "summary": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur ZATAZ.COM…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "date": "2026-12-29T09:16:32+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "date": "2026-12-29T08:14:58+00:00",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+   "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+   "date": "2026-12-29T08:00:00+00:00",
+   "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel détecté »…",
+   "theme": false
+  },
   {
    "source": "IT-Connect",
    "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
@@ -114,43 +178,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "date": "2026-12-28T15:23:54+00:00",
-   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
    "link": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
    "date": "2026-12-28T14:57:16+00:00",
    "summary": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE. Le post CachyOS Server Edition est disponible : des images…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-   "date": "2026-12-28T14:39:18+00:00",
-   "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "date": "2026-12-28T13:28:56+00:00",
-   "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "date": "2026-12-28T12:23:41+00:00",
-   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
    "theme": false
   },
   {
@@ -171,27 +203,11 @@
   },
   {
    "source": "LeMagIT",
-   "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+   "title": "SecNumCloud : France 2030 met 75 millions € pour développer les services d’IA « de confiance »",
    "link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
    "date": "2026-12-28T08:55:00+00:00",
    "summary": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data, l’IAM, la cybersécurité et bien sûr l’IA.",
    "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
-   "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
-   "date": "2026-12-28T08:00:00+00:00",
-   "summary": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles. Le post Calendrier de l’Avent 2026 : le récap’ des 24 outils open…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
-   "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
-   "date": "2026-12-27T12:00:00+00:00",
-   "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de…",
-   "theme": true
   },
   {
    "source": "Zataz",
@@ -199,22 +215,6 @@
    "link": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
    "date": "2026-12-24T16:33:58+00:00",
    "summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
-   "link": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
-   "date": "2026-12-24T16:12:01+00:00",
-   "summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
-   "link": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
-   "date": "2026-12-24T15:46:14+00:00",
-   "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur…",
    "theme": false
   },
   {
@@ -263,14 +263,6 @@
    "link": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
    "date": "2026-12-23T11:24:00+00:00",
    "summary": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du village ». À défaut de certitudes absolues, la…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
-   "link": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
-   "date": "2026-12-22T00:07:00+00:00",
-   "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
    "theme": false
   },
   {
