@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:28+00:00",
+ "updated": "2026-12-29T22:42+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,134 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+   "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+   "date": "2026-12-29T22:00:00+00:00",
+   "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+   "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+   "date": "2026-12-29T20:48:00+00:00",
+   "summary": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "date": "2026-12-29T20:36:45+00:00",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+   "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+   "date": "2026-12-29T20:06:00+00:00",
+   "summary": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait. Le post Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
+   "link": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
+   "date": "2026-12-29T19:35:00+00:00",
+   "summary": "WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir. Le post Windows 11 tourne sur un Athlon 64 de 2004 grâce à…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "date": "2026-12-29T19:17:32+00:00",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
+   "link": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
+   "date": "2026-12-29T19:11:33+00:00",
+   "summary": "iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier. Le post Quel iPad Air reconditionné pour vos usages…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+   "link": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+   "date": "2026-12-29T18:39:22+00:00",
+   "summary": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "France Alumni victime d’un vol de données personnelles",
+   "link": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+   "date": "2026-12-29T18:29:52+00:00",
+   "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
+   "link": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
+   "date": "2026-12-29T17:15:18+00:00",
+   "summary": "Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF. Cet article Akatsuki Cyber Team : dans les coulisses d’un pirate est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "date": "2026-12-29T16:32:43+00:00",
+   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
+   "link": "https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/",
+   "date": "2026-12-29T15:58:00+00:00",
+   "summary": "ReBIOS recrée le BIOS Legacy sur les PC UEFI, pour démarrer Windows XP ou MS-DOS. Fonctionnement, prérequis, limites : voici l'essentiel à savoir. Le post ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+   "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+   "date": "2026-12-29T15:16:20+00:00",
+   "summary": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler. Le post Citrix Endpoint Management piraté : les clients Cloud…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "date": "2026-12-29T15:00:16+00:00",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "date": "2026-12-29T14:43:10+00:00",
+   "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Lorsque la réponse à incident est débordée, il faut un plan B",
+   "link": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B",
+   "date": "2026-12-29T12:52:00+00:00",
+   "summary": "Disposer d’un contrat de rétention avec une entreprise spécialiste de la réponse à incident n’implique pas nécessairement de pouvoir compter sur elle immédiatement. Une situation qu’il faut anticiper.",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -50,6 +178,14 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "Développer avec des agents d’IA : sept niveaux de maturité",
+   "link": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
+   "date": "2026-12-29T10:04:00+00:00",
+   "summary": "De la ligne relue au relais entre agents, développer avec l’IA peut signifier des choses très différentes. C’est ce que rappelle David Gued (Converteo), dans cette chronique qui donne des pistes précieuses pour…",
+   "theme": false
+  },
+  {
    "source": "BleepingComputer",
    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
@@ -58,11 +194,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "date": "2026-12-29T08:14:58+00:00",
-   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "source": "LeMagIT",
+   "title": "Les éditeurs tiennent leurs prix, les ESN plient",
+   "link": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient",
+   "date": "2026-12-29T09:16:00+00:00",
+   "summary": "Le dernier Observatoire de Numeum et Xerfi dessine un marché du numérique à deux vitesses. Les éditeurs de logiciels gardent un fort pouvoir de négociation tarifaire, quand les ESN voient leurs marges fondre.",
    "theme": false
   },
   {
@@ -74,67 +210,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
-   "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
-   "date": "2026-12-28T22:54:00+00:00",
-   "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanner votre…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "date": "2026-12-28T22:51:08+00:00",
-   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-   "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-   "date": "2026-12-28T22:18:00+00:00",
-   "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "date": "2026-12-28T21:37:41+00:00",
-   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
-   "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
-   "date": "2026-12-28T21:35:52+00:00",
-   "summary": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post Cyberattaque chez Mistral AI : le code et les secrets…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "date": "2026-12-28T19:59:35+00:00",
-   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
    "link": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
    "date": "2026-12-28T17:02:42+00:00",
    "summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
-   "link": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
-   "date": "2026-12-28T17:00:00+00:00",
-   "summary": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration. Le post Proxmox Backup Server (PBS) : le guide complet pour…",
    "theme": false
   },
   {
@@ -146,59 +226,11 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Coinbase piraté, 45 millions de données à vendre",
-   "link": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
-   "date": "2026-12-28T15:58:04+00:00",
-   "summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "date": "2026-12-28T15:45:22+00:00",
-   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
-   "link": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
-   "date": "2026-12-28T15:36:00+00:00",
-   "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher. Le post Microsoft Teams : vous pouvez enfin choisir les…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
-   "link": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
-   "date": "2026-12-28T15:28:00+00:00",
-   "summary": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
-   "link": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
-   "date": "2026-12-28T14:57:16+00:00",
-   "summary": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE. Le post CachyOS Server Edition est disponible : des images…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
-   "title": "2026, l'année des véritables débuts de l'inférence locale",
+   "title": "2026, l’année des véritables débuts de l’inférence locale",
    "link": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
    "date": "2026-12-28T12:17:00+00:00",
-   "summary": "L'IA générative pour tous, sur le terminal, sans Cloud ? Depuis le printemps, ce n'est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne fait que s'accélérer.",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
-   "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
-   "date": "2026-12-28T10:00:00+00:00",
-   "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
+   "summary": "L’IA générative pour tous, sur le terminal, sans cloud ? Depuis le printemps, ce n’est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne fait que s’accélérer.",
    "theme": false
   },
   {
@@ -207,14 +239,6 @@
    "link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
    "date": "2026-12-28T08:55:00+00:00",
    "summary": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data, l’IAM, la cybersécurité et bien sûr l’IA.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "MaQuestionMedicale : une fuite de données revendiquée",
-   "link": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
-   "date": "2026-12-24T16:33:58+00:00",
-   "summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
    "theme": false
   },
   {
@@ -239,30 +263,6 @@
    "link": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
    "date": "2026-12-24T06:33:00+00:00",
    "summary": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont certains analystes pensaient qu’ils pouvaient les…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
-   "link": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
-   "date": "2026-12-23T13:51:00+00:00",
-   "summary": "Le système mis au point par la startup belge stocke sur SSD la mémoire brute d’un GPU. Au-delà du KV cache qui sauvegardait déjà l’historique d’une conversation, Galahad permet de recharger plus rapidement les documents…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
-   "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
-   "date": "2026-12-23T11:47:00+00:00",
-   "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Comment Back Market analyse l’empreinte environnementale de l’IA",
-   "link": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
-   "date": "2026-12-23T11:24:00+00:00",
-   "summary": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du village ». À défaut de certitudes absolues, la…",
    "theme": false
   },
   {
