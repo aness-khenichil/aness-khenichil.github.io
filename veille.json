@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:42+00:00",
+ "updated": "2026-12-30T12:46+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,118 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "date": "2026-12-30T09:16:32+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "date": "2026-12-30T08:14:11+00:00",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaque : le site de l’Assemblée nationale défiguré",
+   "link": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+   "date": "2026-12-30T07:33:44+00:00",
+   "summary": "Cyberattaque contre l’Assemblée nationale : un défaçage interroge sur un possible lien avec le piratage du cadastre. Cet article Cyberattaque : le site de l’Assemblée nationale défiguré est apparu en premier sur…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
+   "link": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
+   "date": "2026-12-30T07:30:00+00:00",
+   "summary": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes. Le post pyclishot : de belles captures de terminal pour vos docs et vos…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+   "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+   "date": "2026-12-30T06:00:00+00:00",
+   "summary": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+   "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+   "date": "2026-12-30T05:00:00+00:00",
+   "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",
+   "link": "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement",
+   "date": "2026-12-30T03:23:00+00:00",
+   "summary": "Le système de la startup britannique permet à différents sites de production d’éditer les mêmes fichiers lourds en chargeant sur le poste de chaque collaborateur seulement les fragments qui les intéressent. Il abolit…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Guerre des forums pirates : DarkForums pris pour cible",
+   "link": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+   "date": "2026-12-30T01:04:29+00:00",
+   "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "LEAKED.CX ferme après le vol de sa base de données",
+   "link": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+   "date": "2026-12-30T00:27:21+00:00",
+   "summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "TikTok Hunter, l’étrange chasse aux dollars",
+   "link": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+   "date": "2026-12-30T00:19:01+00:00",
+   "summary": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+   "link": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+   "date": "2026-12-30T00:06:24+00:00",
+   "summary": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+   "link": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+   "date": "2026-12-29T23:45:18+00:00",
+   "summary": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web. Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en premier sur ZATAZ.COM .",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+   "link": "https://www.zataz.com/voided/",
+   "date": "2026-12-29T23:35:51+00:00",
+   "summary": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate ! Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est apparu en…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+   "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+   "date": "2026-12-29T23:32:53+00:00",
+   "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à…",
+   "theme": false
+  },
   {
    "source": "IT-Connect",
    "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
@@ -58,14 +170,6 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
-   "link": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
-   "date": "2026-12-29T19:11:33+00:00",
-   "summary": "iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier. Le post Quel iPad Air reconditionné pour vos usages…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
    "link": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
@@ -74,43 +178,11 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "France Alumni victime d’un vol de données personnelles",
-   "link": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
-   "date": "2026-12-29T18:29:52+00:00",
-   "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
-   "link": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
-   "date": "2026-12-29T17:15:18+00:00",
-   "summary": "Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF. Cet article Akatsuki Cyber Team : dans les coulisses d’un pirate est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
    "source": "BleepingComputer",
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
    "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
    "date": "2026-12-29T16:32:43+00:00",
    "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
-   "link": "https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/",
-   "date": "2026-12-29T15:58:00+00:00",
-   "summary": "ReBIOS recrée le BIOS Legacy sur les PC UEFI, pour démarrer Windows XP ou MS-DOS. Fonctionnement, prérequis, limites : voici l'essentiel à savoir. Le post ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
-   "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
-   "date": "2026-12-29T15:16:20+00:00",
-   "summary": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler. Le post Citrix Endpoint Management piraté : les clients Cloud…",
    "theme": false
   },
   {
@@ -146,38 +218,6 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Cyberattaques bancaires : ZATAZ lance son observatoire",
-   "link": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/",
-   "date": "2026-12-29T12:02:00+00:00",
-   "summary": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Grand Orient de France : le pirate présumé face aux juges",
-   "link": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
-   "date": "2026-12-29T10:57:58+00:00",
-   "summary": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier. Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "date": "2026-12-29T10:56:50+00:00",
-   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cadastre piraté : 81 millions de lignes de données en vente",
-   "link": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
-   "date": "2026-12-29T10:23:17+00:00",
-   "summary": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur ZATAZ.COM…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Développer avec des agents d’IA : sept niveaux de maturité",
    "link": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
@@ -186,43 +226,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "date": "2026-12-29T09:16:32+00:00",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Les éditeurs tiennent leurs prix, les ESN plient",
    "link": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient",
    "date": "2026-12-29T09:16:00+00:00",
    "summary": "Le dernier Observatoire de Numeum et Xerfi dessine un marché du numérique à deux vitesses. Les éditeurs de logiciels gardent un fort pouvoir de négociation tarifaire, quand les ESN voient leurs marges fondre.",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
-   "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
-   "date": "2026-12-29T08:00:00+00:00",
-   "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel détecté »…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
-   "link": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
-   "date": "2026-12-28T17:02:42+00:00",
-   "summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Wasp : un nouveau groupe de rançonneurs entre en scène",
-   "link": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
-   "date": "2026-12-28T16:45:14+00:00",
-   "summary": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI. Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur ZATAZ.COM .",
    "theme": false
   },
   {
@@ -258,19 +266,19 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
-   "link": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
-   "date": "2026-12-24T06:33:00+00:00",
-   "summary": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont certains analystes pensaient qu’ils pouvaient les…",
-   "theme": false
-  },
-  {
    "source": "CERT-FR",
    "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
    "date": "2026-12-17T00:00:00+00:00",
    "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a…",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   "date": "2026-12-17T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
    "theme": false
   },
   {
@@ -319,14 +327,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
    "date": "2026-12-11T00:00:00+00:00",
    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-   "date": "2026-12-11T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
    "theme": false
   }
  ]
