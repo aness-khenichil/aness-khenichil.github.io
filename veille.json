@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:45+00:00",
+ "updated": "2026-12-31T13:01+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,62 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+   "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+   "date": "2026-12-31T09:00:00+00:00",
+   "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "date": "2026-12-31T08:15:23+00:00",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course",
+   "link": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course",
+   "date": "2026-12-31T06:49:00+00:00",
+   "summary": "La nouvelle norme FC-RDMA doit permettre de réutiliser les baies de stockage de type FC dans les projets d’IA qui, sinon, auraient nécessité l’achat de nouvelles baies équipées de contrôleurs Nvidia. Arrive aussi un…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+   "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+   "date": "2026-12-31T06:00:00+00:00",
+   "summary": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir. Le post Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+   "link": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+   "date": "2026-12-31T05:00:00+00:00",
+   "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel. Le post ConfusedTCP : 48 minutes suffisent pour faire planter un…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+   "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+   "date": "2026-12-31T02:24:41+00:00",
+   "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "date": "2026-12-30T22:47:28+00:00",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…",
+   "theme": false
+  },
   {
    "source": "IT-Connect",
    "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
@@ -55,14 +111,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
    "date": "2026-12-30T15:26:18+00:00",
    "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-   "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-   "date": "2026-12-30T14:12:24+00:00",
-   "summary": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque. Le post Assemblée nationale : le site piraté, 35 millions…",
    "theme": false
   },
   {
@@ -146,43 +194,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-   "date": "2026-12-30T08:14:11+00:00",
-   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly…",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Cyberattaque : le site de l’Assemblée nationale défiguré",
    "link": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
    "date": "2026-12-30T07:33:44+00:00",
    "summary": "Cyberattaque contre l’Assemblée nationale : un défaçage interroge sur un possible lien avec le piratage du cadastre. Cet article Cyberattaque : le site de l’Assemblée nationale défiguré est apparu en premier sur…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
-   "link": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
-   "date": "2026-12-30T07:30:00+00:00",
-   "summary": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes. Le post pyclishot : de belles captures de terminal pour vos docs et vos…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
-   "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
-   "date": "2026-12-30T06:00:00+00:00",
-   "summary": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-   "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-   "date": "2026-12-30T05:00:00+00:00",
-   "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox…",
    "theme": false
   },
   {
@@ -242,14 +258,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "date": "2026-12-29T20:36:45+00:00",
-   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
    "link": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
@@ -263,14 +271,6 @@
    "link": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B",
    "date": "2026-12-29T12:52:00+00:00",
    "summary": "Disposer d’un contrat de rétention avec une entreprise spécialiste de la réponse à incident n’implique pas nécessairement de pouvoir compter sur elle immédiatement. Une situation qu’il faut anticiper.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Développer avec des agents d’IA : sept niveaux de maturité",
-   "link": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
-   "date": "2026-12-29T10:04:00+00:00",
-   "summary": "De la ligne relue au relais entre agents, développer avec l’IA peut signifier des choses très différentes. C’est ce que rappelle David Gued (Converteo), dans cette chronique qui donne des pistes précieuses pour…",
    "theme": false
   },
   {
