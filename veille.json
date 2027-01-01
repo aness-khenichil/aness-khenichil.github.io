@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:38+00:00",
+ "updated": "2027-01-01T13:36+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,14 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
+   "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+   "date": "2026-12-31T23:00:28+00:00",
+   "summary": "SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel. Le post Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -151,14 +159,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
    "date": "2026-12-30T22:47:28+00:00",
    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
-   "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
-   "date": "2026-12-30T22:39:00+00:00",
-   "summary": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais…",
    "theme": false
   },
   {
